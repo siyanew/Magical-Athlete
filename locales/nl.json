@@ -1,0 +1,424 @@
+{
+  "language": "nl",
+  "direction": "ltr",
+  "ui": {
+    "title": "Magical Athlete",
+    "heading": "Vind je kaart",
+    "language": "Taal",
+    "searchLabel": "Zoek op naam of kracht",
+    "searchPlaceholder": "Typ een naam of kracht…",
+    "searchHint": "Naam van de kaart of kracht",
+    "clearSearch": "Zoekopdracht wissen",
+    "cardsLabel": "Racerkaarten",
+    "count": "{count} kaarten",
+    "filteredCount": "{count} van {total} kaarten",
+    "viewCard": "Bekijk de kaart {name}",
+    "cardImage": "Kaart {name}",
+    "notes": "Toelichting",
+    "emptyTitle": "Deze kaart heeft zich verstopt!",
+    "emptyDescription": "Probeer een andere naam of een ander woord.",
+    "resetSearch": "Toon alle kaarten",
+    "close": "Kaart sluiten",
+    "loadError": "De kaarten konden niet worden geladen. Probeer het opnieuw.",
+    "retry": "Opnieuw proberen",
+    "footerContribute": "Wil je een taal toevoegen, een wijziging voorstellen of een fout melden?",
+    "footerGitHub": "Bekijk het project op GitHub",
+    "editionLabel": "Kies een spel",
+    "editionFirst": "Magical Athlete",
+    "editionSecond": "Second Wind",
+    "editionBoth": "Beide spellen",
+    "typeLabel": "Soort kaart",
+    "typeAll": "Alle kaarten",
+    "typeRacers": "Racers",
+    "typeTwists": "Twist-kaarten",
+    "twist": "Twist",
+    "searchBoth": "Zoek in beide spellen",
+    "secondInfoTitle": "Nieuw op de banen van Second Wind",
+    "secondInfoTwist": "Twist: als de eerste racer door de twist gaat, trek je een Twist-kaart en doe je wat erop staat. Er wordt maar één kaart per race getrokken, tenzij een kaart iets anders zegt.",
+    "secondInfoWhirl": "Whirl: als een racer eindigt op een vakje met een draaikolk, teleporteert die naar het andere uiteinde, vooruit of achteruit.",
+    "official": "Officiële kaarttekst",
+    "unofficial": "Onofficiële vertaling"
+  },
+  "cards": {
+    "alchemist": {
+      "name": "Alchemist",
+      "description": "Als ik een 1 of 2 gooi voor mijn basiszet, mag ik in plaats daarvan 4 vakjes verplaatsen.",
+      "notes": ""
+    },
+    "baba-yaga": {
+      "name": "Baba Jaga",
+      "description": "Elke racer die op mijn vakje eindigt struikelt, en ook als ik op het vakje van een ander eindig.",
+      "notes": "Als ik een vakje deel met de Duellist, mogen we duelleren, maar de Duellist struikelt toch. De Hypnotiseur mag me naar zich toe teleporteren, maar struikelt dan ook."
+    },
+    "banana": {
+      "name": "Banaan",
+      "description": "Elke racer die mij inhaalt, struikelt.",
+      "notes": ""
+    },
+    "blimp": {
+      "name": "Blimp",
+      "description": "Als ik mijn beurt vóór de tweede bocht van de baan begin, krijg ik +3 op mijn basiszet. In of na die bocht krijg ik -1.",
+      "notes": ""
+    },
+    "centaur": {
+      "name": "Centaur",
+      "description": "Als ik een racer inhaal, gaat die 2 vakjes achteruit.",
+      "notes": "Een racer kan nooit verder terug dan het startvak."
+    },
+    "cheerleader": {
+      "name": "Cheerleader",
+      "description": "Aan het begin van mijn beurt mag ik de racer(s) op de laatste plaats 2 vakjes verplaatsen. Als ik dat doe, verplaats ik zelf 1 vakje.",
+      "notes": "Staan er meerdere racers laatste, dan verplaatsen ze allemaal, maar ik nog steeds maar 1 vakje. Als ik mezelf aanmoedig, zijn dat twee losse zetten: eerst 2, dan 1."
+    },
+    "coach": {
+      "name": "Coach",
+      "description": "Iedereen op mijn vakje krijgt +1 op zijn basiszet, ik ook.",
+      "notes": "Ik profiteer dus zelf mee van mijn kracht."
+    },
+    "copy-cat": {
+      "name": "Kattenkloon",
+      "description": "Ik heb de kracht van de racer die aan kop ligt. Bij een gelijke stand kies ik.",
+      "notes": "Ik heb altijd de kracht van de koploper, ook buiten mijn beurt. Spreken onze krachten elkaar tegen, dan gaat die van de koploper voor. Krachten die “vóór mijn race” werken, kopieer ik nooit. Bij meerdere koplopers mag ik niet midden in een actie van keuze wisselen."
+    },
+    "dicemonger": {
+      "name": "Dobbeldealer",
+      "description": "Iedereen mag één keer per beurt opnieuw gooien voor zijn basiszet. Als een andere racer dat doet, verplaats ik 1 vakje.",
+      "notes": "Als iemand anders opnieuw gooit, verplaats ik voordat die racer verplaatst."
+    },
+    "duelist": {
+      "name": "Duellist",
+      "description": "Als een racer mijn vakje deelt, mag ik DUEL! roepen. We gooien allebei en wie het hoogst gooit, verplaatst 2 vakjes. Bij een gelijke worp win ik.",
+      "notes": "Ik mag meerdere keren per beurt duelleren, ook buiten mijn eigen beurt. Ik hoef alleen maar een vakje te delen. Een lopende actie mag ik niet onderbreken, bijvoorbeeld tussen een worp en een zet."
+    },
+    "egg": {
+      "name": "Ei",
+      "description": "Vóór mijn race trek ik 3 nieuwe racers van de stapel en kies er 1. Ik heb de kracht van die racer.",
+      "notes": "Ik gebruik gewoon mijn eigen pion. Krachten die “vóór mijn race” werken, krijg ik ook."
+    },
+    "flip-flop": {
+      "name": "Flipflop",
+      "description": "In plaats van te gooien voor mijn basiszet mag ik van vakje wisselen met een andere racer.",
+      "notes": "Dit is teleporteren, geen verplaatsen, en ik gooi niet. We wisselen tegelijk, dus ik deel nooit een vakje met de racer met wie ik wissel."
+    },
+    "genius": {
+      "name": "Genie",
+      "description": "Ik mag voorspellen wat ik gooi voor mijn basiszet. Als ik gelijk heb, krijg ik na deze beurt nog een beurt.",
+      "notes": "Als ik tegen de Kapitein race en terecht een 1 voorspel, pikt de Kapitein de volgende beurt in, omdat die kracht na de mijne werkt. Speel ik met meerdere racers, dan krijg alleen ik de extra beurt."
+    },
+    "gunk": {
+      "name": "Smurrie",
+      "description": "Andere racers krijgen -1 op hun basiszet.",
+      "notes": "Ik verlaag het aantal vakjes, niet de worp. Een 6 wordt dus geen 5 en de kracht van de Lakei werkt gewoon."
+    },
+    "hare": {
+      "name": "Haas",
+      "description": "Ik krijg +2 op mijn basiszet. Als ik aan het begin van mijn beurt alleen aan kop lig, sla ik mijn basiszet over.",
+      "notes": ""
+    },
+    "heckler": {
+      "name": "Opstoker",
+      "description": "Als een racer zijn beurt eindigt binnen 1 vakje van waar hij begon, verplaats ik 2 vakjes.",
+      "notes": "Dit geldt ook voor racers die overeind komen nadat ze gestruikeld zijn."
+    },
+    "huge-baby": {
+      "name": "Megababy",
+      "description": "Niemand mag ooit op mijn vakje staan, behalve op de start. Als dat toch zou gebeuren, zet die racer dan op het vakje achter mij.",
+      "notes": "Achter mij gezet worden telt niet als verplaatsen; het is alsof de racer daar geëindigd is. Als ik op het vakje van de Banaan eindig en de Banaan achter mij wordt gezet, telt dat als inhalen en struikel ik."
+    },
+    "hypnotist": {
+      "name": "Hypnotiseur",
+      "description": "Aan het begin van mijn beurt mag ik een racer naar mijn vakje teleporteren.",
+      "notes": ""
+    },
+    "inchworm": {
+      "name": "Landmeter",
+      "description": "Als een andere racer een 1 gooit voor zijn basiszet, slaat die racer die zet over en verplaats ik 1 vakje.",
+      "notes": "Is de Kapitein ook in de race, dan verplaats ik eerst 1 vakje en is daarna de Kapitein aan de beurt."
+    },
+    "lackey": {
+      "name": "Lakei",
+      "description": "Als een andere racer een 6 gooit voor zijn basiszet, verplaats ik 2 vakjes voordat die racer verplaatst.",
+      "notes": ""
+    },
+    "leaptoad": {
+      "name": "Hoppad",
+      "description": "Tijdens het verplaatsen sla ik vakjes met andere racers over.",
+      "notes": "Ook als ik achteruit ga."
+    },
+    "legs": {
+      "name": "Benen",
+      "description": "In plaats van te gooien voor mijn basiszet mag ik 5 vakjes verplaatsen.",
+      "notes": "Dit telt als mijn basiszet, dus de Smurrie kan hem verlagen en de Coach kan hem verhogen."
+    },
+    "loveable-loser": {
+      "name": "Lieflijke Loser",
+      "description": "Als ik aan het begin van mijn beurt als enige laatste sta, krijg ik een fiche van 1 punt.",
+      "notes": ""
+    },
+    "magician": {
+      "name": "Goochelaar",
+      "description": "Ik mag tot twee keer opnieuw gooien voor mijn basiszet.",
+      "notes": "Ik moet mijn laatste worp gebruiken."
+    },
+    "mastermind": {
+      "name": "Meesterbrein",
+      "description": "Aan het begin van mijn eerste beurt voorspel ik welke racer gaat winnen. Als ik gelijk heb, eindigt de race meteen en word ik 2e.",
+      "notes": "Als ik mezelf voorspel, kan ik zowel 1e als 2e worden."
+    },
+    "mouth": {
+      "name": "M.O.N.D.",
+      "description": "Als ik eindig op een vakje met precies 1 andere racer, is die racer uitgeschakeld.",
+      "notes": "Als ik zoveel racers opeet dat niemand als tweede finisht, krijgt niemand die punten. Blijft er maar één racer over, dan eindigt de race meteen en krijgt die racer de 1e of 2e plaats, afhankelijk van welke nog vrij is."
+    },
+    "party-animal": {
+      "name": "Feestbeest",
+      "description": "Aan het begin van mijn beurt verplaatsen alle racers 1 vakje naar mij toe. Elke andere racer op mijn vakje geeft mij +1 op mijn basiszet.",
+      "notes": "Als de Megababy zo op mijn vakje komt feesten, wordt iedereen daar 1 vakje teruggezet."
+    },
+    "rocket-scientist": {
+      "name": "Raketgeleerde",
+      "description": "Als ik gooi voor mijn basiszet, mag ik het dubbele aantal vakjes verplaatsen. Als ik dat doe, struikel ik.",
+      "notes": "Ik gooi eerst en beslis DAARNA."
+    },
+    "romantic": {
+      "name": "Romanticus",
+      "description": "Als iemand eindigt op een vakje met precies 1 andere racer, verplaats ik 2 vakjes.",
+      "notes": ""
+    },
+    "scoocher": {
+      "name": "Schuiver",
+      "description": "Als de kracht van een andere racer in werking treedt, verplaats ik 1 vakje.",
+      "notes": "Bij de Smurrie verplaats ik 1 vakje voor elke -1 op een basiszet, bij de Dobbeldealer voor elke nieuwe worp en bij de Hoppad voor elk overgeslagen vakje. Twee bezette vakjes achter elkaar zijn twee zetten van 1. Ook bij elke nieuwe worp van de Goochelaar verplaats ik, zelfs als die niet wordt gebruikt."
+    },
+    "sisyphus": {
+      "name": "Sisyphus",
+      "description": "Vóór mijn race pak ik 4 fiches van 1 punt. Als ik een 6 gooi voor mijn basiszet, verplaats ik niet, maar teleporteer ik naar de start en verlies ik 1 fiche van 1 punt.",
+      "notes": "Gooi ik vaker dan vier keer een 6, dan blijf ik punten verliezen zolang ik ze heb. Na het teleporteren heb ik geen basiszet meer."
+    },
+    "skipper": {
+      "name": "Kapitein",
+      "description": "Als iemand een 1 gooit voor zijn basiszet, ben ik als volgende aan de beurt.",
+      "notes": "Na mij gaat het spel verder met de speler links van mij, tenzij ik een 1 gooi en nog een keer mag!"
+    },
+    "stickler": {
+      "name": "Pietlut",
+      "power": "NOU EIGENLIJK...",
+      "description": "Andere racers kunnen de finishlijn alleen over als ze exact het cijfer gooien dat ze nodig hebben. Als ze te hoog gooien, verplaatsen ze niet.",
+      "notes": "Dit geldt voor elke manier van verplaatsen, dus ook door krachten. De Duellist kan bijvoorbeeld niet finishen door op het laatste vakje een duel te winnen.",
+      "official": true
+    },
+    "suckerfish": {
+      "name": "Zuigbaars",
+      "description": "Als een racer op mijn vakje verplaatst, mag ik meeverplaatsen naar zijn nieuwe vakje.",
+      "notes": "Als ik eenmaal met een racer meega, moet ik zijn hele zet meegaan. Ik mag met deze kracht over de finish gaan."
+    },
+    "third-wheel": {
+      "name": "Derde Wiel",
+      "description": "Aan het begin van mijn beurt mag ik teleporteren naar een vakje met precies 2 racers.",
+      "notes": "Daarna heb ik gewoon nog mijn basiszet."
+    },
+    "twin": {
+      "name": "Tweeling",
+      "power": "DUBBEL PLEZIER",
+      "description": "Vóór mijn race mag ik een racer kiezen die eerder een race gewonnen heeft en met die kracht racen.",
+      "notes": "Ik gebruik gewoon mijn eigen pion. Krachten die “vóór mijn race” werken, krijg ik ook.",
+      "official": true
+    },
+    "bite-mark": {
+      "description": "Als ik een 1 of 2 gooi voor mijn basiszet, verander ik in een W.E.R.E.M.O.U.T.H. die elke racer uitschakelt die ik inhaal.",
+      "notes": "Ik heb een speciale pion: zet die neer zodra ik verander! Ik blijf de rest van de race veranderd. Ik verander vóór mijn zet, dus ik kan meteen beginnen met uitschakelen."
+    },
+    "blunderdog": {
+      "description": "Als ik op de laatste plaats sta, verdrievoudig ik de worp voor mijn basiszet. Zo niet, dan ga ik met mijn basiszet achteruit.",
+      "notes": "Achteruit verdrievoudig ik niet. Twee keer omgekeerd is gewoon weer vooruit!"
+    },
+    "cheatah": {
+      "description": "In plaats van te gooien voor mijn basiszet, leg ik mijn dobbelsteen stiekem op een getal naar keuze. Als de speler rechts van mij het getal raadt, verplaats ik niet.",
+      "notes": "Dit telt niet als een worp voor krachten die daarop reageren."
+    },
+    "critic": {
+      "description": "Ik mag racers die voor mij liggen één keer per beurt opnieuw laten gooien voor hun basiszet.",
+      "notes": ""
+    },
+    "diva": {
+      "description": "Als ik aan het begin van mijn beurt op de laatste plaats sta, wissel ik van vakje met de koploper. Anders wissel ik met de racer op de laatste plaats.",
+      "notes": "Dit is teleporteren. We wisselen tegelijk, dus ik deel nooit een vakje met de andere racer. Bij een gelijke stand aan kop of op de laatste plaats kies ik."
+    },
+    "doppelgangster": {
+      "description": "De racer die als 1e finisht, is in plaats daarvan uitgeschakeld. Ik krijg zijn kracht.",
+      "notes": "De uitgeschakelde racer finisht niet en krijgt dus geen punten; krachten zoals die van het Meesterbrein werken dan niet. Krachten die buiten de race zelf werken, zoals die van Re-Runner, kan ik niet gebruiken. Die van Kraken wel, ook als die al gebruikt is. Als ik zelf als eerste finish, ben ik inderdaad uitgeschakeld."
+    },
+    "gloth": {
+      "description": "Ik krijg -1 op mijn basiszet. Als ik aan het einde van de race niet voorbij de tweede bocht ben, krijg ik 3 punten.",
+      "notes": "Op de tweede bocht staan mag. Ik krijg de punten ook als Spoilsport de race afblaast."
+    },
+    "hog-knight": {
+      "description": "Ik begin mijn race op een zwijn dat zijn berijder +2 op de basiszet geeft. Als een racer op het vakje van het zwijn eindigt, neemt die het over.",
+      "notes": "Ja, ik krijg twee pionnen. Het zwijn telt niet als racer voor krachten; het geeft alleen zijn berijder +2. Een racer op een zwijn kan gewoon struikelen. Als Understudy mij kopieert, zoek dan iets dat als tweede zwijn kan dienen. En ja, dan kan iemand op twee zwijnen rijden. Mijn kracht werkt “vóór de race”, dus Doppelgängster krijgt geen zwijn."
+    },
+    "hopfrog": {
+      "description": "Als ik mijn beurt 1 vakje achter een racer eindig, krijg ik een extra beurt.",
+      "notes": "Een vakje met meerdere racers telt ook."
+    },
+    "hotel": {
+      "description": "Als een racer op mijn vakje eindigt, betaalt die mij 1 punt. Kan dat niet, dan struikelt die racer.",
+      "notes": "Mijn gasten mogen gerust wisselgeld vragen. Graag zelfs."
+    },
+    "icarus": {
+      "description": "Ik krijg +3 op mijn basiszet. Als ik een 6 gooi voor mijn basiszet, ben ik uitgeschakeld.",
+      "notes": ""
+    },
+    "kingtripper": {
+      "description": "Aan het begin van mijn beurt mag ik de koploper laten struikelen.",
+      "notes": "Bij een gelijke stand kies ik."
+    },
+    "kraken": {
+      "description": "Eén keer per race mag ik aan het begin van mijn beurt alle andere racers naar mijn vakje teleporteren en laten struikelen.",
+      "notes": "Iedereen teleporteert tegelijk, dus krachten die reageren op samen op een vakje eindigen, werken niet."
+    },
+    "le-saboteur": {
+      "description": "Als een andere racer een 3 gooit voor zijn basiszet, gaat die in plaats daarvan achteruit.",
+      "notes": "Twee keer omgekeerd is gewoon weer vooruit! Als iets anders het aantal vakjes aanpast, gaat de racer dat aangepaste aantal achteruit, niet alleen 3. Show-Off gaat het hele totaal achteruit zodra er ergens een 3 is gegooid. Heeft Mr. Dice Guy een 3 tussen zijn worpen, dan gaat hij achteruit, ook als hij die 3 niet gebruikt. Als een racer bij een 3 iets doet dat geen verplaatsing is, werkt mijn kracht niet."
+    },
+    "magical-athlete": {
+      "description": "Als ik dit gooi voor mijn basiszet:\n1: Ik verplaats 7 vakjes.\n2: De racer op de laatste plaats teleporteert naar mij.\n3: Ik teleporteer naar een andere racer en laat die struikelen.\n4: Ik verplaats 4 vakjes en krijg een extra beurt.\n5: De koploper gaat 5 vakjes achteruit.\n6: Ik verplaats 6 vakjes en laat iedereen struikelen die ik inhaal.",
+      "notes": "2: Bij een gelijke stand komen ze allemaal tegelijk.\n3: Staan er meerdere racers op dat vakje, dan struikelen ze allemaal.\n5: Bij een gelijke stand gaan ze allemaal achteruit."
+    },
+    "mole": {
+      "description": "Als er binnen 1 vakje van mij geen racers staan, mag ik in plaats van te gooien voor mijn basiszet 6 vakjes verplaatsen.",
+      "notes": "Dit telt nog steeds als mijn basiszet."
+    },
+    "mr-dice-guy": {
+      "description": "Ik gooi met alle zes de dobbelstenen voor mijn basiszet en kies een getal dat vaker dan één keer is gegooid.",
+      "notes": "Ik leen de dobbelstenen van de andere spelers en geef ze altijd terug! Gooi ik van elk getal één… dan verplaats ik niet. Alle dobbelstenen tellen als gegooid voor krachten die daarop reageren."
+    },
+    "mush": {
+      "description": "Als ik een 1 of 2 gooi voor mijn basiszet, trek ik een racerkaart en heb ik die kracht voor de rest van de race.",
+      "notes": "Ik krijg de nieuwe kracht vóór ik verplaats. Gooi ik vaker een 1 of 2, dan komen er krachten bij. Krachten die buiten de race zelf werken, zoals die van Re-Runner, kan ik niet gebruiken. Wie mij kopieert, krijgt mijn extra krachten niet. Als krachten echt niet samengaan, zoals die van Mr. Dice Guy en Cheatah, kies ik."
+    },
+    "nemesis": {
+      "description": "Als een andere racer gooit voor zijn basiszet, mag ik ook gooien. Gooi ik hetzelfde, dan verplaats ik dat aantal vakjes.",
+      "notes": "Eerst verplaatst de ander, dan ik."
+    },
+    "nepo-baby": {
+      "description": "Ik begin de race op de eerste bocht van de baan.",
+      "notes": ""
+    },
+    "null": {
+      "description": "Racers die voor mij liggen krijgen -1 op hun basiszet en hebben geen kracht.",
+      "notes": "Racers die mij tijdens hun zet inhalen, krijgen de -1 dan nog niet. Ze verliezen wel meteen hun kracht, dus W.E.R.E.M.O.U.T.H. schakelt mij niet uit. Krachten die buiten de race zelf werken, zoals die van Re-Runner, werken gewoon."
+    },
+    "overtaker": {
+      "description": "Ik krijg +1 op mijn basiszet voor elke racer die voor mij ligt.",
+      "notes": "Racers die al gefinisht zijn, tellen niet mee."
+    },
+    "party-pooper": {
+      "description": "Elke 6 moet opnieuw gegooid worden. Als dat gebeurt, verplaats ik 1 vakje.",
+      "notes": "Dit geldt voor alle worpen, niet alleen voor basiszetten."
+    },
+    "penguin": {
+      "description": "Als een racer mij inhaalt, struikel ik. Als ik gestruikeld ben, sla ik mijn basiszet niet over, maar verdubbel ik mijn worp.",
+      "notes": "Na mijn basiszet sta ik weer overeind."
+    },
+    "re-runner": {
+      "description": "Na mijn eerste race doe ik in alle volgende races mee als extra racer van mijn speler.",
+      "notes": "Vanaf dan race je met twee racers: met mij en met een racer naar keuze. De volgorde bepaal ik als ik ze onthul. Ik maak de beurt van de ene racer helemaal af voordat de andere begint."
+    },
+    "show-off": {
+      "description": "Na mijn worp voor mijn basiszet mag ik blijven gooien en elke worp bij mijn zet optellen. Gooi ik ooit hetzelfde of lager, dan verplaats ik niet.",
+      "notes": "Ik doe één basiszet als ik klaar ben met gooien, niet na elke worp."
+    },
+    "soulmate": {
+      "description": "Vóór mijn race kies ik een racer van een tegenstander. Als ik mijn beurt binnen 5 vakjes van die racer begin, teleporteer ik naar zijn vakje.",
+      "notes": "Ik kan vooruit of achteruit teleporteren."
+    },
+    "speed-demon": {
+      "description": "Ik krijg +1 op mijn basiszet voor elk punt van mijn speler. Als ik aan het begin van mijn beurt 4 of meer vakjes voorsprong heb, ben ik uitgeschakeld.",
+      "notes": ""
+    },
+    "spoilsport": {
+      "description": "Als alle andere racers aan het begin van mijn beurt 5 of meer vakjes voor mij liggen, wordt de race afgeblazen en krijg ik 3 punten.",
+      "notes": "Niemand krijgt punten voor de 1e of 2e plaats, behalve wie al gefinisht is. Leg ongebruikte fiches voor de 1e en 2e plaats terug in de doos."
+    },
+    "stepdad": {
+      "description": "De racer links van mij krijgt +2 op zijn basiszet. Als die 1e wordt, krijg ik 3 punten.",
+      "notes": "Als mijn stiefkind wordt uitgeschakeld, krijg ik een nieuw stiefkind. In een variant met meerdere racers hoor ik zo mogelijk helemaal links te staan, zodat ik een racer van een andere speler help. Als ik finish of uitgeschakeld word, stopt mijn kracht. Sorry, kleintje."
+    },
+    "streaker": {
+      "description": "Als ik tijdens mijn basiszet één of meer racers inhaal, krijg ik 1 punt.",
+      "notes": "Ik krijg 1 punt, hoeveel racers ik ook inhaal. Leuk geprobeerd."
+    },
+    "stunner": {
+      "description": "Andere racers binnen 1 vakje van mij gooien bij elke worp een 1.",
+      "notes": ""
+    },
+    "switcharoo": {
+      "description": "Als ik mijn beurt binnen 1 vakje van een andere racer eindig, mag ik omwisselen wie welke racer speelt: die speler neemt mijn kaart en ik die van hem of haar.",
+      "notes": "De spelers ruilen echt van kaart! Iedereen heeft nu een andere racer. De pionnen blijven natuurlijk staan. Zijn er meerdere racers in de buurt, dan kies ik. Als ik met Mush ruil, krijg ik ook de extra krachten."
+    },
+    "tail": {
+      "description": "Aan het begin van mijn beurt mag ik teleporteren naar het vakje achter de eerstvolgende racer voor mij.",
+      "notes": "Daarna heb ik gewoon nog mijn basiszet."
+    },
+    "the-hose": {
+      "description": "Aan het einde van mijn beurt gooi ik een dobbelsteen en struikelt elke racer die binnen dat aantal vakjes voor mij ligt.",
+      "notes": ""
+    },
+    "understudy": {
+      "description": "Vóór mijn race kopieer ik de kracht van een racer van een tegenstander.",
+      "notes": "Ik kopieer alleen racers in deze race. Een andere racer van mijn eigen speler mag ook. Krachten die na de race werken, zoals die van Re-Runner, kan ik niet gebruiken. Krachten die vóór de race werken, zoals die van het Ei, wel. Als ik Hog Knight kopieer, zoek dan iets in de buurt dat voor zwijn kan spelen."
+    },
+    "twist-alchemy-lab": {
+      "description": "Zet de W.E.R.E.M.O.U.T.H. op de start. Gooi na elke beurt voor zijn zet. Elke racer die hij inhaalt, is uitgeschakeld.",
+      "notes": "Als iemand met Bite Mark racet, blijft die racen als de W.E.R.E.M.O.U.T.H., maar gaat terug naar de start en verplaatst voortaan vaker. De W.E.R.E.M.O.U.T.H. kan over de finish gaan, maar krijgt geen plaats en geen punten (tenzij een speler met Bite Mark hem speelt)."
+    },
+    "twist-bonkbug": {
+      "description": "Als een racer op een van de laatste 2 vakjes eindigt, gaat die 5 vakjes achteruit.",
+      "notes": ""
+    },
+    "twist-conveyor-belt": {
+      "description": "Teleporteer alle racers naar het eerste vakje na de start. Iedereen krijgt +3 op zijn basiszet.",
+      "notes": ""
+    },
+    "twist-curse-wands": {
+      "description": "Elke speler gooit na zijn beurt een dobbelsteen. Sla dat aantal spelers over in de beurtvolgorde.",
+      "notes": "Spelers en racers die gefinisht of uitgeschakeld zijn, tellen nog mee en gooien ook nog. Hebben spelers meerdere racers, gooi dan natuurlijk voor elke racer."
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Trek 2 Twist-kaarten en voer ze allebei op volgorde uit.",
+      "notes": ""
+    },
+    "twist-mirror-world": {
+      "description": "Draai de richting van de race om.",
+      "notes": "Staan er op dat moment meerdere racers op de start, dan bepaalt de beurtvolgorde wie er wanneer finisht: wie het eerst aan de beurt is, wint!"
+    },
+    "twist-scrying-pool": {
+      "description": "Elke racer die met zijn basiszet 6 of meer vakjes zou verplaatsen, is in plaats daarvan uitgeschakeld.",
+      "notes": ""
+    },
+    "twist-pinata": {
+      "description": "Leg een puntenfiche op elk leeg vakje na de eerste bocht. Een racer die op een vakje met een fiche eindigt, pakt die.",
+      "notes": ""
+    },
+    "twist-randomness": {
+      "description": "Alle spelers gooien hun dobbelsteen: dat getal gooien ze de rest van de race bij elke worp.",
+      "notes": "Twists zijn officieel een kracht van de baan en werken dus vóór de krachten van racers. Stunner kan de worp bijvoorbeeld nog steeds in een 1 veranderen."
+    },
+    "twist-roast-chicken": {
+      "description": "De racer op de laatste plaats verplaatst 7 vakjes.",
+      "notes": "Staan er meerdere racers op de laatste plaats, dan verplaatsen ze allemaal. Tegelijk, mocht dat uitmaken."
+    },
+    "twist-season-finale": {
+      "description": "De racers die 1e en 2e worden, racen één tegen één om beide trofeeën. Ze starten op de tweede bocht en de nummer 1 begint.",
+      "notes": "Dit telt als een nieuwe race, maar dan korter. Krachten zoals die van Nepo Baby werken dus opnieuw. Punten die andere racers op een andere manier dan met de 1e of 2e plaats kregen, houden ze."
+    },
+    "twist-swap-meet": {
+      "description": "Alle spelers trekken een nieuwe racer en mogen die ruilen met hun huidige racer.",
+      "notes": "Iedereen beslist tegelijk. Als je ruilt, begint je nieuwe racer op het vakje van de oude. Krachten van het begin van de race werken niet, maar die van het einde van de race misschien wel!"
+    },
+    "twist-time-imp": {
+      "description": "De racer die dit in gang zette, is uitgeschakeld, maar doet in de volgende race mee als extra racer van zijn speler.",
+      "notes": "Was het Mush, dan begint die met alle krachten die hij had toen hij werd uitgeschakeld."
+    }
+  }
+}

@@ -16,12 +16,46 @@ html[lang="en"] .card-name{font-size:1.7rem}
 @media(max-width:520px){.brand-logo{width:clamp(60px,20vw,90px)}.brand{gap:8px}}
 
 /* Comic titles for all supported Latin-script languages and original English card labels. */
-html:is([lang="en"], [lang="de"], [lang="fr"], [lang="es"], [lang="sv"], [lang="fi"]) :is(h1, h2, h3, .brand-title),
-:is(.card-name, #dialog-title, .power-label)[lang="en"] {
+html:not([lang="fa"]) :is(h1, h2, h3, .brand-title),
+:is(.card-name, #dialog-title, .power-label):not([lang="fa"]) {
   font-family: 'Bangers', cursive;
   font-weight: 400;
   letter-spacing: .035em;
 }
-.power-label[lang="en"] { font-size: 1rem; }
+.power-label:not([lang="fa"]) { font-size: 1rem; }
 
 .site-footer .footer-contribute{max-width:680px;margin:12px auto 0;line-height:1.9}html[lang="fa"] .footer-contribute{font-family:'Vazirmatn',sans-serif}
+
+/* Edition and card-type switches */
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.edition-picker{display:inline-flex;max-width:100%;margin-top:18px;padding:5px;gap:5px;background:#fff;border:2px solid var(--ink);border-radius:16px;box-shadow:3px 4px 0 #ded9f0}
+.edition-picker label,.type-picker label{position:relative;cursor:pointer}
+.edition-picker input,.type-picker input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.edition-picker span{display:flex;align-items:center;justify-content:center;height:100%;min-height:44px;padding:8px 20px;border-radius:10px;font-weight:700;line-height:1.3;text-align:center;transition:background .18s}
+.edition-picker label:hover span{background:#f0edf8}
+.edition-picker input:checked+span{background:var(--yellow);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.edition-picker input:focus-visible+span,.type-picker input:focus-visible+span{outline:3px solid var(--purple);outline-offset:2px}
+#second-wind-tools{margin-top:16px}
+.type-picker{display:flex;flex-wrap:wrap;gap:8px}
+.type-picker span{display:block;padding:7px 14px;border:1.5px solid #cfcbe0;border-radius:99px;background:#fff;font-size:.95rem;font-weight:600}
+.type-picker label:hover span{border-color:var(--purple)}
+.type-picker input:checked+span{background:var(--purple);border-color:var(--purple);color:#fff}
+.track-info{margin-top:14px;padding:10px 16px;background:#fff7d6;border:1px solid #e8d58c;border-radius:12px}
+.track-info summary{cursor:pointer;font-weight:700}
+.track-info p{margin:8px 0;line-height:1.7}
+
+/* Twist cards are landscape */
+.twist-card{--accent:#fff0ba}
+.twist-card .card-art{padding:34px 16px 20px}
+.twist-card .card-image{width:100%;max-width:230px}
+.twist-card .card-image img{width:100%;aspect-ratio:711/392}
+dialog.is-twist .dialog-content{grid-template-columns:minmax(0,320px) 1fr}
+.ability,#dialog-ability,#dialog-notes{white-space:pre-line}
+#dialog-title:has(+#dialog-original:not([hidden])){margin-bottom:0}
+#dialog-original{margin:0 0 14px;color:var(--muted);font-weight:600}
+#dialog-source{margin:-6px 0 0;color:var(--muted);font-size:.875rem}
+@media(max-width:760px){dialog.is-twist .dialog-content{grid-template-columns:1fr}dialog.is-twist .dialog-content img{max-width:320px;margin:auto}}
+@media(max-width:520px){.edition-picker{display:flex}.edition-picker label{flex:1 1 0;min-width:0}.edition-picker span{padding:8px 6px;font-size:.95rem;overflow-wrap:anywhere}.racer-card.twist-card{grid-template-columns:1fr}.twist-card .card-art{min-height:0}}
+[dir="rtl"] :is(.card-name,#dialog-title,#dialog-original){text-align:right}
+.name-bracket{font-family:'Nunito',sans-serif;font-style:normal;font-weight:800;font-size:.95em;letter-spacing:0}
+.name-bracket:first-child{margin-right:-.02em}.name-bracket:last-child{margin-left:.03em}

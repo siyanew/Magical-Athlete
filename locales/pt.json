@@ -1,0 +1,384 @@
+{
+  "language": "pt",
+  "direction": "ltr",
+  "ui": {
+    "title": "Magical Athlete",
+    "heading": "Encontre sua carta",
+    "language": "Idioma",
+    "searchLabel": "Buscar nomes e poderes",
+    "searchPlaceholder": "Digite um nome ou poder…",
+    "searchHint": "Nome da carta ou poder",
+    "clearSearch": "Limpar busca",
+    "cardsLabel": "Cartas de corredor",
+    "count": "{count} cartas",
+    "filteredCount": "{count} de {total} cartas",
+    "viewCard": "Ver a carta {name}",
+    "cardImage": "Carta {name}",
+    "notes": "Nota de regra",
+    "emptyTitle": "Esta carta está se escondendo!",
+    "emptyDescription": "Tente outro nome ou outra palavra.",
+    "resetSearch": "Mostrar todas as cartas",
+    "close": "Fechar carta",
+    "loadError": "Não foi possível carregar as cartas. Tente de novo.",
+    "retry": "Tentar de novo",
+    "footerContribute": "Quer adicionar um idioma, sugerir uma mudança ou relatar um problema?",
+    "footerGitHub": "Ver o projeto no GitHub",
+    "editionLabel": "Escolha um jogo",
+    "editionFirst": "Magical Athlete",
+    "editionSecond": "Second Wind",
+    "editionBoth": "Os dois jogos",
+    "typeLabel": "Tipo de carta",
+    "typeAll": "Todas as cartas",
+    "typeRacers": "Corredores",
+    "typeTwists": "Cartas Twist",
+    "twist": "Twist",
+    "searchBoth": "Buscar nos dois jogos",
+    "secondInfoTitle": "Novidades das pistas de Second Wind",
+    "secondInfoTwist": "Twist: quando o primeiro corredor passar pelo twist, comprem uma carta Twist e façam o que ela diz. Só se compra uma por corrida, a não ser que uma carta diga o contrário.",
+    "secondInfoWhirl": "Whirl: quando um corredor para em uma casa com redemoinho, ele se teletransporta para a outra ponta, para a frente ou para trás.",
+    "official": "Texto oficial da carta",
+    "unofficial": "Tradução não oficial"
+  },
+  "cards": {
+    "alchemist": {
+      "description": "Quando tiro 1 ou 2 no meu movimento principal, posso andar 4 casas em vez disso.",
+      "notes": ""
+    },
+    "baba-yaga": {
+      "description": "Faço tropeçar qualquer corredor que pare na minha casa, ou quando eu paro na casa dele.",
+      "notes": "Se eu dividir a casa com Duelist, podemos duelar, mas Duelist tropeça mesmo assim. Hypnotist pode me teletransportar para a casa dele, mas também tropeça."
+    },
+    "banana": {
+      "description": "Faço tropeçar qualquer corredor que me ultrapasse.",
+      "notes": ""
+    },
+    "blimp": {
+      "description": "Quando começo meu turno antes da segunda curva da pista, ganho +3 no meu movimento principal. Na curva ou depois dela, fico com -1.",
+      "notes": ""
+    },
+    "centaur": {
+      "description": "Quando ultrapasso um corredor, ele volta 2 casas.",
+      "notes": "Nenhum corredor pode ser empurrado para trás da Largada."
+    },
+    "cheerleader": {
+      "description": "No começo do meu turno, posso fazer quem está em último lugar andar 2 casas. Se eu fizer isso, ando 1.",
+      "notes": "Se houver empate em último, todos andam, mas eu ando só 1. Se eu torcer por mim mesmo, são dois movimentos separados: primeiro 2, depois 1."
+    },
+    "coach": {
+      "description": "Todos na minha casa ganham +1 no movimento principal, inclusive eu.",
+      "notes": "Sim, eu também aproveito o meu próprio poder."
+    },
+    "copy-cat": {
+      "description": "Tenho o poder do corredor que está na liderança. Se houver empate, eu escolho.",
+      "notes": "Tenho sempre o poder do líder, mesmo fora do meu turno. Se houver conflito entre nós, vale o poder do original. Nunca copio poderes do tipo “antes da minha corrida”. Com a liderança empatada, não posso trocar de poder no meio de uma ação."
+    },
+    "dicemonger": {
+      "description": "Qualquer um pode rolar de novo o dado do movimento principal uma vez por turno. Quando outro corredor faz isso, ando 1 casa.",
+      "notes": "Quando alguém rola de novo, eu ando antes dele."
+    },
+    "duelist": {
+      "description": "Sempre que um corredor dividir a casa comigo, posso gritar DUELO! Nós dois rolamos os dados e quem tirar o maior número anda 2 casas. Eu venço os empates.",
+      "notes": "Posso duelar várias vezes por turno, mesmo fora do meu, sempre que dividir a casa com alguém. Só não posso interromper uma ação em andamento, como entre a rolagem e o movimento."
+    },
+    "egg": {
+      "description": "Antes da minha corrida, compro 3 novos corredores do baralho e escolho um. Fico com os poderes dele.",
+      "notes": "Continuo usando a minha peça. Também recebo os poderes do tipo “antes da minha corrida”."
+    },
+    "flip-flop": {
+      "description": "Posso deixar de rolar o dado do meu movimento principal e, em vez disso, trocar de casa com outro corredor.",
+      "notes": "A troca é um teletransporte, não um movimento, e eu não rolo o dado. Trocamos ao mesmo tempo, então nunca divido a casa com o outro corredor."
+    },
+    "genius": {
+      "description": "Posso prever o número que vou tirar no meu movimento principal. Se eu acertar, jogo mais um turno.",
+      "notes": "Se eu prever um 1 e acertar numa corrida com Skipper, o próximo turno é de Skipper, porque o poder dele é ativado depois do meu. Se eu controlar vários corredores, só Genius ganha o turno extra."
+    },
+    "gunk": {
+      "description": "Os outros corredores ficam com -1 no movimento principal.",
+      "notes": "Isso diminui as casas andadas, não o número do dado. Um 6 não vira 5, então o poder de Lackey continua valendo."
+    },
+    "hare": {
+      "description": "Ganho +2 no meu movimento principal. Se eu começar meu turno sozinho na liderança, pulo o meu movimento principal.",
+      "notes": ""
+    },
+    "heckler": {
+      "description": "Quando um corredor termina o turno a até 1 casa de onde começou, ando 2 casas.",
+      "notes": "Vale também para quem passou o turno se levantando de um tropeço."
+    },
+    "huge-baby": {
+      "description": "Ninguém pode ficar na minha casa, a não ser na Largada. Sempre que isso for acontecer, coloque o corredor na casa atrás de mim.",
+      "notes": "Ir para trás de mim não conta como movimento: é como se o corredor tivesse parado ali. Se eu parar na casa de Banana e colocá-la atrás de mim, isso conta como ultrapassagem e eu tropeço."
+    },
+    "hypnotist": {
+      "description": "No começo do meu turno, posso teletransportar um corredor para a minha casa.",
+      "notes": ""
+    },
+    "inchworm": {
+      "description": "Quando outro corredor tira 1 no movimento principal, ele perde esse movimento e eu ando 1 casa.",
+      "notes": "Se Skipper também estiver na pista, primeiro eu ando 1 casa e depois é o turno de Skipper."
+    },
+    "lackey": {
+      "description": "Quando outro corredor tira 6 no movimento principal, ando 2 casas antes de ele se mover.",
+      "notes": ""
+    },
+    "leaptoad": {
+      "description": "Enquanto me movo, pulo as casas com outros corredores.",
+      "notes": "Isso vale até quando estou andando para trás."
+    },
+    "legs": {
+      "description": "Posso deixar de rolar o dado do meu movimento principal e andar 5 casas.",
+      "notes": "Isso conta como meu movimento principal: Gunk pode diminuí-lo e Coach pode aumentá-lo."
+    },
+    "loveable-loser": {
+      "description": "No começo do meu turno, ganho 1 ficha de 1 ponto se estiver sozinho em último lugar.",
+      "notes": ""
+    },
+    "magician": {
+      "description": "Posso rolar de novo o dado do meu movimento principal até duas vezes.",
+      "notes": "Tenho que usar a última rolagem."
+    },
+    "mastermind": {
+      "description": "No começo do meu primeiro turno, prevejo qual corredor vai vencer. Se eu acertar, a corrida acaba na hora e eu fico em 2º lugar.",
+      "notes": "Se eu apostar em mim mesmo, posso ficar com o 1º e o 2º lugar."
+    },
+    "mouth": {
+      "description": "Quando paro em uma casa com exatamente 1 outro corredor, ele é eliminado da corrida.",
+      "notes": "Se eu devorar tanta gente que ninguém chegue em segundo, ninguém ganha esses pontos. Se sobrar um só corredor, a corrida acaba na hora e ele fica com o 1º ou o 2º lugar, o que ainda estiver em jogo."
+    },
+    "party-animal": {
+      "description": "No começo do meu turno, todos os corredores andam 1 casa na minha direção. Cada outro corredor na minha casa me dá +1 no movimento principal.",
+      "notes": "Se Huge Baby vier parar na minha casa assim, todos que estão nela voltam 1 casa."
+    },
+    "rocket-scientist": {
+      "description": "Posso dobrar o resultado do dado do meu movimento principal. Se eu fizer isso, tropeço.",
+      "notes": "Primeiro eu rolo, DEPOIS decido."
+    },
+    "romantic": {
+      "description": "Quando alguém para em uma casa com exatamente 1 outro corredor, ando 2 casas.",
+      "notes": "Meu poder não é ativado se dois corredores se moverem juntos ao mesmo tempo, como com Party Animal ou Suckerfish."
+    },
+    "scoocher": {
+      "description": "Quando o poder de outro corredor acontece, ando 1 casa.",
+      "notes": "Com Gunk, ando 1 casa para cada -1 aplicado a um movimento principal. Com Dicemonger, a cada nova rolagem. Com Leaptoad, a cada casa pulada: duas casas ocupadas seguidas são dois movimentos de 1. Também ando a cada nova rolagem de Magician, mesmo que ela não seja usada."
+    },
+    "sisyphus": {
+      "description": "Antes da minha corrida, pego 4 fichas de 1 ponto. Quando tiro 6 no meu movimento principal, em vez de andar, me teletransporto para a Largada e perco 1 ficha de 1 ponto.",
+      "notes": "Se eu tirar mais de quatro 6, continuo perdendo pontos enquanto tiver algum. Depois de me teletransportar, não faço meu movimento principal."
+    },
+    "skipper": {
+      "description": "Quando alguém tira 1 no movimento principal, sou o próximo a jogar.",
+      "notes": "Depois de mim, a ordem continua à minha esquerda, a não ser que eu tire 1 e jogue de novo!"
+    },
+    "stickler": {
+      "description": "Os outros corredores só podem cruzar a linha de chegada andando o número exato de casas que falta. Se passarem do ponto, não se movem.",
+      "notes": "Vale para qualquer movimento, inclusive por poderes. Duelist, por exemplo, não pode cruzar a linha de chegada vencendo um duelo na última casa."
+    },
+    "suckerfish": {
+      "description": "Quando um corredor na minha casa se move, posso ir junto com ele.",
+      "notes": "Se eu começar a me mover com um corredor, tenho que ir até o fim do movimento dele. Posso cruzar a linha de chegada com este poder. Chegamos ao mesmo tempo, mas o corredor que eu sigo vem primeiro na ordem de chegada e na ativação de poderes."
+    },
+    "third-wheel": {
+      "description": "No começo do meu turno, posso me teletransportar para qualquer casa com exatamente 2 corredores.",
+      "notes": "Depois do teletransporte, ainda faço meu movimento principal."
+    },
+    "twin": {
+      "description": "Antes da minha corrida, posso escolher um corredor que venceu uma corrida anterior e correr com os poderes dele.",
+      "notes": "Continuo usando a minha peça. Também recebo os poderes do tipo “antes da minha corrida”."
+    },
+    "bite-mark": {
+      "description": "Quando tiro 1 ou 2 no meu movimento principal, me transformo em um W.E.R.E.M.O.U.T.H. que elimina todos os corredores que eu ultrapassar.",
+      "notes": "Tenho uma peça especial: quando eu me transformar, me troque por ela! Fico transformado até o fim da corrida. Eu me transformo antes de andar, então já posso sair eliminando corredores."
+    },
+    "blunderdog": {
+      "description": "Quando estou em último lugar, triplico o dado do meu movimento principal. Quando não estou, meu movimento principal é para trás.",
+      "notes": "Não triplico quando ando para trás. Se um movimento for invertido duas vezes, ele vai para a frente!"
+    },
+    "cheatah": {
+      "description": "Em vez de rolar o dado do meu movimento principal, coloco o dado em segredo no número que eu quiser. Se o jogador à minha direita adivinhar o número, não ando.",
+      "notes": "Isso não conta como rolagem para ativar poderes."
+    },
+    "critic": {
+      "description": "Uma vez por turno, posso fazer os corredores à minha frente rolarem de novo o dado do movimento principal.",
+      "notes": ""
+    },
+    "diva": {
+      "description": "Se eu estiver em último lugar no começo do meu turno, troco de casa com o líder. Se não, troco com o corredor em último lugar.",
+      "notes": "Isso conta como teletransporte. Trocamos ao mesmo tempo, então nunca divido a casa com o outro corredor. Se houver empate na liderança ou em último, eu escolho."
+    },
+    "doppelgangster": {
+      "description": "O corredor que terminar em 1º é eliminado, e eu fico com o poder dele.",
+      "notes": "O corredor eliminado não termina a corrida, então não ganha pontos nem ativa poderes como o de Mastermind. Não posso usar poderes que funcionam fora da corrida, como o de Re-Runner. Posso usar o de Kraken mesmo que ele já tenha usado. Se eu terminar em primeiro, pois é: sou eliminado."
+    },
+    "gloth": {
+      "description": "Fico com -1 no meu movimento principal. Se eu não tiver passado da segunda curva quando a corrida acabar, ganho 3 pontos.",
+      "notes": "Estar bem na segunda curva vale. Também ganho os pontos se Spoilsport cancelar a corrida."
+    },
+    "hog-knight": {
+      "description": "Começo a corrida montado em um porco que dá +2 no movimento principal de quem o monta. Quando um corredor para na casa do porco, fica com ele.",
+      "notes": "Sim, tenho duas peças. O porco não é um corredor para ativar poderes, só dá +2 a quem está montado. Quem está no porco pode tropeçar. Se Understudy me copiar, arranjem outra peça para servir de porco. E sim, aí alguém pode montar em dois. Meu poder é do tipo “antes da corrida”, então Doppelgängster não ganha porco."
+    },
+    "hopfrog": {
+      "description": "Quando termino meu turno 1 casa atrás de um corredor, jogo um turno extra.",
+      "notes": "Vale também uma casa com vários corredores."
+    },
+    "hotel": {
+      "description": "Quando um corredor para na minha casa, ele me paga 1 ponto. Se não puder, tropeça.",
+      "notes": "Meus hóspedes podem pedir troco. Aliás, fiquem à vontade."
+    },
+    "icarus": {
+      "description": "Ganho +3 no meu movimento principal. Se eu tirar 6 no meu movimento principal, sou eliminado.",
+      "notes": ""
+    },
+    "kingtripper": {
+      "description": "No começo do meu turno, posso fazer o líder tropeçar.",
+      "notes": "Se houver empate, eu escolho."
+    },
+    "kraken": {
+      "description": "Uma vez por corrida, no começo do meu turno, posso teletransportar todos os outros corredores para a minha casa e fazê-los tropeçar.",
+      "notes": "Todos se teletransportam ao mesmo tempo, então poderes ligados a parar juntos em uma casa não são ativados."
+    },
+    "le-saboteur": {
+      "description": "Quando outro corredor tira 3 no movimento principal, ele anda para trás.",
+      "notes": "Se um movimento for invertido duas vezes, ele vai para a frente! Se algo mudar o número de casas, o corredor volta esse número, e não só 3. Show-Off volta o total inteiro se sair um 3 em qualquer momento. Se Mr. Dice Guy tiver um 3 entre os resultados, anda para trás mesmo sem usar o 3. Se o poder de um corredor fizer algo com o 3 que não seja um movimento, o meu não é ativado."
+    },
+    "magical-athlete": {
+      "description": "Conforme o que eu tirar no meu movimento principal:\n1: Ando 7 casas.\n2: O corredor em último lugar se teletransporta até mim.\n3: Me teletransporto até outro corredor e o faço tropeçar.\n4: Ando 4 casas e jogo um turno extra.\n5: O líder volta 5 casas.\n6: Ando 6 casas e faço tropeçar todos que eu ultrapassar.",
+      "notes": "2: Se houver empate, todos vêm ao mesmo tempo.\n3: Se houver mais de um corredor na casa, todos tropeçam.\n5: Se houver empate, todos voltam."
+    },
+    "mole": {
+      "description": "Se não houver nenhum corredor a até 1 casa de mim, posso deixar de rolar o dado do meu movimento principal e andar 6 casas.",
+      "notes": "Isso ainda conta como meu movimento principal."
+    },
+    "mr-dice-guy": {
+      "description": "Rolo os seis dados no meu movimento principal e escolho um número que tenha saído mais de uma vez.",
+      "notes": "Pego os dados dos outros emprestados e sempre devolvo! Se sair um de cada número… não ando. Todos os dados contam como rolados para ativar poderes."
+    },
+    "mush": {
+      "description": "Quando tiro 1 ou 2 no meu movimento principal, compro uma carta de corredor e fico com o poder dele até o fim da corrida.",
+      "notes": "Ganho o novo poder antes de andar. Se eu tirar 1 ou 2 outras vezes, vou acumulando poderes. Não posso usar poderes que funcionam fora da corrida, como o de Re-Runner. Quem me copiar não recebe os poderes que acumulei. Se dois poderes meus forem incompatíveis, como os de Mr. Dice Guy e Cheatah, eu escolho."
+    },
+    "nemesis": {
+      "description": "Quando outro corredor rola o dado do movimento principal, posso rolar também. Se eu tirar o mesmo número, ando essa quantidade de casas.",
+      "notes": "Ele anda primeiro, depois eu."
+    },
+    "nepo-baby": {
+      "description": "Começo a corrida na primeira curva da pista.",
+      "notes": ""
+    },
+    "null": {
+      "description": "Os corredores à minha frente ficam com -1 no movimento principal e sem poderes.",
+      "notes": "Quem me ultrapassa durante o movimento não sofre o -1 nele. Quem me ultrapassa perde o poder na hora, então W.E.R.E.M.O.U.T.H. não me elimina. Poderes que funcionam fora da corrida, como o de Re-Runner, continuam valendo."
+    },
+    "overtaker": {
+      "description": "Ganho +1 no meu movimento principal para cada corredor à minha frente.",
+      "notes": "Corredores que já terminaram não contam."
+    },
+    "party-pooper": {
+      "description": "Todo 6 precisa ser rolado de novo. Quando isso acontece, ando 1 casa.",
+      "notes": "Vale para todas as rolagens, não só as do movimento principal."
+    },
+    "penguin": {
+      "description": "Sempre que um corredor me ultrapassa, eu tropeço. Quando estou caído, dobro o dado do meu movimento principal em vez de perdê-lo.",
+      "notes": "Eu me levanto depois do meu movimento principal."
+    },
+    "re-runner": {
+      "description": "Depois da minha primeira corrida, participo de todas as corridas restantes como corredor extra do meu jogador.",
+      "notes": "A partir daí, você corre com dois corredores: eu e outro à sua escolha. Defino a ordem deles ao revelá-los e completo o turno do primeiro antes de passar para o segundo."
+    },
+    "show-off": {
+      "description": "Depois de rolar o dado do meu movimento principal, posso continuar rolando e somando cada resultado ao movimento. Se eu tirar um número igual ou menor que o anterior, não ando.",
+      "notes": "Faço um único movimento principal quando paro de rolar, não um a cada rolagem."
+    },
+    "soulmate": {
+      "description": "Antes da minha corrida, escolho um corredor adversário. Quando começo meu turno a até 5 casas dele, me teletransporto para a casa dele.",
+      "notes": "Posso me teletransportar para a frente ou para trás."
+    },
+    "speed-demon": {
+      "description": "Ganho +1 no meu movimento principal para cada ponto do meu jogador. Se eu estiver 4 ou mais casas na liderança no começo do meu turno, sou eliminado.",
+      "notes": ""
+    },
+    "spoilsport": {
+      "description": "Se todos os outros corredores estiverem 5 ou mais casas à minha frente no começo do meu turno, a corrida é cancelada e eu ganho 3 pontos.",
+      "notes": "Ninguém ganha pontos pelo 1º ou 2º lugar, a não ser quem já terminou. Guardem na caixa as fichas de 1º e 2º lugar que não foram usadas."
+    },
+    "stepdad": {
+      "description": "O corredor à minha esquerda ganha +2 no movimento principal. Se ele terminar em 1º, ganho 3 pontos.",
+      "notes": "Se meu enteado for eliminado, ganho um novo. Em uma variante com vários corredores, devo ser o mais à esquerda (se possível), para ajudar o corredor de outro jogador. Se eu terminar ou for eliminado, meu poder acaba. Foi mal, garoto."
+    },
+    "streaker": {
+      "description": "Quando ultrapasso um ou mais corredores no meu movimento principal, ganho 1 ponto.",
+      "notes": "Ganho 1 ponto, não importa quantos corredores eu ultrapasse no movimento. Boa tentativa."
+    },
+    "stunner": {
+      "description": "Os outros corredores a até 1 casa de mim tiram 1 em todas as rolagens.",
+      "notes": ""
+    },
+    "switcharoo": {
+      "description": "Quando termino meu turno a até 1 casa de outro corredor, posso trocar quem controla cada um: o jogador dele pega a minha carta e eu pego a dele.",
+      "notes": "Os jogadores trocam mesmo as cartas! Agora cada um tem um corredor diferente. As peças, claro, ficam nas mesmas casas. Se houver mais de um corredor ao alcance, eu escolho. Se eu trocar com Mush, também fico com os poderes acumulados."
+    },
+    "tail": {
+      "description": "No começo do meu turno, posso me teletransportar para a casa atrás do corredor mais próximo à minha frente.",
+      "notes": "Depois do teletransporte, ainda faço meu movimento principal."
+    },
+    "the-hose": {
+      "description": "No fim do meu turno, rolo um dado e faço tropeçar todos os corredores que estiverem até esse número de casas à minha frente.",
+      "notes": ""
+    },
+    "understudy": {
+      "description": "Antes da minha corrida, copio o poder de um corredor adversário.",
+      "notes": "Só copio corredores desta corrida. Também posso copiar outro corredor do meu jogador. Não posso usar poderes que funcionam depois da corrida, como o de Re-Runner, mas posso usar os de antes da corrida, como o de Egg. Se eu copiar Hog Knight, arranjem algo por perto para servir de porco."
+    },
+    "twist-alchemy-lab": {
+      "description": "Coloquem o W.E.R.E.M.O.U.T.H. na Largada. Depois de cada turno, rolem o dado para movê-lo. Todo corredor que ele ultrapassar é eliminado.",
+      "notes": "Se alguém estiver correndo com Bite Mark, continua correndo como W.E.R.E.M.O.U.T.H., mas volta para a Largada e vai se mover mais vezes. O W.E.R.E.M.O.U.T.H. pode cruzar a linha de chegada, mas não se classifica nem ganha pontos (a não ser que seja controlado por um jogador com Bite Mark)."
+    },
+    "twist-bonkbug": {
+      "description": "Quando um corredor para em uma das 2 últimas casas, volta 5 casas.",
+      "notes": ""
+    },
+    "twist-conveyor-belt": {
+      "description": "Teletransportem todos os corredores para a primeira casa depois da Largada. Todos ganham +3 no movimento principal.",
+      "notes": ""
+    },
+    "twist-curse-wands": {
+      "description": "Depois do próprio turno, cada jogador rola um dado. Pulem esse número de jogadores na ordem do turno.",
+      "notes": "Jogadores e corredores que terminaram ou foram eliminados continuam contando e rolando o dado. Se os jogadores tiverem vários corredores, rolem por cada um, claro."
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Comprem 2 cartas Twist e façam as duas, em ordem.",
+      "notes": ""
+    },
+    "twist-mirror-world": {
+      "description": "Invertam o sentido da corrida.",
+      "notes": "Se houver vários corredores na Largada nesse momento, a ordem do turno define a ordem de chegada: quem jogaria primeiro vence!"
+    },
+    "twist-scrying-pool": {
+      "description": "Todo corredor que fosse andar 6 ou mais casas no movimento principal é eliminado em vez disso.",
+      "notes": ""
+    },
+    "twist-pinata": {
+      "description": "Coloquem uma ficha de ponto em cada casa vazia depois da primeira curva. Quando um corredor para em uma casa com ficha, fica com ela.",
+      "notes": ""
+    },
+    "twist-randomness": {
+      "description": "Todos os jogadores rolam o dado: esse será o resultado de todas as suas rolagens até o fim da corrida.",
+      "notes": "Os Twists são tecnicamente um poder da pista, então valem antes dos poderes dos corredores. Stunner, por exemplo, ainda mudaria o resultado para 1."
+    },
+    "twist-roast-chicken": {
+      "description": "O corredor em último lugar anda 7 casas.",
+      "notes": "Se houver vários corredores em último lugar, todos andam. Ao mesmo tempo, se isso importar."
+    },
+    "twist-season-finale": {
+      "description": "Os corredores que terminarem em 1º e 2º disputam um mano a mano pelos dois troféus. Eles largam da segunda curva, e o 1º colocado começa.",
+      "notes": "Isso conta como uma nova corrida, só que mais rápida, então poderes como o de Nepo Baby são ativados de novo. Os pontos que os outros corredores ganharam, fora as fichas de 1º e 2º lugar, continuam com eles."
+    },
+    "twist-swap-meet": {
+      "description": "Todos os jogadores compram um novo corredor e podem trocá-lo pelo atual.",
+      "notes": "A decisão é simultânea. Se você trocar, o novo corredor começa na mesma casa do antigo. Poderes de início de corrida não são ativados, mas os de fim de corrida podem ser!"
+    },
+    "twist-time-imp": {
+      "description": "O corredor que ativou esta carta é eliminado, mas participa da próxima corrida como corredor extra do seu jogador.",
+      "notes": "Se foi Mush, ele começa com todos os poderes que tinha ao ser eliminado."
+    }
+  }
+}

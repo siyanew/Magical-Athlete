@@ -2,181 +2,596 @@
   {
     "id": "alchemist",
     "name": "Alchemist",
-    "power": "TRANSMUTE ’N‘ SCOOT"
+    "power": "TRANSMUTE ’N‘ SCOOT",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "baba-yaga",
     "name": "Baba Yaga",
-    "power": "LEG IT"
+    "power": "LEG IT",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "banana",
     "name": "Banana",
-    "power": "THE SLIP"
+    "power": "THE SLIP",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "blimp",
     "name": "Blimp",
-    "power": "BLOW IT"
+    "power": "BLOW IT",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "centaur",
     "name": "Centaur",
-    "power": "HOOFWHACK"
+    "power": "HOOFWHACK",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "cheerleader",
     "name": "Cheerleader",
-    "power": "RAH RAH"
+    "power": "RAH RAH",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "coach",
     "name": "Coach",
-    "power": "GOOD HUSTLE"
+    "power": "GOOD HUSTLE",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "copy-cat",
     "name": "Copy Cat",
-    "power": "COPY THAT"
+    "power": "COPY THAT",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "dicemonger",
     "name": "Dicemonger",
-    "power": "DICEY DEALS"
+    "power": "DICEY DEALS",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "duelist",
     "name": "Duelist",
-    "power": "DUEL!"
+    "power": "DUEL!",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "egg",
     "name": "Egg",
-    "power": "SCRAMBLE"
+    "power": "SCRAMBLE",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "flip-flop",
     "name": "Flip Flop",
-    "power": "FLOP FLIP"
+    "power": "FLOP FLIP",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "genius",
     "name": "Genius",
-    "power": "THINK GOOD"
+    "power": "THINK GOOD",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "gunk",
     "name": "Gunk",
-    "power": "GOOP ‘EM"
+    "power": "GOOP ‘EM",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "hare",
     "name": "Hare",
-    "power": "HUBRIS"
+    "power": "HUBRIS",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "heckler",
     "name": "Heckler",
-    "power": "SCHADENFREUDE"
+    "power": "SCHADENFREUDE",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "huge-baby",
     "name": "Huge Baby",
-    "power": "REALLY HUGE"
+    "power": "REALLY HUGE",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "hypnotist",
     "name": "Hypnotist",
-    "power": "HSSSSST"
+    "power": "HSSSSST",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "inchworm",
     "name": "Inchworm",
-    "power": "WRIGGLE"
+    "power": "WRIGGLE",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "lackey",
     "name": "Lackey",
-    "power": "VERY GOOD SIRE"
+    "power": "VERY GOOD SIRE",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "leaptoad",
     "name": "Leaptoad",
-    "power": "JUMPFROG"
+    "power": "JUMPFROG",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "legs",
     "name": "Legs",
-    "power": "JOG"
+    "power": "JOG",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "loveable-loser",
     "name": "Loveable Loser",
-    "power": "D’AWW"
+    "power": "D’AWW",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "magician",
     "name": "Magician",
-    "power": "POOF"
+    "power": "POOF",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "mastermind",
     "name": "Mastermind",
-    "power": "KNOW-IT-ALL"
+    "power": "KNOW-IT-ALL",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "mouth",
     "name": "M.O.U.T.H.",
-    "power": "CHOMP"
+    "power": "CHOMP",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "party-animal",
     "name": "Party Animal",
-    "power": "ANIMAL MAGNETISM"
+    "power": "ANIMAL MAGNETISM",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "rocket-scientist",
     "name": "Rocket Scientist",
-    "power": "KABLOOEY"
+    "power": "KABLOOEY",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "romantic",
     "name": "Romantic",
-    "power": "AH, LOVE!"
+    "power": "AH, LOVE!",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "scoocher",
     "name": "Scoocher",
-    "power": "SCOOCH SCOOCH"
+    "power": "SCOOCH SCOOCH",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "sisyphus",
     "name": "Sisyphus",
-    "power": "KEEP ROLLIN’"
+    "power": "KEEP ROLLIN’",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "skipper",
     "name": "Skipper",
-    "power": "SALTY DOG"
+    "power": "SALTY DOG",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "stickler",
     "name": "Stickler",
-    "power": "ACTUALLY..."
+    "power": "ACTUALLY...",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "suckerfish",
     "name": "Suckerfish",
-    "power": "SUCKER!"
+    "power": "SUCKER!",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "third-wheel",
     "name": "Third Wheel",
-    "power": "ROLL THROUGH"
+    "power": "ROLL THROUGH",
+    "edition": "first",
+    "type": "racer"
   },
   {
     "id": "twin",
     "name": "Twin",
-    "power": "DOUBLE DIP"
+    "power": "DOUBLE DIP",
+    "edition": "first",
+    "type": "racer"
+  },
+  {
+    "id": "bite-mark",
+    "name": "Bite Mark",
+    "power": "HUUAARRGGHHH!!!!",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "blunderdog",
+    "name": "Blunderdog",
+    "power": "BLUNDERTRAIL",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "cheatah",
+    "name": "Cheatah",
+    "power": "SLEIGHT OF PAW",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "critic",
+    "name": "Critic",
+    "power": "BON MOTS",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "diva",
+    "name": "Diva",
+    "power": "QUELLE DRAMATIQUE!",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "doppelgangster",
+    "name": "Doppelgängster",
+    "power": "TAKE A DIVE",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "gloth",
+    "name": "Gloth",
+    "power": "GLORPOR",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "hog-knight",
+    "name": "Hog Knight",
+    "power": "PIGGYBACK",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "hopfrog",
+    "name": "Hopfrog",
+    "power": "BOIOIOING",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "hotel",
+    "name": "Hotel",
+    "power": "MONOPOLIZE",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "icarus",
+    "name": "Icarus",
+    "power": "FLIGHT RISK",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "kingtripper",
+    "name": "Kingtripper",
+    "power": "REGISLIDE",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "kraken",
+    "name": "Kraken",
+    "power": "GET OVER HERE",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "le-saboteur",
+    "name": "Le Saboteur",
+    "power": "TROIS REVOIR",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "magical-athlete",
+    "name": "Magical Athlete",
+    "power": "FLEXOMANCY",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "mole",
+    "name": "Mole",
+    "power": "TUNNELIN’",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "mr-dice-guy",
+    "name": "Mr. Dice Guy",
+    "power": "YES! MORE!",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "mush",
+    "name": "Mush",
+    "power": "GLOBSTER MASH",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "nemesis",
+    "name": "Nemesis",
+    "power": "GRUDGE MATCH",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "nepo-baby",
+    "name": "Nepo Baby",
+    "power": "HUGELY RICH",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "null",
+    "name": "<NULL>",
+    "power": "[VOID]",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "overtaker",
+    "name": "Overtaker",
+    "power": "SKULLDIGGERY",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "party-pooper",
+    "name": "Party Pooper",
+    "power": "NOISE COMPLAINT",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "penguin",
+    "name": "Penguin",
+    "power": "TUMMY TIME",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "re-runner",
+    "name": "Re-Runner",
+    "power": "RUN IT BACK",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "show-off",
+    "name": "Show-Off",
+    "power": "GUYS, WATCH!",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "soulmate",
+    "name": "Soulmate",
+    "power": "TWIN FLAME",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "speed-demon",
+    "name": "Speed Demon",
+    "power": "TERMINAL VELOCITY",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "spoilsport",
+    "name": "Spoilsport",
+    "power": "CRY FOUL",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "stepdad",
+    "name": "Stepdad",
+    "power": "STEP UP",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "streaker",
+    "name": "Streaker",
+    "power": "EXHIBIT B",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "stunner",
+    "name": "Stunner",
+    "power": "STOP TRAFFIC",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "switcharoo",
+    "name": "Switcharoo",
+    "power": "MARSWAPIAL",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "tail",
+    "name": "Tail",
+    "power": "REAR END",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "the-hose",
+    "name": "The Hose",
+    "power": "POWER WASH",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "understudy",
+    "name": "Understudy",
+    "power": "THE METHOD",
+    "edition": "second-wind",
+    "type": "racer"
+  },
+  {
+    "id": "twist-alchemy-lab",
+    "name": "Alchemy Lab Containment Breach!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-bonkbug",
+    "name": "Bonkbug Infestation at the Finish Line!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-conveyor-belt",
+    "name": "The Conveyor Belt Is On!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-curse-wands",
+    "name": "Curse Wands for Everyone!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-fans-demand-chaos",
+    "name": "The Fans Demand Chaos!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-mirror-world",
+    "name": "Mirror World Theory Confirmed!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-scrying-pool",
+    "name": "No Running by the Scrying Pool!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-pinata",
+    "name": "The Piñata Is Leaking!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-randomness",
+    "name": "Randomness Has Randomly Ceased!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-roast-chicken",
+    "name": "Roast Chicken on the Ground!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-season-finale",
+    "name": "Season Finale!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-swap-meet",
+    "name": "Swap Meet!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
+  },
+  {
+    "id": "twist-time-imp",
+    "name": "You Tromped on a Time Imp!",
+    "power": "",
+    "edition": "second-wind",
+    "type": "twist"
   }
 ]

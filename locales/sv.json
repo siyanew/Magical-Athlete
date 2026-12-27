@@ -2,19 +2,19 @@
   "language": "sv",
   "direction": "ltr",
   "ui": {
-    "title": "Magisk atlet",
+    "title": "Magical Athlete",
     "heading": "Hitta ditt kort",
     "language": "Språk",
     "searchLabel": "Sök efter kortnamn och förmågor",
     "searchPlaceholder": "Skriv ett kortnamn eller en förmåga…",
     "searchHint": "Kortnamn eller förmåga",
     "clearSearch": "Rensa sökningen",
-    "cardsLabel": "Tävlingskort",
+    "cardsLabel": "Löparkort",
     "count": "{count} kort",
     "filteredCount": "{count} av {total} kort",
     "viewCard": "Visa kortet {name}",
     "cardImage": "Kortet {name}",
-    "notes": "Regeltips",
+    "notes": "Regelförtydligande",
     "emptyTitle": "Det här kortet gömmer sig!",
     "emptyDescription": "Prova ett annat namn eller sökord.",
     "resetSearch": "Visa alla kort",
@@ -22,7 +22,22 @@
     "loadError": "Korten kunde inte laddas. Försök igen.",
     "retry": "Försök igen",
     "footerContribute": "Vill du lägga till ett språk, föreslå en ändring eller rapportera ett problem?",
-    "footerGitHub": "Besök projektet på GitHub"
+    "footerGitHub": "Besök projektet på GitHub",
+    "editionLabel": "Välj spel",
+    "editionFirst": "Magical Athlete",
+    "editionSecond": "Second Wind",
+    "editionBoth": "Båda spelen",
+    "typeLabel": "Korttyp",
+    "typeAll": "Alla kort",
+    "typeRacers": "Löpare",
+    "typeTwists": "Twistkort",
+    "twist": "Twist",
+    "searchBoth": "Sök i båda spelen",
+    "secondInfoTitle": "Nytt på banorna i Second Wind",
+    "secondInfoTwist": "Twist: när den första löparen passerar twisten drar ni ett twistkort och gör det som står. Det dras bara ett per lopp, om inte ett kort säger något annat.",
+    "secondInfoWhirl": "Whirl: när en löpare stannar på en ruta med en virvel teleporteras den till virvelns andra ände, framåt eller bakåt.",
+    "official": "Officiell korttext",
+    "unofficial": "Inofficiell översättning"
   },
   "cards": {
     "alchemist": {
@@ -30,11 +45,11 @@
       "notes": ""
     },
     "baba-yaga": {
-      "description": "Varje tävlande som stannar på min ruta, eller på vars ruta jag stannar, snubblar.",
+      "description": "Varje löpare som stannar på min ruta, eller på vars ruta jag stannar, snubblar.",
       "notes": "Om jag delar ruta med Duelist kan vi duellera, men Duelist snubblar ändå. Hypnotist kan teleportera mig till sin ruta, men snubblar också."
     },
     "banana": {
-      "description": "Varje tävlande som passerar mig snubblar.",
+      "description": "Varje löpare som passerar mig snubblar.",
       "notes": ""
     },
     "blimp": {
@@ -42,43 +57,43 @@
       "notes": ""
     },
     "centaur": {
-      "description": "När jag passerar en tävlande flyttar den tävlande 2 rutor bakåt.",
-      "notes": "En tävlande kan inte flyttas längre bak än till startrutan."
+      "description": "När jag passerar en löpare flyttar löparen 2 rutor bakåt.",
+      "notes": "En löpare kan inte flyttas längre bak än till startrutan."
     },
     "cheerleader": {
-      "description": "I början av min tur kan jag låta alla tävlande på sista plats flytta 2 rutor. Om jag gör det flyttar jag själv 1 ruta.",
-      "notes": "Om flera tävlande delar sista plats flyttar alla, men jag flyttar bara 1 ruta. Om jag hejar på mig själv är det två separata förflyttningar: först 2 rutor, sedan 1 ruta."
+      "description": "I början av min tur kan jag låta alla löpare som ligger sist flytta 2 rutor. Om jag gör det flyttar jag själv 1 ruta.",
+      "notes": "Om flera löpare ligger sist flyttar alla, men jag flyttar bara 1 ruta. Om jag hejar på mig själv är det två separata förflyttningar: först 2 rutor, sedan 1 ruta."
     },
     "coach": {
-      "description": "Huvudförflyttningen för alla tävlande på min ruta, inklusive mig själv, får +1.",
+      "description": "Huvudförflyttningen för alla löpare på min ruta, inklusive mig själv, får +1.",
       "notes": "Min förmåga gäller även mig själv."
     },
     "copy-cat": {
-      "description": "Jag har förmågan hos den tävlande som just nu leder. Om flera delar ledningen väljer jag en av dem.",
-      "notes": "Jag har alltid den nuvarande ledarens förmåga, även när det inte är min tur. Vid en motsägelse har den ursprungliga tävlandes förmåga företräde. Jag kopierar aldrig förmågor som gäller ”före mitt lopp”. Vid delad ledning får jag inte byta vald förmåga mitt i en handling."
+      "description": "Jag har förmågan hos löparen som just nu leder. Om flera delar ledningen väljer jag en av dem.",
+      "notes": "Jag har alltid den nuvarande ledarens förmåga, även när det inte är min tur. Vid en motsägelse har den ursprungliga löparens förmåga företräde. Jag kopierar aldrig förmågor som gäller ”före mitt lopp”. Vid delad ledning får jag inte byta vald förmåga mitt i en handling."
     },
     "dicemonger": {
-      "description": "Alla får slå om tärningen för sin huvudförflyttning en gång per tur. När en annan tävlande gör det flyttar jag 1 ruta.",
-      "notes": "När någon annan slår om flyttar jag före den tävlande."
+      "description": "Alla får slå om tärningen för sin huvudförflyttning en gång per tur. När en annan löpare gör det flyttar jag 1 ruta.",
+      "notes": "När någon annan slår om flyttar jag innan den flyttar."
     },
     "duelist": {
-      "description": "När en tävlande delar min ruta kan jag ropa ”DUELL!”. Vi slår varsin tärning och den som slår högst flyttar 2 rutor. Vid lika resultat vinner jag.",
+      "description": "När en löpare delar min ruta kan jag ropa ”DUELL!”. Vi slår varsin tärning och den som slår högst flyttar 2 rutor. Vid lika resultat vinner jag.",
       "notes": "Jag kan duellera flera gånger under en tur, även när det inte är min tur, så länge vi delar ruta. Jag får inte avbryta en pågående handling, till exempel mellan ett tärningsslag och en förflyttning."
     },
     "egg": {
-      "description": "Före mitt lopp drar jag 3 nya tävlande ur kortleken och väljer en. Jag har den tävlandes förmågor.",
-      "notes": "Jag använder fortfarande min egen spelpjäs. Jag får även den valda tävlandes förmågor som gäller ”före mitt lopp”."
+      "description": "Före mitt lopp drar jag 3 nya löpare ur kortleken och väljer en. Jag har den löparens förmågor.",
+      "notes": "Jag använder fortfarande min egen spelpjäs. Jag får även den valda löparens förmågor som gäller ”före mitt lopp”."
     },
     "flip-flop": {
-      "description": "Jag kan avstå från tärningsslaget för min huvudförflyttning och i stället byta plats med en annan tävlande.",
+      "description": "Jag kan avstå från tärningsslaget för min huvudförflyttning och i stället byta plats med en annan löpare.",
       "notes": "Platsbytet är en teleportering, inte en förflyttning, och jag slår ingen tärning. Vi byter plats samtidigt, så jag delar aldrig ruta med den jag byter med."
     },
     "genius": {
       "description": "Jag kan förutsäga vilken siffra jag kommer att slå för min huvudförflyttning. Om jag har rätt får jag en extra tur.",
-      "notes": "Om jag förutsäger en 1:a rätt när Skipper är med i loppet får Skipper nästa tur, eftersom den förmågan utlöses efter min. Om jag styr flera tävlande gäller den extra turen bara Genius."
+      "notes": "Om jag förutsäger en 1:a rätt när Skipper är med i loppet får Skipper nästa tur, eftersom den förmågan utlöses efter min. Om jag styr flera löpare gäller den extra turen bara Genius."
     },
     "gunk": {
-      "description": "Alla andra tävlandes huvudförflyttning får −1.",
+      "description": "Alla andra löpares huvudförflyttning får −1.",
       "notes": "Detta minskar förflyttningens längd, inte tärningsresultatet. En 6:a blir alltså inte en 5:a, så Lackeys förmåga utlöses fortfarande."
     },
     "hare": {
@@ -86,27 +101,27 @@
       "notes": ""
     },
     "heckler": {
-      "description": "När en tävlande avslutar sin tur på rutan där turen började eller högst 1 ruta därifrån flyttar jag 2 rutor.",
-      "notes": "Min förmåga gäller även tävlande som använder sin tur till att resa sig efter att ha snubblat."
+      "description": "När en löpare avslutar sin tur på rutan där turen började eller högst 1 ruta därifrån flyttar jag 2 rutor.",
+      "notes": "Min förmåga gäller även löpare som använder sin tur till att resa sig efter att ha snubblat."
     },
     "huge-baby": {
-      "description": "Ingen får stå på min ruta, utom på startrutan. När det annars skulle hända placeras den tävlande i stället på rutan bakom mig.",
-      "notes": "Att placera en tävlande bakom mig räknas inte som en förflyttning; det räknas som att den tävlande stannade där. Om jag stannar på Bananas ruta och placerar Banana bakom mig räknas det som att jag passerar Banana, så jag snubblar."
+      "description": "Ingen får stå på min ruta, utom på startrutan. När det annars skulle hända placeras löparen i stället på rutan bakom mig.",
+      "notes": "Att placera en löpare bakom mig räknas inte som en förflyttning; det räknas som att löparen stannade där. Om jag stannar på Bananas ruta och placerar Banana bakom mig räknas det som att jag passerar Banana, så jag snubblar."
     },
     "hypnotist": {
-      "description": "I början av min tur kan jag teleportera en tävlande till min ruta.",
+      "description": "I början av min tur kan jag teleportera en löpare till min ruta.",
       "notes": ""
     },
     "inchworm": {
-      "description": "När en annan tävlande slår 1 för sin huvudförflyttning hoppar den tävlande över förflyttningen och jag flyttar 1 ruta.",
-      "notes": "Om en annan tävlande slår 1 när Skipper också är med flyttar jag först 1 ruta, sedan tar Skipper sin tur."
+      "description": "När en annan löpare slår 1 för sin huvudförflyttning hoppar löparen över förflyttningen och jag flyttar 1 ruta.",
+      "notes": "Om en annan löpare slår 1 när Skipper också är med flyttar jag först 1 ruta, sedan tar Skipper sin tur."
     },
     "lackey": {
-      "description": "När en annan tävlande slår 6 för sin huvudförflyttning flyttar jag 2 rutor.",
-      "notes": "Om ordningen spelar roll flyttar jag före den andra tävlande."
+      "description": "När en annan löpare slår 6 för sin huvudförflyttning flyttar jag 2 rutor.",
+      "notes": "Om ordningen spelar roll flyttar jag före den andra löparen."
     },
     "leaptoad": {
-      "description": "Jag hoppar över rutor där andra tävlande står; de räknas inte in i min förflyttnings längd.",
+      "description": "Jag hoppar över rutor där andra löpare står; de räknas inte in i min förflyttnings längd.",
       "notes": "Jag hoppar över upptagna rutor även när jag flyttar bakåt."
     },
     "legs": {
@@ -114,7 +129,7 @@
       "notes": "Detta räknas som min huvudförflyttning, så Gunk kan minska den och Coach kan öka den."
     },
     "loveable-loser": {
-      "description": "I början av min tur får jag 1 poängmarkör om jag är ensam på sista plats.",
+      "description": "I början av min tur får jag 1 poängmarkör om jag är ensam sist.",
       "notes": ""
     },
     "magician": {
@@ -122,15 +137,15 @@
       "notes": "Jag måste använda resultatet av mitt sista slag."
     },
     "mastermind": {
-      "description": "I början av min första tur förutsäger jag vilken tävlande som vinner. Om jag har rätt avslutas loppet genast och jag kommer på andra plats.",
+      "description": "I början av min första tur förutsäger jag vilken löpare som vinner. Om jag har rätt avslutas loppet genast och jag kommer på andra plats.",
       "notes": "Om jag förutsäger att jag själv vinner kan jag få både första och andra plats."
     },
     "mouth": {
-      "description": "När jag stannar på en ruta med exakt en annan tävlande elimineras den tävlande ur loppet.",
+      "description": "När jag stannar på en ruta med exakt en annan löpare åker den löparen ut ur loppet.",
       "notes": ""
     },
     "party-animal": {
-      "description": "I början av min tur flyttar alla tävlande 1 ruta mot mig. Varje annan tävlande på min ruta ger min huvudförflyttning +1.",
+      "description": "I början av min tur flyttar alla löpare 1 ruta mot mig. Varje annan löpare på min ruta ger min huvudförflyttning +1.",
       "notes": "Om Huge Baby flyttar till min ruta med denna förmåga placeras alla där 1 ruta bakom Huge Baby."
     },
     "rocket-scientist": {
@@ -138,36 +153,232 @@
       "notes": "Jag slår tärningen först och bestämmer sedan om jag ska använda förmågan."
     },
     "romantic": {
-      "description": "När någon stannar på en ruta med exakt en annan tävlande flyttar jag 2 rutor.",
-      "notes": "Min förmåga utlöses inte om två tävlande flyttar tillsammans samtidigt, som med Party Animal eller Suckerfish."
+      "description": "När någon stannar på en ruta med exakt en annan löpare flyttar jag 2 rutor.",
+      "notes": "Min förmåga utlöses inte om två löpare flyttar tillsammans samtidigt, som med Party Animal eller Suckerfish."
     },
     "scoocher": {
-      "description": "Varje gång en annan tävlandes förmåga används flyttar jag 1 ruta.",
-      "notes": "Med Gunk flyttar jag 1 ruta för varje −1 som påverkar en tävlandes huvudförflyttning. Med Dicemonger flyttar jag vid varje omslag. Med Leaptoad flyttar jag för varje överhoppad ruta: två upptagna rutor i följd ger två separata förflyttningar på 1 ruta. Jag flyttar också vid varje omslag som Magician gör, även om resultatet inte används."
+      "description": "Varje gång en annan löpares förmåga används flyttar jag 1 ruta.",
+      "notes": "Med Gunk flyttar jag 1 ruta för varje −1 som påverkar en löpares huvudförflyttning. Med Dicemonger flyttar jag vid varje omslag. Med Leaptoad flyttar jag för varje överhoppad ruta: två upptagna rutor i följd ger två separata förflyttningar på 1 ruta. Jag flyttar också vid varje omslag som Magician gör, även om resultatet inte används."
     },
     "sisyphus": {
       "description": "Före mitt lopp tar jag 4 poängmarkörer. När jag slår 6 för min huvudförflyttning teleporterar jag mig till starten i stället för att flytta och förlorar 1 poängmarkör.",
       "notes": "Om jag slår fler än fyra 6:or fortsätter jag att förlora poäng så länge jag har några kvar. Efter teleporteringen till starten gör jag inte min huvudförflyttning."
     },
     "skipper": {
-      "description": "När någon slår 1 för sin huvudförflyttning får jag nästa tur.",
+      "description": "När någon slår 1 för sin huvudförflyttning står jag på tur härnäst.",
       "notes": "Efter min tur fortsätter turordningen åt vänster från mig, om jag inte slår 1 och får ännu en tur!"
     },
     "stickler": {
-      "description": "Andra tävlande kan bara passera mållinjen genom att flytta exakt så långt som behövs. Om de skulle flytta för långt gör de inte förflyttningen alls.",
+      "description": "Andra löpare kan bara passera mållinjen genom att flytta exakt så långt som behövs. Om de skulle flytta för långt gör de inte förflyttningen alls.",
       "notes": "Detta gäller alla förflyttningar, både huvudförflyttningar och förmågor. Duelist kan till exempel inte passera mållinjen genom att vinna en duell från den sista rutan före målet."
     },
     "suckerfish": {
-      "description": "När en tävlande börjar en förflyttning på min ruta kan jag följa med.",
-      "notes": "När jag väl följer med en tävlande måste jag vara med under hela förflyttningen. Jag kan passera mållinjen med denna förmåga. Vi kommer fram samtidigt, men den tävlande jag följer räknas först vid målgång och när förmågor utlöses."
+      "description": "När en löpare börjar en förflyttning på min ruta kan jag följa med.",
+      "notes": "När jag väl följer med en löpare måste jag vara med under hela förflyttningen. Jag kan passera mållinjen med denna förmåga. Vi kommer fram samtidigt, men löparen jag följer räknas först vid målgång och när förmågor utlöses."
     },
     "third-wheel": {
-      "description": "I början av min tur kan jag teleportera mig till valfri ruta med exakt 2 tävlande.",
+      "description": "I början av min tur kan jag teleportera mig till valfri ruta med exakt 2 löpare.",
       "notes": "Efter teleporteringen gör jag fortfarande min huvudförflyttning."
     },
     "twin": {
-      "description": "Före mitt lopp kan jag välja en tävlande som har vunnit ett tidigare lopp och tävla med den tävlandes förmågor.",
-      "notes": "Jag använder fortfarande min egen spelpjäs. Jag får även den valda tävlandes förmågor som gäller ”före mitt lopp”."
+      "description": "Före mitt lopp kan jag välja en löpare som har vunnit ett tidigare lopp och tävla med den löparens förmågor.",
+      "notes": "Jag använder fortfarande min egen spelpjäs. Jag får även den valda löparens förmågor som gäller ”före mitt lopp”."
+    },
+    "bite-mark": {
+      "description": "När jag slår 1 eller 2 för min huvudförflyttning förvandlas jag till W.E.R.E.M.O.U.T.H. och slår ut alla löpare jag passerar.",
+      "notes": "Jag har en egen pjäs för det här, så byt ut mig när jag förvandlas! Jag är förvandlad resten av loppet. Förvandlingen sker innan jag flyttar, så jag kan börja slå ut löpare direkt."
+    },
+    "blunderdog": {
+      "description": "När jag ligger sist tredubblar jag tärningsslaget för min huvudförflyttning. Annars går min huvudförflyttning bakåt.",
+      "notes": "Jag tredubblar inte när jag går bakåt. Om en förflyttning vänds två gånger går den framåt igen!"
+    },
+    "cheatah": {
+      "description": "I stället för att slå tärningen för min huvudförflyttning ställer jag den i hemlighet på valfri siffra. Om spelaren till höger om mig gissar rätt flyttar jag inte.",
+      "notes": "Det räknas inte som ett tärningsslag när det gäller att utlösa förmågor."
+    },
+    "critic": {
+      "description": "En gång per tur kan jag tvinga löpare framför mig att slå om tärningen för sin huvudförflyttning.",
+      "notes": ""
+    },
+    "diva": {
+      "description": "Om jag ligger sist när min tur börjar byter jag plats med löparen i ledningen. Annars byter jag plats med löparen som ligger sist.",
+      "notes": "Det räknas som en teleportering. Vi byter samtidigt, så jag står aldrig på samma ruta som den jag byter med. Om flera delar ledningen eller sistaplatsen väljer jag."
+    },
+    "doppelgangster": {
+      "description": "Löparen som kommer 1:a åker i stället ut, och jag tar över dess förmåga.",
+      "notes": "Löparen som åker ut går inte i mål, så den får inga poäng och utlöser inte förmågor som Masterminds. Jag kan inte använda förmågor som gäller utanför själva loppet, som Re-Runners. Krakens förmåga kan jag använda även om den redan är förbrukad. Om jag själv kommer först åker jag faktiskt ut."
+    },
+    "gloth": {
+      "description": "Min huvudförflyttning får −1. När loppet är slut får jag 3 poäng om jag inte har kommit förbi den andra kurvan.",
+      "notes": "Att stå i den andra kurvan går bra. Jag får poängen även om Spoilsport ställer in loppet."
+    },
+    "hog-knight": {
+      "description": "Jag börjar loppet på en gris som ger sin ryttare +2 på huvudförflyttningen. När en löpare stannar på grisens ruta tar den över grisen.",
+      "notes": "Ja, jag har två pjäser. Grisen räknas inte som en löpare och utlöser inga förmågor, den ger bara +2. Man kan snubbla även när man rider på grisen. Om Understudy kopierar mig får ni hitta något annat som kan vara gris, och ja, då kan någon rida på två grisar. Min förmåga gäller ”före loppet”, så Doppelgängster får ingen gris."
+    },
+    "hopfrog": {
+      "description": "När jag avslutar min tur 1 ruta bakom en löpare får jag en extra tur.",
+      "notes": "En ruta med flera löpare räknas också."
+    },
+    "hotel": {
+      "description": "När en löpare stannar på min ruta betalar den 1 poäng till mig. Om den inte kan betala snubblar den.",
+      "notes": "Mina gäster får gärna växla till jämna pengar."
+    },
+    "icarus": {
+      "description": "Min huvudförflyttning får +3. Om jag slår 6 för min huvudförflyttning åker jag ut.",
+      "notes": ""
+    },
+    "kingtripper": {
+      "description": "I början av min tur kan jag få löparen i ledningen att snubbla.",
+      "notes": "Om flera delar ledningen väljer jag."
+    },
+    "kraken": {
+      "description": "En gång per lopp, i början av min tur, kan jag teleportera alla andra löpare till min ruta och få dem att snubbla.",
+      "notes": "Alla teleporteras samtidigt, så förmågor som handlar om att stanna på samma ruta utlöses inte."
+    },
+    "le-saboteur": {
+      "description": "När andra löpare slår 3 för sin huvudförflyttning flyttar de bakåt i stället.",
+      "notes": "Om en förflyttning vänds två gånger går den framåt igen! Om något annat ändrar hur långt löparen flyttar går den så långt bakåt, inte bara 3. Show-Off backar hela sin summa om en 3:a dyker upp i något av slagen. Om Mr. Dice Guy har en 3:a bland sina tärningar backar han även om han inte använder den. Om en 3:a gör något annat än en förflyttning för löparen utlöses inte min förmåga."
+    },
+    "magical-athlete": {
+      "description": "När jag slår för min huvudförflyttning:\n1: Jag flyttar 7 rutor.\n2: Löparen som ligger sist teleporteras till mig.\n3: Jag teleporterar mig till en annan löpare och får den att snubbla.\n4: Jag flyttar 4 rutor och får en extra tur.\n5: Löparen i ledningen flyttar 5 rutor bakåt.\n6: Jag flyttar 6 rutor och alla löpare jag passerar snubblar.",
+      "notes": "2: Om flera ligger sist kommer alla samtidigt.\n3: Om det står flera löpare på rutan snubblar alla.\n5: Om flera delar ledningen backar alla."
+    },
+    "mole": {
+      "description": "Om det inte finns någon löpare inom 1 ruta från mig kan jag strunta i att slå för min huvudförflyttning och i stället flytta 6 rutor.",
+      "notes": "Det räknas fortfarande som min huvudförflyttning."
+    },
+    "mr-dice-guy": {
+      "description": "Jag slår alla sex tärningarna för min huvudförflyttning och väljer en siffra som kommit upp mer än en gång.",
+      "notes": "Jag lånar de andra spelarnas tärningar och lämnar alltid tillbaka dem! Slår jag en av varje … så flyttar jag inte. Alla tärningar räknas som slagna när det gäller att utlösa förmågor."
+    },
+    "mush": {
+      "description": "När jag slår 1 eller 2 för min huvudförflyttning drar jag ett löparkort och får dess förmåga resten av loppet.",
+      "notes": "Jag får förmågan innan jag flyttar. Slår jag 1 eller 2 flera gånger samlar jag på mig fler förmågor. Jag kan inte använda förmågor som gäller utanför själva loppet, som Re-Runners. Den som kopierar mig får inte förmågorna jag har samlat på mig. Om två av mina förmågor inte går ihop, till exempel Mr. Dice Guys och Cheatahs, väljer jag."
+    },
+    "nemesis": {
+      "description": "När andra löpare slår för sin huvudförflyttning får jag också slå. Slår jag samma siffra flyttar jag lika långt.",
+      "notes": "De flyttar först, sedan jag."
+    },
+    "nepo-baby": {
+      "description": "Jag börjar loppet i banans första kurva.",
+      "notes": ""
+    },
+    "null": {
+      "description": "Löpare framför mig får −1 på sin huvudförflyttning och har inga förmågor.",
+      "notes": "Löpare som passerar mig får inte −1 på just den förflyttningen, men de förlorar sin förmåga direkt. W.E.R.E.M.O.U.T.H. kan alltså inte slå ut mig. Förmågor som gäller utanför själva loppet, som Re-Runners, fungerar fortfarande."
+    },
+    "overtaker": {
+      "description": "Min huvudförflyttning får +1 för varje löpare framför mig.",
+      "notes": "Löpare som gått i mål räknas inte."
+    },
+    "party-pooper": {
+      "description": "Alla 6:or måste slås om. När det händer flyttar jag 1 ruta.",
+      "notes": "Det gäller alla slag, inte bara huvudförflyttningar."
+    },
+    "penguin": {
+      "description": "Varje gång en löpare passerar mig snubblar jag. När jag har snubblat hoppar jag inte över min huvudförflyttning, utan dubblar tärningsslaget.",
+      "notes": "Jag reser mig efter min huvudförflyttning."
+    },
+    "re-runner": {
+      "description": "Efter mitt första lopp är jag med som extra löpare i alla lopp som är kvar.",
+      "notes": "Därefter tävlar du med två löpare: mig och en till som du väljer. Du bestämmer ordningen när du visar dem inför loppet och gör klart den enas tur innan du går vidare till den andra."
+    },
+    "show-off": {
+      "description": "När jag har slagit för min huvudförflyttning får jag fortsätta slå och lägga ihop slagen. Om jag slår lika eller lägre än förra slaget flyttar jag inte alls.",
+      "notes": "Jag gör en enda huvudförflyttning när jag har slagit klart, inte en per slag."
+    },
+    "soulmate": {
+      "description": "Före mitt lopp väljer jag en motståndares löpare. När min tur börjar och jag är högst 5 rutor från den teleporterar jag mig till dess ruta.",
+      "notes": "Jag kan teleportera mig både framåt och bakåt."
+    },
+    "speed-demon": {
+      "description": "Min huvudförflyttning får +1 för varje poäng du har. Om jag leder med 4 rutor eller mer när min tur börjar åker jag ut.",
+      "notes": ""
+    },
+    "spoilsport": {
+      "description": "Om alla andra löpare är minst 5 rutor framför mig när min tur börjar ställs loppet in och jag får 3 poäng.",
+      "notes": "Ingen får poäng för första eller andra plats, utom löpare som redan har gått i mål. Lägg tillbaka de oanvända markörerna för första och andra plats i lådan."
+    },
+    "stepdad": {
+      "description": "Löparen till vänster om mig får +2 på sin huvudförflyttning. Om den kommer 1:a får jag 3 poäng.",
+      "notes": "Om mitt bonusbarn åker ut får jag ett nytt. Spelar ni med flera löpare var bör jag ligga längst till vänster (om det går), så att jag hjälper någon annans löpare. När jag går i mål eller åker ut slutar min förmåga att gälla. Förlåt, gubben."
+    },
+    "streaker": {
+      "description": "När jag passerar en eller flera löpare under min huvudförflyttning får jag 1 poäng.",
+      "notes": "Det blir 1 poäng oavsett hur många jag passerar. Bra försök."
+    },
+    "stunner": {
+      "description": "Andra löpare inom 1 ruta från mig slår alltid 1.",
+      "notes": ""
+    },
+    "switcharoo": {
+      "description": "När jag avslutar min tur inom 1 ruta från en annan löpare får jag byta löpare med dess spelare: de tar mitt kort och jag tar deras.",
+      "notes": "Spelarna byter löparkort helt och hållet, så ni har varandras löpare nu! Pjäserna står förstås kvar där de står. Finns det flera löpare att välja på väljer jag. Byter jag med Mush får jag förmågorna också."
+    },
+    "tail": {
+      "description": "I början av min tur kan jag teleportera mig till rutan bakom närmaste löpare framför mig.",
+      "notes": "Jag gör fortfarande min huvudförflyttning efteråt."
+    },
+    "the-hose": {
+      "description": "I slutet av min tur slår jag tärningen. Alla löpare som är högst så många rutor framför mig snubblar.",
+      "notes": ""
+    },
+    "understudy": {
+      "description": "Före mitt lopp kopierar jag förmågan hos en motståndares löpare.",
+      "notes": "Jag kopierar bara löpare i det här loppet, och det får vara en annan av dina egna. Jag kan inte använda förmågor som gäller efter loppet, som Re-Runners, men däremot förmågor som gäller före loppet, som Eggs. Om jag kopierar Hog Knight får du hitta något i närheten som kan vara gris."
+    },
+    "twist-alchemy-lab": {
+      "description": "Ställ W.E.R.E.M.O.U.T.H. på startrutan. Slå för dess förflyttning efter varje tur. Alla löpare den passerar åker ut.",
+      "notes": "Den som tävlar med Bite Mark är fortfarande W.E.R.E.M.O.U.T.H., men får gå tillbaka till start och flyttar oftare. W.E.R.E.M.O.U.T.H. kan gå över mållinjen men får ingen placering och inga poäng (om den inte styrs av spelaren med Bite Mark)."
+    },
+    "twist-bonkbug": {
+      "description": "När en löpare stannar på någon av de 2 sista rutorna flyttar den 5 rutor bakåt.",
+      "notes": ""
+    },
+    "twist-conveyor-belt": {
+      "description": "Teleportera alla löpare till första rutan efter start. Alla får +3 på sin huvudförflyttning.",
+      "notes": ""
+    },
+    "twist-curse-wands": {
+      "description": "Efter sin tur slår varje spelare tärningen. Så många spelare hoppas över i turordningen.",
+      "notes": "Spelare och löpare som gått i mål eller åkt ut räknas fortfarande med och slår fortfarande. Har ni flera löpare var slår ni förstås för var och en."
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Dra 2 twistkort och gör båda i ordning.",
+      "notes": ""
+    },
+    "twist-mirror-world": {
+      "description": "Loppet byter riktning.",
+      "notes": "Om flera löpare står på startrutan när det händer avgör turordningen vem som går i mål först. Den som står närmast på tur vinner!"
+    },
+    "twist-scrying-pool": {
+      "description": "En löpare som skulle flytta 6 rutor eller mer med sin huvudförflyttning åker ut i stället.",
+      "notes": ""
+    },
+    "twist-pinata": {
+      "description": "Lägg en poängmarkör på varje tom ruta efter första kurvan. När en löpare stannar på en ruta med en markör tar den markören.",
+      "notes": ""
+    },
+    "twist-randomness": {
+      "description": "Alla spelare slår sin tärning. Den siffran gäller för alla era slag resten av loppet.",
+      "notes": "Twister räknas som banans egen förmåga och gäller före löparnas förmågor. Stunner gör alltså fortfarande om siffran till en 1:a, till exempel."
+    },
+    "twist-roast-chicken": {
+      "description": "Löparen som ligger sist flyttar 7 rutor framåt.",
+      "notes": "Om flera ligger sist får alla flytta, och det sker samtidigt."
+    },
+    "twist-season-finale": {
+      "description": "Löparna som kommer 1:a och 2:a möts man mot man om båda priserna. De startar i den andra kurvan och 1:an börjar.",
+      "notes": "Det räknas som ett nytt lopp, bara kortare, så förmågor som Nepo Babys utlöses igen. Andra löpare behåller de poäng de fått på annat sätt än genom första och andra plats."
+    },
+    "twist-swap-meet": {
+      "description": "Alla spelare drar en ny löpare och får byta ut sin nuvarande mot den.",
+      "notes": "Alla bestämmer sig samtidigt. Den nya löparen börjar på samma ruta som den gamla. Förmågor som gäller vid loppets början utlöses inte, men det kan förmågor vid loppets slut göra!"
+    },
+    "twist-time-imp": {
+      "description": "Löparen som utlöste kortet åker ut men är med som extra löpare för sin spelare i nästa lopp.",
+      "notes": "Om det var Mush börjar den med alla förmågor den hade när den åkte ut."
     }
   }
 }

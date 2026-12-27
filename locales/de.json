@@ -2,14 +2,14 @@
   "language": "de",
   "direction": "ltr",
   "ui": {
-    "title": "Magischer Athlet",
+    "title": "Turbo-Flitzpiepen 2000",
     "heading": "Finde deine Karte",
     "language": "Sprache",
-    "searchLabel": "Kartennamen und Fähigkeiten durchsuchen",
-    "searchPlaceholder": "Kartenname oder Fähigkeit eingeben…",
-    "searchHint": "Kartenname oder Fähigkeit",
+    "searchLabel": "Kartennamen und Superkräfte durchsuchen",
+    "searchPlaceholder": "Kartenname oder Superkraft eingeben…",
+    "searchHint": "Kartenname oder Superkraft",
     "clearSearch": "Suche löschen",
-    "cardsLabel": "Rennfahrerkarten",
+    "cardsLabel": "Flitzpiepen-Karten",
     "count": "{count} Karten",
     "filteredCount": "{count} von {total} Karten",
     "viewCard": "Karte von {name} ansehen",
@@ -22,152 +22,441 @@
     "loadError": "Die Karten konnten nicht geladen werden. Bitte versuche es erneut.",
     "retry": "Erneut versuchen",
     "footerContribute": "Möchtest du eine Sprache hinzufügen, eine Änderung vorschlagen oder ein Problem melden?",
-    "footerGitHub": "Besuche das Projekt auf GitHub"
+    "footerGitHub": "Besuche das Projekt auf GitHub",
+    "editionLabel": "Spiel auswählen",
+    "editionFirst": "Turbo-Flitzpiepen 2000",
+    "editionSecond": "Second Wind",
+    "editionBoth": "Beide Spiele",
+    "typeLabel": "Kartenart",
+    "typeAll": "Alle Karten",
+    "typeRacers": "Flitzpiepen",
+    "typeTwists": "Twist-Karten",
+    "twist": "Twist",
+    "searchBoth": "In beiden Spielen suchen",
+    "secondInfoTitle": "Neu auf den Strecken von Second Wind",
+    "secondInfoTwist": "Twist: Sobald die erste Flitzpiepe den Twist auf der Strecke passiert, zieht ihr eine Twist-Karte und führt sie aus. Pro Rennen gibt es nur eine, außer eine Karte sagt etwas anderes.",
+    "secondInfoWhirl": "Whirl: Wer auf einem Feld mit Wirbel landet, teleportiert sich an dessen anderes Ende, egal ob vorwärts oder rückwärts.",
+    "official": "Offizieller Kartentext",
+    "unofficial": "Inoffizielle Übersetzung"
   },
   "cards": {
     "alchemist": {
-      "description": "Wenn ich für meinen Hauptzug eine 1 oder 2 würfle, kann ich stattdessen 4 Felder ziehen.",
-      "notes": ""
+      "name": "Alchemist",
+      "power": "1 × 2 MACHT 4",
+      "description": "Wenn ich für meine Hauptbewegung eine 1 oder 2 würfle, darf ich mich stattdessen 4 bewegen.",
+      "notes": "",
+      "official": true
     },
     "baba-yaga": {
-      "description": "Jeder Rennteilnehmer, der auf meinem Feld anhält oder auf dessen Feld ich anhalte, stolpert.",
-      "notes": "Teile ich ein Feld mit Duelist, können wir ein Duell austragen, aber Duelist stolpert trotzdem. Hypnotist kann mich auf sein Feld teleportieren, stolpert dabei aber ebenfalls."
+      "name": "Baba Yaga",
+      "power": "GEHFEHLER",
+      "description": "Jede Flitzpiepe, die auf meinem Feld landet oder auf deren Feld ich lande, stolpert.",
+      "notes": "Teile ich mir ein Feld mit dem Duellanten, können wir uns duellieren, aber der Duellant stolpert trotzdem. Der Hypnotiseur darf mich zu sich teleportieren, stolpert dann aber ebenfalls.",
+      "official": true
     },
     "banana": {
-      "description": "Jeder Rennteilnehmer, der an mir vorbeizieht, stolpert.",
-      "notes": ""
+      "name": "Banane",
+      "power": "RUTSCHPARTIE",
+      "description": "Jede Flitzpiepe, die mich überholt, stolpert.",
+      "notes": "",
+      "official": true
     },
     "blimp": {
-      "description": "Beginne ich meinen Zug vor der zweiten Kurve der Strecke, erhält mein Hauptzug +3. Auf oder hinter dieser Kurve erhält er −1.",
+      "name": "Zeppelin",
+      "description": "Wenn ich zu Beginn meines Zuges vor der zweiten Kurve stehe: +3 auf meine Hauptbewegung.\nWenn ich zu Beginn meines Zuges in oder hinter der zweiten Kurve stehe: −1 auf meine Hauptbewegung.",
       "notes": ""
     },
     "centaur": {
-      "description": "Wenn ich an einem Rennteilnehmer vorbeiziehe, zieht er 2 Felder rückwärts.",
-      "notes": "Ein Rennteilnehmer kann nicht hinter das Startfeld zurückgeschickt werden."
+      "name": "Zentaur",
+      "description": "Jede Flitzpiepe, die von mir überholt wird, bewegt sich um 2 Felder zurück. |  | Weiter zurück als bis zum Start-Feld geht es für niemanden.",
+      "notes": ""
     },
     "cheerleader": {
-      "description": "Zu Beginn meines Zuges kann ich alle Rennteilnehmer auf dem letzten Platz 2 Felder ziehen lassen. Tue ich das, ziehe ich selbst 1 Feld.",
-      "notes": "Sind mehrere Rennteilnehmer gemeinsam Letzte, ziehen sie alle, aber ich ziehe nur 1 Feld. Feuere ich mich selbst an, sind das zwei getrennte Bewegungen: zuerst 2 Felder, dann 1 Feld."
+      "name": "Cheerleader",
+      "power": "ANFEUERN",
+      "description": "Vor meiner Hauptbewegung: Ich darf die Flitzpiepe(n) auf dem letzten Platz um 2 bewegen. Wenn ich das tue, bewege ich mich selbst um 1.",
+      "notes": "Teilen sich mehrere Flitzpiepen den letzten Platz, bewegen sie sich alle, ich mich aber trotzdem nur um 1. Feuere ich mich selbst an, sind das zwei getrennte Bewegungen: erst 2, dann 1.",
+      "official": true
     },
     "coach": {
-      "description": "Der Hauptzug aller Rennteilnehmer auf meinem Feld, einschließlich meines eigenen, erhält +1.",
-      "notes": "Meine Fähigkeit gilt auch für mich selbst."
+      "name": "Coach",
+      "power": "KRAKELEN",
+      "description": "Jede Flitzpiepe auf meinem Feld erhält auf die Hauptbewegung +1 (auch ich).",
+      "notes": "Meine Superkraft gilt auch für mich selbst!",
+      "official": true
     },
     "copy-cat": {
-      "description": "Ich habe die Fähigkeit des Rennteilnehmers, der gerade führt. Bei Gleichstand wähle ich einen aus.",
-      "notes": "Ich habe stets die Fähigkeit des aktuellen Spitzenreiters, auch außerhalb meines Zuges. Bei einem Widerspruch hat die Fähigkeit des ursprünglichen Rennteilnehmers Vorrang. Fähigkeiten „vor meinem Rennen“ kopiere ich nie. Bei geteilter Führung darf ich meine gewählte Fähigkeit nicht mitten in einer Aktion wechseln."
+      "name": "Katzenklon",
+      "description": "Ich habe die Superkraft der Flitzpiepe, die gerade in Führung liegt. Bei Gleichstand suche ich mir eine aus. |  | Ich habe die Superkraft der führenden Flitzpiepe durchgehend, nicht nur in meinem Zug. Kommen wir uns dabei in die Quere, hat die Superkraft des Originals Vorrang. Superkräfte, die „vor meinem Rennen“ wirken, kopiere ich nie. Führen mehrere gemeinsam, darf ich nicht mitten in einer Aktion wechseln.",
+      "notes": ""
     },
     "dicemonger": {
-      "description": "Jeder darf seinen Hauptzug einmal pro Zug neu würfeln. Wenn ein anderer Rennteilnehmer das tut, ziehe ich 1 Feld.",
-      "notes": "Würfelt jemand anderes neu, ziehe ich vor dessen Bewegung."
+      "name": "Würfeldealer",
+      "description": "Alle Flitzpiepen dürfen für ihre Hauptbewegung einmal pro Zug neu würfeln. Wenn eine andere Flitzpiepe das tut, bewege ich mich um 1. |  | Würfelt jemand anderes neu, bewege ich mich, bevor sich die andere Flitzpiepe bewegt.",
+      "notes": ""
     },
     "duelist": {
-      "description": "Sobald ein Rennteilnehmer mein Feld teilt, kann ich „DUELL!“ rufen. Wir würfeln beide; wer höher würfelt, zieht 2 Felder. Bei Gleichstand gewinne ich.",
-      "notes": "Ich kann mehrmals pro Zug ein Duell austragen, auch außerhalb meines Zuges, solange wir ein Feld teilen. Ich darf keine laufende Aktion unterbrechen, etwa zwischen einem Würfelwurf und der Bewegung."
+      "name": "Duellant",
+      "description": "Immer wenn eine Flitzpiepe mit mir auf einem Feld steht, darf ich „DUELL!“ rufen. Wir würfeln beide, und wer höher würfelt, bewegt sich um 2. Bei Gleichstand gewinne ich. |  | Ich darf mich pro Zug mehrmals duellieren, auch wenn ich gar nicht dran bin. Hauptsache, wir stehen auf demselben Feld. Eine laufende Aktion darf ich nicht unterbrechen, zum Beispiel zwischen Würfelwurf und Bewegung.",
+      "notes": ""
     },
     "egg": {
-      "description": "Vor meinem Rennen ziehe ich 3 neue Rennteilnehmer aus dem Stapel und wähle einen aus. Ich habe dessen Fähigkeiten.",
-      "notes": "Ich verwende weiterhin meinen eigenen Spielstein. Ich erhalte auch die Fähigkeiten „vor meinem Rennen“ des gewählten Rennteilnehmers."
+      "name": "Eielei",
+      "description": "Vor meinem Rennen: Ich ziehe 3 neue Flitzpiepen vom Stapel und suche mir eine aus. Ich habe ihre Superkräfte. |  | Meine Figur bleibt trotzdem auf der Strecke. Superkräfte, die „vor meinem Rennen“ wirken, bekomme ich ebenfalls.",
+      "notes": ""
     },
     "flip-flop": {
-      "description": "Ich kann für meinen Hauptzug auf das Würfeln verzichten und stattdessen mit einem anderen Rennteilnehmer die Felder tauschen.",
-      "notes": "Der Tausch ist eine Teleportation, keine Bewegung, und ich würfle nicht. Wir tauschen gleichzeitig, sodass ich mit dem anderen Rennteilnehmer nie ein Feld teile."
+      "name": "Flip-Flop",
+      "power": "FLOP-FLIP",
+      "description": "Ich darf darauf verzichten, für meine Hauptbewegung zu würfeln, und stattdessen mit einer anderen Flitzpiepe die Position tauschen.",
+      "notes": "Der Tausch ist eine Teleportation: Er zählt nicht als Bewegung, und ich würfle nicht. Wir tauschen gleichzeitig, stehen also nie zusammen auf einem Feld."
     },
     "genius": {
-      "description": "Ich kann vorhersagen, welche Zahl ich für meinen Hauptzug würfeln werde. Liege ich richtig, bekomme ich einen zusätzlichen Zug.",
-      "notes": "Sage ich gegen Skipper eine 1 richtig voraus, bekommt Skipper den nächsten Zug, weil seine Fähigkeit nach meiner ausgelöst wird. Kontrolliere ich mehrere Rennteilnehmer, gilt der zusätzliche Zug nur für Genius."
+      "name": "Genie",
+      "power": "GEHIRNJOGGING",
+      "description": "Ich darf vorhersagen, welche Zahl ich für meine Hauptbewegung würfle. Wenn ich richtig liege, bin ich nach meinem Zug erneut am Zug.",
+      "notes": "Sage ich eine 1 richtig voraus und der Skipper ist dabei, schnappt er sich den nächsten Zug, weil seine Superkraft nach meiner ausgelöst wird. Spielst du mit mehreren Flitzpiepen, bin nur ich noch einmal dran, deine anderen nicht.",
+      "official": true
     },
     "gunk": {
-      "description": "Die Hauptzüge aller anderen Rennteilnehmer erhalten −1.",
-      "notes": "Das verringert die Zugweite, nicht die gewürfelte Zahl. Eine 6 wird also nicht zur 5; die Fähigkeit von Lackey wird weiterhin ausgelöst."
+      "name": "Schmodder",
+      "description": "Alle anderen Flitzpiepen erhalten −1 auf ihre Hauptbewegung. |  | Mein Schmodder verkürzt die Bewegung, ändert aber nicht die gewürfelte Zahl. Aus einer 6 wird also keine 5, und der Diener kommt trotzdem zum Zug.",
+      "notes": ""
     },
     "hare": {
-      "description": "Mein Hauptzug erhält +2. Beginne ich meinen Zug allein in Führung, lasse ich meinen Hauptzug aus.",
+      "name": "Rase-Hase",
+      "description": "Ich erhalte +2 auf meine Hauptbewegung. Wenn ich zu Beginn meines Zuges alleine in Führung liege, setze ich meine Hauptbewegung aus.",
       "notes": ""
     },
     "heckler": {
-      "description": "Beendet ein Rennteilnehmer seinen Zug auf seinem Ausgangsfeld oder höchstens 1 Feld davon entfernt, ziehe ich 2 Felder.",
-      "notes": "Meine Fähigkeit gilt auch für Rennteilnehmer, die ihren Zug damit verbringen, nach dem Stolpern wieder aufzustehen."
+      "name": "Lästermaul",
+      "power": "SCHADENFREUDE",
+      "description": "Wenn eine Flitzpiepe ihren Zug innerhalb von 1 Feld von dem Feld beendet, von dem sie ihren Zug begonnen hat, bewege ich mich um 2.",
+      "notes": "Das gilt auch für Flitzpiepen, die gerade nach dem Stolpern wieder aufstehen.",
+      "official": true
     },
     "huge-baby": {
-      "description": "Außer auf dem Startfeld darf niemand auf meinem Feld stehen. Sobald das passieren würde, wird der betreffende Rennteilnehmer stattdessen auf das Feld hinter mir gestellt.",
-      "notes": "Das Platzieren hinter mir zählt nicht als Bewegung; der Rennteilnehmer gilt als dort angehalten. Halte ich auf dem Feld von Banana an und stelle Banana hinter mich, zählt das als Vorbeiziehen an Banana, und ich stolpere."
+      "name": "Riesenbaby",
+      "description": "Niemand sonst darf auf meinem Feld stehen (außer auf dem Start-Feld). Würde eine Flitzpiepe auf meinem Feld landen, kommt sie stattdessen auf das Feld hinter mir. |  | Ich bin ein Sonderfall: Wenn ich jemanden hinter mich schiebe, zählt das nicht als Bewegung. Es ist so, als wäre die Flitzpiepe einfach dort gelandet. Lande ich auf dem Feld der Banane und schiebe sie zurück, gilt sie als überholt und ich stolpere.",
+      "notes": ""
     },
     "hypnotist": {
-      "description": "Zu Beginn meines Zuges kann ich einen Rennteilnehmer auf mein Feld teleportieren.",
+      "name": "Hypnotiseur",
+      "description": "Vor meiner Hauptbewegung: Ich darf eine Flitzpiepe auf mein Feld teleportieren.",
       "notes": ""
     },
     "inchworm": {
-      "description": "Würfelt ein anderer Rennteilnehmer für seinen Hauptzug eine 1, lässt er diesen Zug aus und ich ziehe 1 Feld.",
-      "notes": "Würfelt ein anderer Rennteilnehmer eine 1, während Skipper mitrennt, ziehe ich zuerst 1 Feld; danach ist Skipper am Zug."
+      "name": "Die kleine Raupe",
+      "power": "NIMMERSATT",
+      "description": "Wenn eine andere Flitzpiepe für ihre Hauptbewegung eine 1 würfelt, wird diese Bewegung übersprungen und ich bewege mich stattdessen um 1.",
+      "notes": "Ist auch der Skipper im Rennen, bewege ich mich bei einer 1 zuerst um 1, danach ist der Skipper am Zug.",
+      "official": true
     },
     "lackey": {
-      "description": "Würfelt ein anderer Rennteilnehmer für seinen Hauptzug eine 6, ziehe ich 2 Felder.",
-      "notes": "Falls die Reihenfolge wichtig ist, ziehe ich vor dem anderen Rennteilnehmer."
+      "name": "Diener",
+      "description": "Wenn eine andere Flitzpiepe für ihre Hauptbewegung eine 6 würfelt, bewege ich mich um 2. |  | Falls es darauf ankommt: Ich bewege mich vor der anderen Flitzpiepe.",
+      "notes": ""
     },
     "leaptoad": {
-      "description": "Ich überspringe Felder, auf denen andere Rennteilnehmer stehen; sie zählen nicht zu meiner Zugweite.",
-      "notes": "Das gilt auch, wenn ich rückwärts ziehe."
+      "name": "Hüpffrosch",
+      "description": "Wenn ich mich bewege, überspringe ich Felder mit anderen Flitzpiepen. |  | Ja, auch wenn ich mich rückwärts bewege.",
+      "notes": ""
     },
     "legs": {
-      "description": "Ich kann für meinen Hauptzug auf das Würfeln verzichten und stattdessen 5 Felder ziehen.",
-      "notes": "Das zählt als mein Hauptzug. Gunk kann ihn also verkürzen und Coach verlängern."
+      "name": "Langer Lulatsch",
+      "description": "Ich darf darauf verzichten, für meine Hauptbewegung zu würfeln, und mich stattdessen um 5 bewegen. |  | Das zählt als meine Hauptbewegung. Schmodder bremst mich also aus und der Coach treibt mich an.",
+      "notes": "",
+      "official": true
     },
     "loveable-loser": {
-      "description": "Zu Beginn meines Zuges bekomme ich 1 Punktechip, wenn ich allein auf dem letzten Platz bin.",
-      "notes": ""
+      "name": "Liebenswerter Loser",
+      "power": "SCHNECKENTEMPO",
+      "description": "Vor meiner Hauptbewegung: Wenn ich alleine auf dem letzten Platz bin, erhalte ich einen 1-Punkte-Stern.",
+      "notes": "",
+      "official": true
     },
     "magician": {
-      "description": "Ich kann meinen Hauptzug bis zu zweimal neu würfeln.",
-      "notes": "Ich muss das Ergebnis meines letzten Wurfs verwenden."
-    },
-    "mastermind": {
-      "description": "Zu Beginn meines ersten Zuges sage ich voraus, welcher Rennteilnehmer gewinnt. Liege ich richtig, endet das Rennen sofort und ich werde Zweiter.",
-      "notes": "Sage ich mich selbst voraus, kann ich sowohl den ersten als auch den zweiten Platz bekommen."
-    },
-    "mouth": {
-      "description": "Halte ich auf einem Feld mit genau einem anderen Rennteilnehmer an, scheidet dieser aus dem Rennen aus.",
+      "name": "Magier",
+      "description": "Ich darf für meine Hauptbewegung bis zu zweimal neu würfeln. |  | Es gilt immer mein letzter Wurf.",
       "notes": ""
     },
+    "mastermind": {
+      "name": "Superhirn",
+      "power": "ÜBERSCHLAGEN",
+      "description": "Am Anfang meines ersten Zuges: Ich treffe eine Vorhersage, wer das Rennen gewinnt. Sobald die von mir geratene Flitzpiepe gewinnt, ist das Rennen sofort vorbei und ich lande auf dem zweiten Platz.",
+      "notes": "Tippe ich auf mich selbst, kann ich den ersten und den zweiten Platz abräumen.",
+      "official": true
+    },
+    "mouth": {
+      "name": "M.U.N.D.",
+      "power": "SCHMATZ",
+      "description": "Wenn ich auf einem Feld mit genau einer anderen Flitzpiepe lande, scheidet diese aus dem Rennen aus.",
+      "notes": "",
+      "official": true
+    },
     "party-animal": {
-      "description": "Zu Beginn meines Zuges ziehen alle Rennteilnehmer 1 Feld auf mich zu. Jeder andere Rennteilnehmer auf meinem Feld gibt meinem Hauptzug +1.",
-      "notes": "Kommt Huge Baby durch diese Fähigkeit auf mein Feld, werden alle dort 1 Feld hinter Huge Baby gestellt."
+      "name": "Partybär",
+      "power": "ANZIEHUNGSKRAFT",
+      "description": "Vor meiner Hauptbewegung: Alle Flitzpiepen bewegen sich 1 Feld auf mich zu. Für jede Flitzpiepe auf meinem Feld (außer mir) erhalte ich +1 auf meine Hauptbewegung.",
+      "notes": "Kommt das Riesenbaby auf mein Feld gefeiert, müssen dort alle 1 Feld zurück.",
+      "official": true
     },
     "rocket-scientist": {
-      "description": "Ich kann das Würfelergebnis meines Hauptzuges verdoppeln. Wenn ich das tue, stolpere ich.",
-      "notes": "Ich würfle zuerst und entscheide dann, ob ich meine Fähigkeit nutze."
+      "name": "Raketenwissenschaftler",
+      "power": "KABUMM",
+      "description": "Ich darf die Zahl, die ich für meine Hauptbewegung gewürfelt habe, verdoppeln. Wenn ich dies tue, stolpere ich.",
+      "notes": "Erst würfle ich, DANN entscheide ich, ob es kracht.",
+      "official": true
     },
     "romantic": {
-      "description": "Sobald jemand auf einem Feld mit genau einem anderen Rennteilnehmer anhält, ziehe ich 2 Felder.",
-      "notes": "Meine Fähigkeit wird nicht ausgelöst, wenn zwei Rennteilnehmer gleichzeitig zusammen ziehen, etwa durch Party Animal oder Suckerfish."
+      "name": "Romantiker",
+      "description": "Wenn eine Flitzpiepe auf einem Feld landet, auf dem genau eine andere Flitzpiepe steht, bewege ich mich um 2. |  | Bewegen sich zwei Flitzpiepen gleichzeitig zusammen, etwa durch Partybär oder Saugscholle, wird meine Superkraft nicht ausgelöst.",
+      "notes": ""
     },
     "scoocher": {
-      "description": "Immer wenn die Fähigkeit eines anderen Rennteilnehmers ausgeführt wird, ziehe ich 1 Feld.",
-      "notes": "Bei Gunk ziehe ich 1 Feld für jedes −1, das auf einen Hauptzug angewendet wird. Bei Dicemonger ziehe ich für jeden erneuten Wurf. Bei Leaptoad ziehe ich für jedes übersprungene Feld: zwei aufeinanderfolgende besetzte Felder bedeuten zwei getrennte Bewegungen um je 1 Feld. Ich ziehe auch bei jedem erneuten Wurf von Magician, selbst wenn dessen Ergebnis nicht verwendet wird."
+      "name": "Rudi Rutsch",
+      "power": "MÜßIGGANG",
+      "description": "Immer wenn die Superkraft einer anderen Flitzpiepe ausgelöst wird, bewege ich mich um 1.",
+      "notes": "Bei Schmodder rutsche ich für jedes −1, das eine Hauptbewegung trifft. Beim Würfeldealer für jeden neuen Wurf. Beim Hüpffrosch für jedes übersprungene Feld; springt er über 2 besetzte Felder hintereinander, bewege ich mich zweimal um 1. Beim Magier rutsche ich bei jedem neuen Wurf, auch wenn er am Ende nicht zählt.",
+      "official": true
     },
     "sisyphus": {
-      "description": "Vor meinem Rennen nehme ich 4 Punktechips. Würfle ich für meinen Hauptzug eine 6, teleportiere ich mich statt einer Bewegung zum Start und verliere 1 Punktechip.",
-      "notes": "Auch nach mehr als vier gewürfelten Sechsen verliere ich weiter Punkte, solange ich welche habe. Nach der Teleportation zum Start führe ich meinen Hauptzug nicht aus."
+      "name": "Sisyphus",
+      "power": "MURMELTIER",
+      "description": "Vor meinem Rennen: Ich erhalte vier 1-Punkt-Sterne.\nWenn ich für meine Hauptbewegung eine 6 würfle, teleportiere ich mich zum Start und verliere einen 1-Punkt-Stern.",
+      "notes": "Würfle ich mehr als vier Sechsen, verliere ich weiter Punkte, solange ich welche habe. Nach dem Teleportieren entfällt meine Hauptbewegung.",
+      "official": true
     },
     "skipper": {
-      "description": "Sobald jemand für seinen Hauptzug eine 1 würfelt, bin ich als Nächster am Zug.",
-      "notes": "Nach meinem Zug geht die Zugreihenfolge links von mir weiter, außer ich würfle eine 1 und bin noch einmal dran!"
+      "name": "Skipper",
+      "power": "AHOI!",
+      "description": "Immer wenn jemand eine 1 für die Hauptbewegung würfelt, bin ich als Nächstes dran.",
+      "notes": "Nach mir geht es links von mir weiter. (Außer ich würfle eine 1 und bin gleich noch mal dran!)",
+      "official": true
     },
     "stickler": {
-      "description": "Andere Rennteilnehmer können die Ziellinie nur überqueren, wenn sie genau die nötige Anzahl Felder ziehen. Würden sie darüber hinausziehen, bewegen sie sich überhaupt nicht.",
-      "notes": "Das gilt für jede Bewegung, einschließlich Hauptzügen und Fähigkeiten. Beispielsweise kann Duelist von dem letzten Feld vor dem Ziel aus durch einen gewonnenen Zweikampf die Ziellinie nicht überqueren."
+      "name": "Besserwisser",
+      "power": "RÄUSPERN",
+      "description": "Andere Flitzpiepen dürfen sich nur mit der exakten Zahl über die Ziellinie bewegen. Würfeln sie eine zu hohe Zahl, bewegen sie sich nicht.",
+      "notes": "Das gilt für jede Bewegung, ob Hauptbewegung oder Superkraft. Gewinnt der Duellant zum Beispiel auf dem letzten Feld vor dem Ziel ein Duell, kommt er trotzdem nicht über die Linie.",
+      "official": true
     },
     "suckerfish": {
-      "description": "Beginnt ein Rennteilnehmer eine Bewegung auf meinem Feld, kann ich mit ihm mitziehen.",
-      "notes": "Sobald ich mitziehe, muss ich bis zum Ende seiner gesamten Bewegung dabei bleiben. Ich kann mit dieser Fähigkeit die Ziellinie überqueren. Wir kommen gleichzeitig an, aber für die Zielplatzierung und das Auslösen von Fähigkeiten wird zuerst der Rennteilnehmer abgehandelt, dem ich folge."
+      "name": "Saugscholle",
+      "power": "FESTSAUGEN",
+      "description": "Wenn sich eine Flitzpiepe auf meinem Feld bewegt, darf ich mich auf dessen neues Feld mitbewegen.",
+      "notes": "Hänge ich mich einmal dran, muss ich bis zum Ende der Bewegung mit. Ich darf so auch über die Ziellinie. Wir kommen gleichzeitig an, aber für Platzierung und Superkräfte zählt die andere Flitzpiepe zuerst.",
+      "official": true
     },
     "third-wheel": {
-      "description": "Zu Beginn meines Zuges kann ich mich auf ein beliebiges Feld mit genau 2 Rennteilnehmern teleportieren.",
-      "notes": "Nach der Teleportation führe ich meinen Hauptzug trotzdem aus."
+      "name": "Drittes Rad",
+      "power": "AUS DEM WEG!",
+      "description": "Vor meiner Hauptbewegung: Ich darf mich auf ein beliebiges Feld teleportieren, auf dem genau 2 Flitzpiepen stehen.",
+      "notes": "Meine Hauptbewegung mache ich danach trotzdem noch.",
+      "official": true
     },
     "twin": {
-      "description": "Vor meinem Rennen kann ich einen Rennteilnehmer auswählen, der ein früheres Rennen gewonnen hat, und mit dessen Fähigkeiten antreten.",
-      "notes": "Ich verwende weiterhin meinen eigenen Spielstein. Ich erhalte auch die Fähigkeiten „vor meinem Rennen“ des ausgewählten Rennteilnehmers."
+      "name": "Zwilling",
+      "power": "DU HIER?",
+      "description": "Vor meinem Rennen: Ich darf eine Flitzpiepe wählen, die bereits ein Rennen gewonnen hat, und mit ihren Superkräften teilnehmen.",
+      "notes": "Meine Figur bleibt trotzdem auf der Strecke. Superkräfte, die „vor meinem Rennen“ wirken, bekomme ich ebenfalls.",
+      "official": true
+    },
+    "bite-mark": {
+      "description": "Wenn ich für meine Hauptbewegung eine 1 oder 2 würfle, verwandle ich mich in W.E.R.E.M.O.U.T.H. Jede Flitzpiepe, die ich dann überhole, scheidet aus.",
+      "notes": "Ich habe eine eigene Figur für die Verwandlung: Tausch mich einfach aus! Ich bleibe bis zum Ende des Rennens verwandelt. Die Verwandlung passiert vor meiner Bewegung, ich kann also sofort loslegen."
+    },
+    "blunderdog": {
+      "description": "Wenn ich auf dem letzten Platz bin, verdreifache ich den Wurf für meine Hauptbewegung. Wenn nicht, führe ich meine Hauptbewegung rückwärts aus.",
+      "notes": "Rückwärts wird nicht verdreifacht. Wird eine Bewegung doppelt umgekehrt, geht es wieder vorwärts!"
+    },
+    "cheatah": {
+      "description": "Statt für meine Hauptbewegung zu würfeln, stelle ich meinen Würfel heimlich auf eine beliebige Zahl. Errät die Person rechts von mir die Zahl, bewege ich mich nicht.",
+      "notes": "Das gilt nicht als Würfelwurf und löst daher keine entsprechenden Superkräfte aus."
+    },
+    "critic": {
+      "description": "Einmal pro Zug darf ich Flitzpiepen vor mir zwingen, für ihre Hauptbewegung neu zu würfeln.",
+      "notes": ""
+    },
+    "diva": {
+      "description": "Wenn ich zu Beginn meines Zuges auf dem letzten Platz bin, tausche ich die Position mit der führenden Flitzpiepe. Ansonsten tausche ich mit der Flitzpiepe auf dem letzten Platz.",
+      "notes": "Der Tausch ist eine Teleportation. Wir tauschen gleichzeitig, stehen also nie zusammen auf einem Feld. Bei Gleichstand vorne oder hinten suche ich mir jemanden aus."
+    },
+    "doppelgangster": {
+      "description": "Die Flitzpiepe, die als Erste ins Ziel kommt, scheidet stattdessen aus. Ich bekomme ihre Superkraft.",
+      "notes": "Wer so ausscheidet, kommt nicht ins Ziel, erhält also keine Punkte und löst auch keine Superkräfte wie die vom Superhirn aus. Superkräfte, die außerhalb des Rennens wirken (wie die von Re-Runner), kann ich nicht nutzen. Die von Kraken schon, selbst wenn sie bereits eingesetzt wurde. Komme ich selbst als Erster ins Ziel, scheide ich tatsächlich aus."
+    },
+    "gloth": {
+      "description": "Ich erhalte −1 auf meine Hauptbewegung. Wenn das Rennen endet und ich nicht über die zweite Kurve hinaus bin, erhalte ich 3 Punkte.",
+      "notes": "Genau in der zweiten Kurve zu stehen ist okay. Punkte gibt es auch, wenn Spoilsport das Rennen abbricht."
+    },
+    "hog-knight": {
+      "description": "Ich starte mein Rennen auf einem Schwein. Wer es reitet, erhält +2 auf die Hauptbewegung. Landet eine Flitzpiepe auf dem Feld des Schweins, übernimmt sie es.",
+      "notes": "Ja, ich habe zwei Figuren. Das Schwein zählt nicht als Flitzpiepe und löst nichts aus, es bringt nur das +2. Auch wer reitet, kann stolpern. Kopiert mich Understudy, braucht ihr einen passenden Schweine-Ersatz. Und ja, dann kann jemand auf zwei Schweinen reiten. Meine Superkraft wirkt „vor dem Rennen“, Doppelgängster geht also leer aus."
+    },
+    "hopfrog": {
+      "description": "Wenn ich meinen Zug 1 Feld hinter einer Flitzpiepe beende, bin ich noch einmal am Zug.",
+      "notes": "Ein Feld mit mehreren Flitzpiepen zählt auch."
+    },
+    "hotel": {
+      "description": "Wenn eine Flitzpiepe auf meinem Feld landet, zahlt sie mir 1 Punkt. Kann sie das nicht, stolpert sie.",
+      "notes": "Meine Gäste dürfen gern Geld wechseln."
+    },
+    "icarus": {
+      "description": "Ich erhalte +3 auf meine Hauptbewegung. Wenn ich für meine Hauptbewegung eine 6 würfle, scheide ich aus.",
+      "notes": ""
+    },
+    "kingtripper": {
+      "description": "Zu Beginn meines Zuges darf ich die führende Flitzpiepe stolpern lassen.",
+      "notes": "Bei Gleichstand suche ich mir eine aus."
+    },
+    "kraken": {
+      "description": "Einmal pro Rennen darf ich zu Beginn meines Zuges alle anderen Flitzpiepen auf mein Feld teleportieren und stolpern lassen.",
+      "notes": "Alle werden gleichzeitig teleportiert. Superkräfte, die beim gemeinsamen Landen auf einem Feld wirken, werden daher nicht ausgelöst."
+    },
+    "le-saboteur": {
+      "description": "Wenn andere Flitzpiepen für ihre Hauptbewegung eine 3 würfeln, bewegen sie sich stattdessen rückwärts.",
+      "notes": "Wird eine Bewegung doppelt umgekehrt, geht es wieder vorwärts! Verändert etwas anderes die Zugweite, geht es um diese Zahl zurück, nicht nur um 3. Show-Off geht um die ganze Summe zurück, sobald irgendwann eine 3 fällt. Hat Mr. Dice Guy eine 3 dabei, geht er rückwärts, auch wenn er sie nicht nutzt. Löst eine 3 bei einer Flitzpiepe etwas anderes als eine Bewegung aus, wirkt meine Superkraft nicht."
+    },
+    "magical-athlete": {
+      "description": "Wenn ich für meine Hauptbewegung Folgendes würfle:\n1: Ich bewege mich um 7.\n2: Die Flitzpiepe auf dem letzten Platz teleportiert sich zu mir.\n3: Ich teleportiere mich zu einer anderen Flitzpiepe und lasse sie stolpern.\n4: Ich bewege mich um 4 und bin noch einmal am Zug.\n5: Die führende Flitzpiepe bewegt sich um 5 zurück.\n6: Ich bewege mich um 6. Jede Flitzpiepe, die ich überhole, stolpert.",
+      "notes": "2: Bei Gleichstand kommen alle gleichzeitig.\n3: Stehen dort mehrere Flitzpiepen, stolpern alle.\n5: Bei Gleichstand gehen alle zurück."
+    },
+    "mole": {
+      "description": "Wenn innerhalb von 1 Feld keine andere Flitzpiepe steht, darf ich darauf verzichten, für meine Hauptbewegung zu würfeln, und mich stattdessen um 6 bewegen.",
+      "notes": "Das zählt trotzdem als meine Hauptbewegung."
+    },
+    "mr-dice-guy": {
+      "description": "Ich würfle für meine Hauptbewegung mit allen sechs Würfeln und wähle eine Zahl, die mehrmals gefallen ist.",
+      "notes": "Ich leihe mir die Würfel der anderen und gebe sie immer zurück! Würfle ich jede Zahl genau einmal … bewege ich mich nicht. Alle Würfel gelten als geworfen und können Superkräfte auslösen."
+    },
+    "mush": {
+      "description": "Wenn ich für meine Hauptbewegung eine 1 oder 2 würfle, ziehe ich eine Flitzpiepen-Karte und habe ihre Superkraft für den Rest des Rennens.",
+      "notes": "Die neue Superkraft gilt schon vor meiner Bewegung. Würfle ich öfter 1 oder 2, kommen immer mehr dazu. Superkräfte, die außerhalb des Rennens wirken (wie die von Re-Runner), kann ich nicht nutzen. Wer mich kopiert, bekommt meine gesammelten Superkräfte nicht. Schließen sich zwei davon aus, etwa Mr. Dice Guy und Cheatah, entscheide ich."
+    },
+    "nemesis": {
+      "description": "Wenn andere Flitzpiepen für ihre Hauptbewegung würfeln, darf ich mitwürfeln. Würfle ich dieselbe Zahl, bewege ich mich um diese Zahl.",
+      "notes": "Erst bewegt sich die andere Flitzpiepe, dann ich."
+    },
+    "nepo-baby": {
+      "description": "Ich starte das Rennen in der ersten Kurve der Strecke.",
+      "notes": ""
+    },
+    "null": {
+      "description": "Flitzpiepen vor mir erhalten −1 auf ihre Hauptbewegung und haben keine Superkräfte.",
+      "notes": "Wer mich während einer Bewegung überholt, bekommt das −1 noch nicht, verliert aber sofort die Superkraft. W.E.R.E.M.O.U.T.H. kann mich also nicht rauswerfen. Superkräfte außerhalb des Rennens, wie die von Re-Runner, wirken weiterhin."
+    },
+    "overtaker": {
+      "description": "Für jede Flitzpiepe vor mir erhalte ich +1 auf meine Hauptbewegung.",
+      "notes": "Wer schon im Ziel ist, zählt nicht."
+    },
+    "party-pooper": {
+      "description": "Jede 6 muss neu gewürfelt werden. Wenn das passiert, bewege ich mich um 1.",
+      "notes": "Das gilt für alle Würfe, nicht nur für Hauptbewegungen."
+    },
+    "penguin": {
+      "description": "Immer wenn mich eine Flitzpiepe überholt, stolpere ich. Bin ich gestolpert, setze ich meine Hauptbewegung nicht aus, sondern verdopple meinen Wurf dafür.",
+      "notes": "Nach meiner Hauptbewegung stehe ich wieder auf."
+    },
+    "re-runner": {
+      "description": "Nach meinem ersten Rennen laufe ich in allen weiteren Rennen als zusätzliche Flitzpiepe mit.",
+      "notes": "Danach trittst du mit zwei Flitzpiepen an: mit mir und einer weiteren deiner Wahl. Beim Aufdecken legst du ihre Reihenfolge fest. Führe immer erst einen Zug komplett aus, bevor die zweite dran ist."
+    },
+    "show-off": {
+      "description": "Nachdem ich für meine Hauptbewegung gewürfelt habe, darf ich immer weiterwürfeln und alles zusammenzählen. Würfle ich dabei gleich hoch oder niedriger, bewege ich mich nicht.",
+      "notes": "Ich mache nur eine Hauptbewegung, und zwar nach dem letzten Wurf, nicht nach jedem einzelnen."
+    },
+    "soulmate": {
+      "description": "Vor meinem Rennen: Ich wähle eine gegnerische Flitzpiepe. Beginne ich meinen Zug innerhalb von 5 Feldern von ihr, teleportiere ich mich auf ihr Feld.",
+      "notes": "Das geht vorwärts und rückwärts."
+    },
+    "speed-demon": {
+      "description": "Ich erhalte +1 auf meine Hauptbewegung für jeden Punkt, den du hast. Liege ich zu Beginn meines Zuges mit 4 oder mehr Feldern in Führung, scheide ich aus.",
+      "notes": ""
+    },
+    "spoilsport": {
+      "description": "Wenn zu Beginn meines Zuges alle anderen Flitzpiepen mindestens 5 Felder vor mir sind, wird das Rennen abgebrochen und ich erhalte 3 Punkte.",
+      "notes": "Für den ersten und zweiten Platz gibt es dann keine Punkte, außer jemand war schon im Ziel. Nicht vergebene Marker für diese Plätze kommen zurück in die Schachtel."
+    },
+    "stepdad": {
+      "description": "Die Flitzpiepe links von mir erhält +2 auf ihre Hauptbewegung. Wird sie Erste, erhalte ich 3 Punkte.",
+      "notes": "Scheidet mein Stiefkind aus, bekomme ich ein neues. Spielt ihr mit mehreren Flitzpiepen pro Person, sollte ich möglichst ganz links liegen, damit jemand anderes profitiert. Bin ich im Ziel oder ausgeschieden, ist Schluss mit meiner Superkraft. Tut mir leid, Kleines."
+    },
+    "streaker": {
+      "description": "Wenn ich während meiner Hauptbewegung mindestens eine Flitzpiepe überhole, erhalte ich 1 Punkt.",
+      "notes": "Es bleibt bei 1 Punkt, egal wie viele ich dabei überhole. Netter Versuch."
+    },
+    "stunner": {
+      "description": "Andere Flitzpiepen innerhalb von 1 Feld von mir würfeln immer eine 1.",
+      "notes": ""
+    },
+    "switcharoo": {
+      "description": "Wenn ich meinen Zug innerhalb von 1 Feld von einer anderen Flitzpiepe beende, darf ich unsere Karten tauschen: Ihr Team bekommt meine Karte und ich ihre.",
+      "notes": "Die Flitzpiepen-Karten wechseln komplett den Besitzer! Ihr spielt jetzt also jeweils die andere Flitzpiepe. Die Figuren bleiben natürlich stehen. Kommen mehrere infrage, suche ich mir eine aus. Tausche ich mit Mush, bekomme ich auch die gesammelten Superkräfte."
+    },
+    "tail": {
+      "description": "Zu Beginn meines Zuges darf ich mich auf das Feld direkt hinter der nächsten Flitzpiepe vor mir teleportieren.",
+      "notes": "Meine Hauptbewegung mache ich danach trotzdem noch."
+    },
+    "the-hose": {
+      "description": "Am Ende meines Zuges würfle ich. Alle Flitzpiepen, die höchstens so viele Felder vor mir sind, stolpern.",
+      "notes": ""
+    },
+    "understudy": {
+      "description": "Vor meinem Rennen: Ich kopiere die Superkraft einer gegnerischen Flitzpiepe.",
+      "notes": "Ich kopiere nur Flitzpiepen aus diesem Rennen, auch andere aus meinem eigenen Team. Superkräfte, die nach dem Rennen wirken (wie die von Re-Runner), kann ich nicht nutzen, solche vor dem Rennen (wie die von Eielei) schon. Kopiere ich Hog Knight, sucht euch etwas, das als Schwein herhalten kann."
+    },
+    "twist-alchemy-lab": {
+      "description": "Stellt W.E.R.E.M.O.U.T.H. auf das Start-Feld. Würfelt nach jedem Zug für seine Bewegung. Jede Flitzpiepe, die er überholt, scheidet aus.",
+      "notes": "Wer mit Bite Mark antritt, spielt weiter als W.E.R.E.M.O.U.T.H., muss aber zurück zum Start und bewegt sich dafür öfter. W.E.R.E.M.O.U.T.H. darf über die Ziellinie, belegt aber keinen Platz und erhält keine Punkte (außer er gehört zu Bite Mark)."
+    },
+    "twist-bonkbug": {
+      "description": "Wenn eine Flitzpiepe auf einem der letzten 2 Felder landet, bewegt sie sich um 5 zurück.",
+      "notes": ""
+    },
+    "twist-conveyor-belt": {
+      "description": "Teleportiert alle Flitzpiepen auf das erste Feld nach dem Start. Alle erhalten +3 auf ihre Hauptbewegung.",
+      "notes": ""
+    },
+    "twist-curse-wands": {
+      "description": "Nach dem eigenen Zug wird gewürfelt. So viele Personen werden in der Zugreihenfolge übersprungen.",
+      "notes": "Wer im Ziel oder ausgeschieden ist, zählt weiterhin mit und würfelt auch weiterhin. Spielt ihr mit mehreren Flitzpiepen, wird natürlich für jede gewürfelt."
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Zieht 2 Twist-Karten und führt beide nacheinander aus.",
+      "notes": ""
+    },
+    "twist-mirror-world": {
+      "description": "Ab jetzt geht das Rennen in die andere Richtung.",
+      "notes": "Stehen in diesem Moment mehrere Flitzpiepen auf dem Start-Feld, entscheidet die Zugreihenfolge: Wer als Nächstes dran wäre, gewinnt!"
+    },
+    "twist-scrying-pool": {
+      "description": "Jede Flitzpiepe, die sich mit ihrer Hauptbewegung 6 oder mehr Felder bewegen würde, scheidet stattdessen aus.",
+      "notes": ""
+    },
+    "twist-pinata": {
+      "description": "Legt auf jedes leere Feld nach der ersten Kurve einen 1-Punkt-Stern. Landet eine Flitzpiepe auf einem Feld mit Stern, nimmt sie ihn sich.",
+      "notes": ""
+    },
+    "twist-randomness": {
+      "description": "Alle würfeln einmal: Diese Zahl gilt für den Rest des Rennens bei jedem eurer Würfe.",
+      "notes": "Twists zählen als Effekte der Strecke und kommen damit vor den Superkräften. Stunner macht aus diesen Zahlen also zum Beispiel trotzdem eine 1."
+    },
+    "twist-roast-chicken": {
+      "description": "Die Flitzpiepe auf dem letzten Platz bewegt sich um 7.",
+      "notes": "Teilen sich mehrere den letzten Platz, bewegen sich alle, und zwar gleichzeitig."
+    },
+    "twist-season-finale": {
+      "description": "Die Flitzpiepen auf Platz 1 und 2 treten im Finale gegeneinander an. Es geht um beide Auszeichnungen. Sie starten in der zweiten Kurve, Platz 1 beginnt.",
+      "notes": "Das ist ein neues, nur eben kürzeres Rennen. Superkräfte wie die von Nepo Baby wirken also erneut. Punkte, die andere Flitzpiepen abseits der ersten beiden Plätze gesammelt haben, bleiben ihnen."
+    },
+    "twist-swap-meet": {
+      "description": "Alle ziehen eine neue Flitzpiepe und dürfen sie gegen ihre aktuelle tauschen.",
+      "notes": "Alle entscheiden gleichzeitig. Die neue Flitzpiepe startet auf dem Feld der alten. Superkräfte vom Beginn des Rennens werden nicht ausgelöst, die vom Ende aber schon!"
+    },
+    "twist-time-imp": {
+      "description": "Die Flitzpiepe, die das ausgelöst hat, scheidet aus. Im nächsten Rennen ist sie dafür als zusätzliche Flitzpiepe dabei.",
+      "notes": "War es Mush, behält er alle Superkräfte, die er beim Ausscheiden hatte."
     }
   }
 }

@@ -17,7 +17,7 @@ const server = http.createServer(async (req, res) => {
     // Serve only website files now that the project itself lives at the root.
     const publicPath = pathname === '/' ? '/index.html' : pathname;
     const isPublic = /^\/(?:index\.html|styles\.css|app\.js|search\.js|cards\.json)$/.test(publicPath)
-      || /^\/locales\/(?:fa|en|de|fr|es|sv|fi)\.json$/.test(publicPath)
+      || /^\/locales\/(?:fa|en|de|fr|es|it|pt|nl|pl|cs|sv|fi)\.json$/.test(publicPath)
       || /^\/assets\/cards\/[a-z0-9-]+\.png$/.test(publicPath);
     if (!isPublic && publicPath !== '/assets/magical-athlete-logo.gif') throw new Error('Not found');
     const file = path.resolve(root, '.' + publicPath);

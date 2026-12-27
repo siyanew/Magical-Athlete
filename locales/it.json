@@ -1,0 +1,492 @@
+{
+  "language": "it",
+  "direction": "ltr",
+  "ui": {
+    "title": "Magico Atleta",
+    "heading": "Trova la tua carta",
+    "language": "Lingua",
+    "searchLabel": "Cerca nomi e abilità",
+    "searchPlaceholder": "Scrivi un nome o un’abilità…",
+    "searchHint": "Nome della carta o abilità",
+    "clearSearch": "Cancella ricerca",
+    "cardsLabel": "Carte atleta",
+    "count": "{count} carte",
+    "filteredCount": "{count} carte su {total}",
+    "viewCard": "Mostra la carta {name}",
+    "cardImage": "Carta {name}",
+    "notes": "Nota sulle regole",
+    "emptyTitle": "Questa carta si nasconde!",
+    "emptyDescription": "Prova con un altro nome o un’altra parola.",
+    "resetSearch": "Mostra tutte le carte",
+    "close": "Chiudi la carta",
+    "loadError": "Impossibile caricare le carte. Riprova.",
+    "retry": "Riprova",
+    "footerContribute": "Vuoi aggiungere una lingua, proporre una modifica o segnalare un problema?",
+    "footerGitHub": "Vai al progetto su GitHub",
+    "editionLabel": "Scegli un gioco",
+    "editionFirst": "Magico Atleta",
+    "editionSecond": "Second Wind",
+    "editionBoth": "Entrambi i giochi",
+    "typeLabel": "Tipo di carta",
+    "typeAll": "Tutte le carte",
+    "typeRacers": "Atleti",
+    "typeTwists": "Carte Twist",
+    "twist": "Twist",
+    "searchBoth": "Cerca in entrambi i giochi",
+    "secondInfoTitle": "Novità dei circuiti di Second Wind",
+    "secondInfoTwist": "Twist: quando il primo atleta attraversa il twist, pescate una carta Twist e seguitene le istruzioni. Se ne pesca una sola per gara, a meno che una carta non dica diversamente.",
+    "secondInfoWhirl": "Whirl: quando un atleta si ferma su una casella con un vortice, si teletrasporta all’altra estremità, in avanti o all’indietro.",
+    "official": "Testo ufficiale della carta",
+    "unofficial": "Traduzione non ufficiale"
+  },
+  "cards": {
+    "alchemist": {
+      "name": "Alchimista",
+      "power": "TRASFORMA E SCAPPA",
+      "description": "Quando ottengo 1 o 2 al tiro per il mio movimento principale, posso invece muovermi di 4.",
+      "notes": "",
+      "official": true
+    },
+    "baba-yaga": {
+      "name": "Baba Yaga",
+      "power": "DATTELA A GAMBE",
+      "description": "Faccio inciampare qualsiasi atleta che si ferma sulla mia stessa casella oppure quando io mi fermo sulla loro.",
+      "notes": "Se condivido una casella con il Duellante, possiamo duellare, ma il Duellante inciamperà comunque. L’Ipnotizzatore può lanciare il suo incantesimo su di me, ma inciamperà comunque.",
+      "official": true
+    },
+    "banana": {
+      "name": "Banana",
+      "power": "LA SCIVOLATA",
+      "description": "Faccio inciampare qualsiasi atleta che mi supera.",
+      "notes": "",
+      "official": true
+    },
+    "blimp": {
+      "name": "Dirigibile",
+      "power": "SOFFIA",
+      "description": "Quando è il mio turno e io mi trovo prima del secondo angolo del circuito, ottengo +3 al mio movimento principale. Se mi trovo sopra oppure dopo quell’angolo, ottengo -1.",
+      "notes": "",
+      "official": true
+    },
+    "centaur": {
+      "name": "Centauro",
+      "power": "SCALCIATA",
+      "description": "Quando supero un atleta, quell’atleta si muove di -2.",
+      "notes": "Un atleta non può essere scalciato più indietro della casella di Partenza.",
+      "official": true
+    },
+    "cheerleader": {
+      "name": "Cheerleader",
+      "power": "URRÀ!",
+      "description": "Prima del mio movimento principale, posso far sì che l’atleta o gli atleti all’ultimo posto si muovano di 2. Se questo accade, mi muovo di 1.",
+      "notes": "Se c’è più di un atleta all’ultimo posto, si muovono tutti. Ma io avanzo solo di 1 in più, indipendentemente dal numero di atleti all’ultimo posto. Se tifo per me stesso, quelli sono due movimenti separati: mi muovo di 2 e poi di 1.",
+      "official": true
+    },
+    "coach": {
+      "name": "Coach",
+      "power": "BEL LAVORO!",
+      "description": "Tutti coloro che si trovano sulla mia stessa casella ottengono +1 al loro movimento principale, incluso me.",
+      "notes": "Anch’io traggo vantaggio dalla mia abilità!",
+      "official": true
+    },
+    "copy-cat": {
+      "name": "Siamese",
+      "power": "COPIALO",
+      "description": "Ho la stessa abilità dell’atleta attualmente in testa. Se ci sono atleti in parità, scelgo io quale abilità copiare.",
+      "notes": "Ho costantemente l’abilità dell’atleta in testa, non solo durante il mio turno. Se dovesse esserci qualcosa di contradditorio tra me e l’atleta che sto copiando, come nel caso di Bebè Enorme, la sua abilità ha la priorità. Non copio mai le abilità che s’innescano “prima della mia gara”.",
+      "official": true
+    },
+    "dicemonger": {
+      "name": "Dadologo",
+      "power": "AFFARI RISCHIOSI",
+      "description": "Chiunque può ripetere il tiro per il proprio movimento principale una volta per turno. Quando un altro atleta lo fa, mi muovo di 1.",
+      "notes": "Se qualcun altro ripete il tiro, mi muovo prima che quell’atleta si muova.",
+      "official": true
+    },
+    "duelist": {
+      "name": "Duellante",
+      "power": "DUELLO!",
+      "description": "Ogni volta che un atleta condivide la mia stessa casella, posso urlare “DUELLO!”. Tiriamo i nostri dadi e chi ottiene il numero più alto al tiro si muove di 2. Vinco nei pareggi.",
+      "notes": "Posso duellare più di una volta per turno, anche quando non si tratta del mio. Per dichiarare subito un duello, ho soltanto bisogno di condividere una casella in quel momento. Non posso interrompere le azioni in corso, per esempio tra un tiro e un movimento.",
+      "official": true
+    },
+    "egg": {
+      "name": "Uovo",
+      "power": "STRAPAZZALI",
+      "description": "Prima della mia gara, pesca 3 nuovi atleti dal mazzo e scegline 1. Ho le sue stesse abilità.",
+      "notes": "Dovreste comunque usare il mio segnalino atleta! Ottengo comunque eventuali abilità che s’innescano “prima della gara”.",
+      "official": true
+    },
+    "flip-flop": {
+      "name": "Infradito",
+      "power": "IN COPPIA",
+      "description": "Posso evitare di tirare il dado per il mio movimento principale e invece scambiarmi di casella con un altro atleta.",
+      "notes": "La mia abilità è il teletrasporto: non conta come movimento e non tiro il dado. Non occupo mai la stessa casella di un atleta con cui mi scambio di posto. Ci scambiamo simultaneamente.",
+      "official": true
+    },
+    "genius": {
+      "name": "Genio",
+      "power": "PENSIERO POSITIVO",
+      "description": "Posso prevedere quale numero otterrò al tiro per il mio movimento principale. Se indovino, svolgo un altro turno dopo questo.",
+      "notes": "Se gareggio contro Skipper e prevedo un 1, Skipper ruba il prossimo turno, dal momento che la sua abilità s’innesca dopo la mia. Quando gioco con più atleti, se la mia previsione è corretta, io ottengo un turno extra, ma non gli altri atleti che hanno giocato con me.",
+      "official": true
+    },
+    "gunk": {
+      "name": "Poltiglia",
+      "power": "APPICCICALI",
+      "description": "Gli altri atleti ottengono -1 al loro movimento principale.",
+      "notes": "Il mio viscidume riduce il numero di caselle di cui gli altri atleti si devono muovere, non il numero ottenuto al tiro. Quindi non trasforma un 6 in un 5, ma l’atleta si muove di 5 caselle anziché di 6.",
+      "official": true
+    },
+    "hare": {
+      "name": "Lepre",
+      "power": "ARROGANTE",
+      "description": "Ottengo +2 al mio movimento principale. Quando inizio il mio turno da solo in testa, salto il mio movimento principale.",
+      "notes": "",
+      "official": true
+    },
+    "heckler": {
+      "name": "Disturbatore",
+      "power": "GODE DELLE SFORTUNE ALTRUI",
+      "description": "Quando un atleta termina il proprio turno entro 1 casella da dove ha iniziato il movimento, mi muovo di 2.",
+      "notes": "La mia abilità è utile agli atleti che si stanno riprendendo dall’essere inciampati.",
+      "official": true
+    },
+    "huge-baby": {
+      "name": "Bebè Enorme",
+      "power": "DAVVERO ENORME",
+      "description": "Nessuno può stare sulla mia stessa casella, a meno che non si tratti della casella di Partenza. Ogni volta che questo sta per accadere, colloca l’atleta sulla casella dietro di me.",
+      "notes": "Sono un caso unico: quando gli altri atleti vengono spostati dietro di me a causa della mia abilità, ciò non conta come movimento; invece, è come se si fossero fermati su quella casella. Se mi fermo sulla casella di Banana e lo faccio spostare all’indietro, è come se lo avessi superato e io inciampo.",
+      "official": true
+    },
+    "hypnotist": {
+      "name": "Ipnotizzatore",
+      "power": "HISSSSS",
+      "description": "Prima del mio movimento principale posso teletrasportare un atleta sulla mia stessa casella.",
+      "notes": "",
+      "official": true
+    },
+    "inchworm": {
+      "name": "Lombrimetro",
+      "power": "STRISCIA",
+      "description": "Quando un altro atleta ottiene 1 al tiro per il suo movimento principale, salta quel movimento e io mi muovo di 1.",
+      "notes": "Se un altro atleta ottiene 1 al tiro e anche Skipper è sul circuito insieme a me, striscio in avanti di 1 e poi è il turno di Skipper.",
+      "official": true
+    },
+    "lackey": {
+      "name": "Lacchè",
+      "power": "MOLTO BENE, SIRE",
+      "description": "Quando un altro atleta ottiene 6 al tiro per il suo movimento principale, mi muovo di 2 prima che quell’atleta si muova.",
+      "notes": "",
+      "official": true
+    },
+    "leaptoad": {
+      "name": "Rospo Saltatore",
+      "power": "RANA SALTERINA",
+      "description": "Mentre mi muovo, salto le caselle su cui si trovano altri atleti.",
+      "notes": "Sì, anche se mi sto muovendo all’indietro.",
+      "official": true
+    },
+    "legs": {
+      "name": "Gambe",
+      "power": "CORSETTA",
+      "description": "Posso evitare di tirare il dado per il mio movimento principale e invece muovermi di 5.",
+      "notes": "La mia abilità conta come movimento principale, quindi può essere potenziata da Poltiglia oppure posso ottenere il bonus velocità da Coach.",
+      "official": true
+    },
+    "loveable-loser": {
+      "name": "Perdente Adorabile",
+      "power": "CHE TENERO!",
+      "description": "Prima del mio movimento principale ottengo un segnalino da 1 punto se mi ritrovo da solo all’ultimo posto.",
+      "notes": "",
+      "official": true
+    },
+    "magician": {
+      "name": "Mago",
+      "power": "PUF!",
+      "description": "Posso ripetere il tiro per il mio movimento principale fino a due volte.",
+      "notes": "Devo utilizzare il risultato del mio ultimo tiro, qualunque esso sia.",
+      "official": true
+    },
+    "mastermind": {
+      "name": "Mente Superiore",
+      "power": "SAPUTELLO",
+      "description": "All’inizio del mio primo turno prevedo quale atleta vincerà. Se indovino, la gara termina immediatamente e io finisco 2°.",
+      "notes": "Se faccio una previsione corretta su me stesso, posso vincere sia il primo che il secondo posto.",
+      "official": true
+    },
+    "mouth": {
+      "name": "B.O.C.C.A.",
+      "power": "GNAM",
+      "description": "Quando mi fermo su una casella su cui si trova esattamente 1 altro atleta, quell’atleta viene eliminato dalla gara.",
+      "notes": "Se mastico così tanti atleti che nessuno taglia il traguardo per secondo, nessuno ottiene quei punti e potete scartare la coccarda d’argento di quella gara. Se rimane un solo atleta, la gara termina immediatamente e quell’atleta ottiene il primo o il secondo posto, a seconda dei casi.",
+      "official": true
+    },
+    "party-animal": {
+      "name": "Anima(le) della Festa",
+      "power": "MAGNETISMO ANIMALE",
+      "description": "Prima del mio movimento principale, tutti gli atleti si muovono di 1 casella verso di me. Ogni altro atleta sulla mia stessa casella fornisce +1 al mio movimento principale.",
+      "notes": "Se Bebè Enorme festeggia sulla mia stessa casella, tutti quelli che si trovano su quella casella vengono spostati indietro di 1.",
+      "official": true
+    },
+    "rocket-scientist": {
+      "name": "Scienziato Razzo",
+      "power": "BOOM",
+      "description": "Quando tiro il dado per il mio movimento principale, posso muovermi del doppio rispetto al numero ottenuto. Se lo faccio, inciampo.",
+      "notes": "Tiro il dado, POI decido se esplodere.",
+      "official": true
+    },
+    "romantic": {
+      "name": "Romantico",
+      "power": "AH, L’AMORE!",
+      "description": "Quando qualcuno si ferma su una casella su cui si trova esattamente 1 altro atleta, mi muovo di 2.",
+      "notes": "Se due atleti si muovono insieme, come con Anima(le) della Festa, la mia abilità si attiva due volte, una per ogni atleta.",
+      "official": true
+    },
+    "scoocher": {
+      "name": "Scatto",
+      "power": "MUOVITI MUOVITI",
+      "description": "Quando viene innescata l’abilità di un altro atleta, mi muovo di 1.",
+      "notes": "Quando Poltiglia è sul tabellone, avanzo di 1 per ogni -1 che influisce sul movimento principale di un atleta. Con Dadologo, mi muovo per ogni tiro ripetuto. Con Rospo Saltatore, mi muovo per ogni casella saltata. Se salta 2 caselle consecutive occupate, mi muovo due volte di 1. Avanzo di 1 per ogni tiro ripetuto del Mago, anche se non viene utilizzato.",
+      "official": true
+    },
+    "sisyphus": {
+      "name": "Sisifo",
+      "power": "NON MOLLARE",
+      "description": "Prima della mia gara prendo segnalini fino ad avere 4 punti. Quando ottengo 6 al tiro per il mio movimento principale, invece di muovermi, mi teletrasporto fino alla casella di Partenza e perdo un segnalino da 1 punto.",
+      "notes": "Se ottengo più di quattro 6 al tiro, continuo a perdere punti, supponendo che io ne abbia. Dopo essermi teletrasportato, non posso utilizzare il mio movimento principale.",
+      "official": true
+    },
+    "skipper": {
+      "name": "Skipper",
+      "power": "LUPO DI MARE",
+      "description": "Quando qualcuno ottiene 1 al tiro per il suo movimento principale, dopo è il mio turno.",
+      "notes": "Dopo che ho giocato io, l’ordine di turno prosegue alla mia sinistra (a meno che io non ottenga un 1 al tiro e giochi di nuovo!).",
+      "official": true
+    },
+    "stickler": {
+      "name": "Precisino",
+      "power": "A DIRE IL VERO…",
+      "description": "Gli altri atleti possono tagliare il traguardo soltanto muovendosi dell’esatto numero di caselle che gli mancano. Se lo oltrepassano, non si muovono.",
+      "notes": "Ciò include qualsiasi movimento derivante da movimenti principali, abilità, ecc. Per esempio, se il Duellante vince un duello sull’ultima casella prima del traguardo, non lo taglia.",
+      "official": true
+    },
+    "suckerfish": {
+      "name": "Pesce Scroccone",
+      "power": "SCROCCONE!",
+      "description": "Quando un atleta che si trova sulla mia stessa casella si muove, posso spostarmi sulla sua nuova casella.",
+      "notes": "Se inizio a muovermi con un atleta, non mi posso fermare fino a quando quell’atleta non completa il suo movimento. Posso tagliare il traguardo utilizzando la mia abilità.",
+      "official": true
+    },
+    "third-wheel": {
+      "name": "Terzo Incomodo",
+      "power": "PEDALA VIA",
+      "description": "Prima del mio movimento principale posso teletrasportarmi su un’altra casella qualsiasi sulla quale si trovano esattamente 2 atleti.",
+      "notes": "Posso comunque utilizzare il mio movimento principale dopo essermi teletrasportato.",
+      "official": true
+    },
+    "twin": {
+      "name": "Gemello",
+      "power": "DOPPIO VANTAGGIO",
+      "description": "Prima della mia gara posso scegliere un atleta che ha vinto la gara precedente e gareggiare con le sue abilità.",
+      "notes": "Dovresti comunque utilizzare il mio segnalino atleta! Ottengo comunque eventuali abilità che s’innescano “prima della gara”.",
+      "official": true
+    },
+    "bite-mark": {
+      "description": "Quando ottengo 1 o 2 al tiro per il mio movimento principale, mi trasformo in un W.E.R.E.M.O.U.T.H. che elimina tutti gli atleti che supero.",
+      "notes": "Ho un segnalino speciale: quando mi trasformo, usatelo al posto mio! Resto trasformato per tutto il resto della gara. Mi trasformo prima di muovermi, quindi posso iniziare subito a eliminare atleti."
+    },
+    "blunderdog": {
+      "description": "Quando sono all’ultimo posto, triplico il tiro del mio movimento principale. Quando non lo sono, il mio movimento principale è all’indietro.",
+      "notes": "Non triplico il movimento all’indietro. Se un movimento viene invertito due volte, si va in avanti!"
+    },
+    "cheatah": {
+      "description": "Invece di tirare il dado per il mio movimento principale, lo metto in segreto sul numero che voglio. Se il giocatore alla mia destra lo indovina, non mi muovo.",
+      "notes": "Non conta come un tiro ai fini dell’attivazione delle abilità."
+    },
+    "critic": {
+      "description": "Una volta per turno, posso costringere gli atleti davanti a me a ripetere il tiro del loro movimento principale.",
+      "notes": ""
+    },
+    "diva": {
+      "description": "Se all’inizio del mio turno sono all’ultimo posto, mi scambio di casella con l’atleta in testa. Altrimenti, mi scambio con l’atleta all’ultimo posto.",
+      "notes": "È un teletrasporto. Ci scambiamo simultaneamente, quindi non condivido mai la casella con l’altro atleta. In caso di parità in testa o all’ultimo posto, scelgo io."
+    },
+    "doppelgangster": {
+      "description": "L’atleta che arriva 1° viene invece eliminato e io ottengo la sua abilità.",
+      "notes": "L’atleta eliminato non taglia il traguardo, quindi non ottiene punti e non attiva abilità come quella di Mente Superiore. Non posso usare abilità che si attivano al di fuori della gara, come quella di Re-Runner. Posso usare quella di Kraken anche se è già stata usata. Se arrivo primo io, ebbene sì: sono eliminato."
+    },
+    "gloth": {
+      "description": "Ottengo -1 al mio movimento principale. Se alla fine della gara non ho superato il secondo angolo, ottengo 3 punti.",
+      "notes": "Trovarsi sul secondo angolo va bene. Ottengo i punti anche se Spoilsport annulla la gara."
+    },
+    "hog-knight": {
+      "description": "Inizio la gara in groppa a un maiale che dà +2 al movimento principale di chi lo cavalca. Quando un atleta si ferma sulla casella del maiale, se lo prende.",
+      "notes": "Sì, ho due segnalini. Il maiale non conta come atleta ai fini delle abilità: dà soltanto +2 a chi lo cavalca. Chi è in groppa al maiale può inciampare. Se Understudy mi copia, trovategli un altro segnalino da usare come maiale; e sì, a quel punto qualcuno potrebbe cavalcarne due. La mia abilità s’innesca “prima della gara”, quindi Doppelgängster non riceve nessun maiale."
+    },
+    "hopfrog": {
+      "description": "Quando termino il mio turno 1 casella dietro a un atleta, svolgo un turno extra.",
+      "notes": "Vale anche se sulla casella ci sono più atleti."
+    },
+    "hotel": {
+      "description": "Quando un atleta si ferma sulla mia casella, mi paga 1 punto. Se non può, inciampa.",
+      "notes": "I miei ospiti possono chiedere il resto, anzi: sono pregati di farlo."
+    },
+    "icarus": {
+      "description": "Ottengo +3 al mio movimento principale. Se ottengo 6 al tiro per il mio movimento principale, vengo eliminato.",
+      "notes": ""
+    },
+    "kingtripper": {
+      "description": "All’inizio del mio turno, posso far inciampare l’atleta in testa.",
+      "notes": "In caso di parità, scelgo io."
+    },
+    "kraken": {
+      "description": "Una volta per gara, all’inizio del mio turno, posso teletrasportare tutti gli altri atleti sulla mia casella e farli inciampare.",
+      "notes": "Si teletrasportano simultaneamente, quindi le abilità legate al fermarsi insieme su una casella non si attivano."
+    },
+    "le-saboteur": {
+      "description": "Quando un altro atleta ottiene 3 al tiro per il suo movimento principale, si muove invece all’indietro.",
+      "notes": "Se un movimento viene invertito due volte, si va in avanti! Se qualcos’altro modifica le caselle di cui si muove un atleta, va all’indietro di quel numero, non solo di 3. Show-Off va all’indietro dell’intero totale se in qualsiasi momento esce un 3. Se Mr. Dice Guy ha un 3 tra i suoi dadi, va all’indietro anche se non lo usa. Se con un 3 l’abilità di un atleta fa qualcosa che non è un movimento, la mia non si attiva."
+    },
+    "magical-athlete": {
+      "description": "In base al tiro per il mio movimento principale:\n1: Mi muovo di 7.\n2: L’atleta all’ultimo posto si teletrasporta da me.\n3: Mi teletrasporto da un altro atleta e lo faccio inciampare.\n4: Mi muovo di 4 e svolgo un turno extra.\n5: L’atleta in testa si muove all’indietro di 5.\n6: Mi muovo di 6 e faccio inciampare gli atleti che supero.",
+      "notes": "2: In caso di parità, arrivano tutti simultaneamente.\n3: Se sulla casella ci sono più atleti, inciampano tutti.\n5: In caso di parità, si muovono tutti."
+    },
+    "mole": {
+      "description": "Se non ci sono atleti entro 1 casella da me, posso evitare di tirare il dado per il mio movimento principale e invece muovermi di 6.",
+      "notes": "Conta comunque come il mio movimento principale."
+    },
+    "mr-dice-guy": {
+      "description": "Per il mio movimento principale tiro tutti e sei i dadi e scelgo un numero uscito più di una volta.",
+      "notes": "Prendo in prestito i dadi degli altri giocatori e li restituisco sempre! Se esce un numero diverso su ogni dado… non mi muovo. Tutti i dadi contano come tirati ai fini dell’attivazione delle abilità."
+    },
+    "mush": {
+      "description": "Quando ottengo 1 o 2 al tiro per il mio movimento principale, pesco una carta atleta e ne ottengo l’abilità per il resto della gara.",
+      "notes": "Ottengo la nuova abilità prima di muovermi. Se ottengo di nuovo 1 o 2, continuo ad aggiungerne. Non posso usare abilità che si attivano al di fuori della gara, come quella di Re-Runner. Chi mi copia non ottiene le abilità che ho aggiunto. Se due mie abilità sono del tutto incompatibili, per esempio Mr. Dice Guy e Cheatah, scelgo io."
+    },
+    "nemesis": {
+      "description": "Quando un altro atleta tira il dado per il suo movimento principale, posso tirare anch’io. Se ottengo lo stesso numero, mi muovo di quel numero di caselle.",
+      "notes": "Prima si muove l’altro atleta, poi io."
+    },
+    "nepo-baby": {
+      "description": "Inizio la gara sul primo angolo del circuito.",
+      "notes": ""
+    },
+    "null": {
+      "description": "Gli atleti davanti a me ottengono -1 al loro movimento principale e non hanno abilità.",
+      "notes": "Chi mi supera durante il proprio movimento non subisce il -1. Chi mi supera perde subito la sua abilità, quindi W.E.R.E.M.O.U.T.H. non mi elimina. Le abilità che si attivano al di fuori della gara, come quella di Re-Runner, funzionano comunque."
+    },
+    "overtaker": {
+      "description": "Ottengo +1 al mio movimento principale per ogni atleta davanti a me.",
+      "notes": "Gli atleti che hanno già tagliato il traguardo non contano."
+    },
+    "party-pooper": {
+      "description": "Tutti i 6 devono essere ritirati. Quando succede, mi muovo di 1.",
+      "notes": "Vale per tutti i tiri, non solo per i movimenti principali."
+    },
+    "penguin": {
+      "description": "Ogni volta che un atleta mi supera, inciampo. Quando sono inciampato, raddoppio il tiro del mio movimento principale invece di saltarlo.",
+      "notes": "Mi rialzo dopo il mio movimento principale."
+    },
+    "re-runner": {
+      "description": "Dopo la mia prima gara, partecipo a tutte le gare rimanenti come atleta extra del mio giocatore.",
+      "notes": "Da quel momento gareggiate con due atleti: me e un altro a vostra scelta. L’ordine dei miei atleti si decide quando vengono rivelati; il turno del primo va completato prima di passare al secondo."
+    },
+    "show-off": {
+      "description": "Dopo aver tirato per il mio movimento principale, posso continuare a tirare e sommare ogni risultato al mio movimento. Se ottengo un numero uguale o inferiore al precedente, non mi muovo.",
+      "notes": "Svolgo un unico movimento principale quando smetto di tirare, non uno per ogni tiro."
+    },
+    "soulmate": {
+      "description": "Prima della mia gara, scelgo un atleta avversario. Quando inizio il mio turno entro 5 caselle da lui, mi teletrasporto sulla sua casella.",
+      "notes": "Posso teletrasportarmi sia in avanti che all’indietro."
+    },
+    "speed-demon": {
+      "description": "Ottengo +1 al mio movimento principale per ogni punto del mio giocatore. Se all’inizio del mio turno sono in testa di almeno 4 caselle, vengo eliminato.",
+      "notes": ""
+    },
+    "spoilsport": {
+      "description": "Se all’inizio del mio turno tutti gli altri atleti sono almeno 5 caselle davanti a me, la gara viene annullata e io ottengo 3 punti.",
+      "notes": "Nessuno ottiene punti per il 1° o il 2° posto, tranne chi ha già tagliato il traguardo. Rimettete nella scatola i segnalini del 1° e 2° posto non assegnati."
+    },
+    "stepdad": {
+      "description": "L’atleta alla mia sinistra ottiene +2 al suo movimento principale. Se arriva 1°, ottengo 3 punti.",
+      "notes": "Se il mio figliastro viene eliminato, ne ottengo uno nuovo. Se giocate una variante con più atleti, dovrei essere quello più a sinistra (se possibile), così aiuto l’atleta di un altro giocatore. Se taglio il traguardo o vengo eliminato, la mia abilità termina. Mi dispiace, piccolo."
+    },
+    "streaker": {
+      "description": "Quando supero uno o più atleti durante il mio movimento principale, ottengo 1 punto.",
+      "notes": "Ottengo 1 punto indipendentemente da quanti atleti supero in quel movimento. Bel tentativo."
+    },
+    "stunner": {
+      "description": "Gli altri atleti entro 1 casella da me ottengono 1 a tutti i tiri.",
+      "notes": ""
+    },
+    "switcharoo": {
+      "description": "Quando termino il mio turno entro 1 casella da un altro atleta, posso scambiare chi li controlla: il suo giocatore prende la mia carta e io la sua.",
+      "notes": "I giocatori si scambiano davvero le carte: ora ognuno ha un atleta diverso. I segnalini restano ovviamente dove sono. Se ci sono più atleti a portata, scelgo io. Se faccio lo scambio con Mush, ottengo anche le sue abilità aggiunte."
+    },
+    "tail": {
+      "description": "All’inizio del mio turno, posso teletrasportarmi sulla casella dietro all’atleta più vicino davanti a me.",
+      "notes": "Dopo il teletrasporto svolgo comunque il mio movimento principale."
+    },
+    "the-hose": {
+      "description": "Alla fine del mio turno, tiro un dado e faccio inciampare ogni atleta che si trova entro quel numero di caselle davanti a me.",
+      "notes": ""
+    },
+    "understudy": {
+      "description": "Prima della mia gara, copio l’abilità di un atleta avversario.",
+      "notes": "Copio solo atleti di questa gara. Posso copiare anche un altro atleta del mio giocatore. Non posso usare abilità che si attivano dopo la gara, come quella di Re-Runner, ma posso usare quelle che si attivano prima, come quella di Uovo. Se copio Hog Knight, trovate qualcosa nei paraggi che faccia da maiale."
+    },
+    "twist-alchemy-lab": {
+      "description": "Mettete il W.E.R.E.M.O.U.T.H. sulla casella di Partenza. Dopo ogni turno, tirate il dado per il suo movimento. Ogni atleta che supera viene eliminato.",
+      "notes": "Se qualcuno sta gareggiando con Bite Mark, continua a gareggiare come W.E.R.E.M.O.U.T.H., ma torna alla Partenza e si muoverà più spesso. Il W.E.R.E.M.O.U.T.H. può tagliare il traguardo, ma non si classifica e non ottiene punti (a meno che non sia controllato da un giocatore con Bite Mark)."
+    },
+    "twist-bonkbug": {
+      "description": "Quando un atleta si ferma su una delle ultime 2 caselle, si muove all’indietro di 5.",
+      "notes": ""
+    },
+    "twist-conveyor-belt": {
+      "description": "Teletrasportate tutti gli atleti sulla casella subito dopo la Partenza. Tutti ottengono +3 al loro movimento principale.",
+      "notes": ""
+    },
+    "twist-curse-wands": {
+      "description": "Dopo il proprio turno, ogni giocatore tira un dado e salta quel numero di giocatori nell’ordine di turno.",
+      "notes": "Giocatori e atleti che hanno tagliato il traguardo o sono stati eliminati contano comunque e tirano comunque il dado. Se i giocatori hanno più atleti, ovviamente si tira per ciascuno."
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Pescate 2 carte Twist ed eseguitele entrambe nell’ordine.",
+      "notes": ""
+    },
+    "twist-mirror-world": {
+      "description": "Invertite la direzione della gara.",
+      "notes": "Se in quel momento ci sono più atleti sulla Partenza, l’ordine d’arrivo è dato dall’ordine di turno: vince il giocatore a cui tocca prima!"
+    },
+    "twist-scrying-pool": {
+      "description": "Ogni atleta che si muove di 6 o più caselle con il suo movimento principale viene invece eliminato.",
+      "notes": ""
+    },
+    "twist-pinata": {
+      "description": "Mettete un segnalino punto su ogni casella vuota dopo il primo angolo. Quando un atleta si ferma su una casella con un segnalino, lo prende.",
+      "notes": ""
+    },
+    "twist-randomness": {
+      "description": "Tutti i giocatori tirano il proprio dado: per il resto della gara, quello sarà il risultato di ogni loro tiro.",
+      "notes": "I Twist sono tecnicamente un’abilità del circuito, quindi si applicano prima delle abilità degli atleti: Stunner, per esempio, li trasformerebbe comunque in 1."
+    },
+    "twist-roast-chicken": {
+      "description": "L’atleta all’ultimo posto si muove di 7.",
+      "notes": "Se ci sono più atleti all’ultimo posto, si muovono tutti. Simultaneamente, se v’interessa."
+    },
+    "twist-season-finale": {
+      "description": "Gli atleti arrivati 1° e 2° si sfidano uno contro uno per vincere entrambi i trofei. Partono dal secondo angolo e il 1° classificato inizia.",
+      "notes": "Conta come una nuova gara, solo più veloce, quindi abilità come quella di Nepo Baby si attivano di nuovo. I punti ottenuti dagli altri atleti, a parte i segnalini del 1° e 2° posto, restano a loro."
+    },
+    "twist-swap-meet": {
+      "description": "Ogni giocatore pesca un nuovo atleta e può scambiarlo con quello attuale.",
+      "notes": "La decisione è simultanea. Se fate lo scambio, il nuovo atleta parte dalla stessa casella del vecchio. Le abilità d’inizio gara non si attivano, quelle di fine gara invece potrebbero!"
+    },
+    "twist-time-imp": {
+      "description": "L’atleta che ha innescato questa carta viene eliminato, ma partecipa alla prossima gara come atleta extra del suo giocatore.",
+      "notes": "Se è stato Mush, inizia con tutte le abilità che aveva al momento dell’eliminazione."
+    }
+  }
+}

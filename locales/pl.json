@@ -1,0 +1,492 @@
+{
+  "language": "pl",
+  "direction": "ltr",
+  "ui": {
+    "title": "Magiczni Atleci",
+    "heading": "Znajdź swoją kartę",
+    "language": "Język",
+    "searchLabel": "Szukaj nazw i umiejętności",
+    "searchPlaceholder": "Wpisz nazwę lub umiejętność…",
+    "searchHint": "Nazwa karty lub umiejętność",
+    "clearSearch": "Wyczyść wyszukiwanie",
+    "cardsLabel": "Karty zawodników",
+    "count": "Karty: {count}",
+    "filteredCount": "Karty: {count} z {total}",
+    "viewCard": "Pokaż kartę: {name}",
+    "cardImage": "Karta: {name}",
+    "notes": "Wyjaśnienie zasad",
+    "emptyTitle": "Ta karta się ukrywa!",
+    "emptyDescription": "Spróbuj innej nazwy lub innego słowa.",
+    "resetSearch": "Pokaż wszystkie karty",
+    "close": "Zamknij kartę",
+    "loadError": "Nie udało się wczytać kart. Spróbuj ponownie.",
+    "retry": "Spróbuj ponownie",
+    "footerContribute": "Chcesz dodać język, zaproponować zmianę lub zgłosić błąd?",
+    "footerGitHub": "Zobacz projekt na GitHubie",
+    "editionLabel": "Wybierz grę",
+    "editionFirst": "Magiczni Atleci",
+    "editionSecond": "Druga Szansa",
+    "editionBoth": "Obie gry",
+    "typeLabel": "Rodzaj karty",
+    "typeAll": "Wszystkie karty",
+    "typeRacers": "Zawodnicy",
+    "typeTwists": "Karty Twist",
+    "twist": "Twist",
+    "searchBoth": "Szukaj w obu grach",
+    "secondInfoTitle": "Nowości na torach Drugiej Szansy",
+    "secondInfoTwist": "Twist: kiedy pierwszy zawodnik minie twist, dobierzcie kartę Twist i wykonajcie jej polecenie. W każdym wyścigu dobiera się tylko jedną, chyba że karta mówi inaczej.",
+    "secondInfoWhirl": "Whirl: kiedy zawodnik zatrzyma się na polu z wirem, teleportuje się na jego drugi koniec, do przodu lub do tyłu.",
+    "official": "Oficjalny tekst karty",
+    "unofficial": "Tłumaczenie nieoficjalne"
+  },
+  "cards": {
+    "alchemist": {
+      "name": "Alchemik",
+      "power": "TRANSMUTACJA PRZESUWACJA",
+      "description": "Kiedy podczas przesunięcia głównego wyrzucę na kości 1 lub 2, mogę zamiast tego przesunąć się o 4 pola.",
+      "notes": "",
+      "official": true
+    },
+    "baba-yaga": {
+      "name": "Baba Jaga",
+      "power": "W NOGI",
+      "description": "Wyglebiam każdego zawodnika, który zatrzyma się na moim polu, lub kiedy ja zatrzymam się na polu innego zawodnika.",
+      "notes": "Jeśli zatrzymam się na tym samym polu co Szermierz, możemy się pojedynkować, ale Szermierz i tak się wyglebi. Hipnotyzer może na mnie rzucić zaklęcie, ale i tak się wyglebi.",
+      "official": true
+    },
+    "banana": {
+      "name": "Banan",
+      "power": "ŚLIZG",
+      "description": "Wyglebiam każdego zawodnika, który mnie wyprzedzi.",
+      "notes": "",
+      "official": true
+    },
+    "blimp": {
+      "name": "Sterowiec",
+      "power": "ODPALAJ",
+      "description": "Kiedy zaczynam turę przed drugim zakrętem toru, dodaję +3 do swojego przesunięcia głównego. Na lub za tym zakrętem, odejmuję -1.",
+      "notes": "",
+      "official": true
+    },
+    "centaur": {
+      "name": "Centaur",
+      "power": "Z KOPYTA",
+      "description": "Kiedy wyprzedzę zawodnika, przesuwa się on o -2 pola.",
+      "notes": "Zawodnik nie może zostać wykopany do tyłu dalej niż pole Start.",
+      "official": true
+    },
+    "cheerleader": {
+      "name": "Cheerleaderka",
+      "power": "RAH RAH",
+      "description": "Na początku mojej tury, mogę sprawić, że zawodnik (zawodnicy) na ostatnim miejscu przesuną się o 2 pola. Jeśli to zrobię, ja przesuwam się o 1 pole.",
+      "notes": "Jeśli na ostatnim miejscu jest więcej niż jeden zawodnik, wszyscy się przesuwają. Ale ja przesuwam się tylko +1 nieważne ilu zawodników jest na ostatnim miejscu. Jeśli kibicuję sobie, są to dwa osobne przesunięcia: przesunięcie o 2 pola, a następnie o 1 pole.",
+      "official": true
+    },
+    "coach": {
+      "name": "Trener",
+      "power": "DOBRE TEMPO",
+      "description": "Każdy na moim polu otrzymuje +1 do swojego przesunięcia głównego, włącznie ze mną.",
+      "notes": "Sam też korzystam z zalet swojej umiejętności!",
+      "official": true
+    },
+    "copy-cat": {
+      "name": "Bliźniacze Koty",
+      "power": "BLIŹNIACZE PSOTY",
+      "description": "Mam umiejętność zawodnika, który obecnie jest na prowadzeniu. Jeśli jest remis, wybieram którego.",
+      "notes": "Nieustannie mam umiejętność zawodnika na prowadzeniu, nie tylko podczas swojej tury. Jeśli kiedykolwiek nastąpi jakaś sprzeczność pomiędzy mną a zawodnikiem, którego kopiuję — np. Dużego Bachora — jego umiejętność ma priorytet. Nigdy nie kopiuję umiejętności aktywowanych „przed moim wyścigiem”.",
+      "official": true
+    },
+    "dicemonger": {
+      "name": "Kolekcjoner kości",
+      "power": "KOŚCIANE OKAZJE",
+      "description": "Każdy może przerzucić swoją kość przesunięcia głównego raz na turę. Kiedy zrobi to inny zawodnik, ja przesuwam się o 1 pole.",
+      "notes": "Jeśli ktoś inny przerzuca kość, przesuwam się, zanim oni się przesuną.",
+      "official": true
+    },
+    "duelist": {
+      "name": "Szermierz",
+      "power": "POJEDYNEK!",
+      "description": "Jeśli zawodnik zatrzyma się na moim polu, mogę krzyknąć POJEDYNEK! Rzucamy kości i ten, który wyrzuci wyższą liczbę, przesuwa się o 2 pola. Wygrywam remisy.",
+      "notes": "Mogę pojedynkować się wielokrotnie podczas jednej tury, nawet jeśli to nie jest moja tura. Muszę tylko dzielić pole z innym zawodnikiem, aby niezwłocznie wyzwać go na pojedynek. Nie mogę jedynie przerwać trwającej akcji, np. pomiędzy rzutami lub podczas przesunięcia.",
+      "official": true
+    },
+    "egg": {
+      "name": "Jajo",
+      "power": "JAJECZNICA",
+      "description": "Przed moim wyścigiem dobierz losowo 3 nowych zawodników z talii i wybierz jednego z nich. Mam jego moce.",
+      "notes": "Wciąż powinniście używać mojego żetonu zawodnika! Wciąż otrzymuję wszystkie umiejętności aktywowane „przed moim wyścigiem”.",
+      "official": true
+    },
+    "flip-flop": {
+      "name": "Klapek",
+      "power": "LACIEK",
+      "description": "Zamiast rzucać kością na przesunięcie główne, mogę zamienić się miejscami z innym zawodnikiem.",
+      "notes": "Mój klapek się teleportuje: nie liczy się to jako przesunięcie i nie rzucam kością. Nigdy nie zajmuję tego samego pola co zawodnik, z którym się zamieniam miejscami. „Klapkujemy” się jednocześnie.",
+      "official": true
+    },
+    "genius": {
+      "name": "Geniusz",
+      "power": "DOBRZE POMYŚLANE",
+      "description": "Mogę przewidzieć jaką liczbę wyrzucę na kości podczas rzutu na przesunięcie główne. Jeśli mam rację, po tej turze wykonuję jeszcze jedną turę.",
+      "notes": "Jeśli ścigam się z Szyperem i przewidzę wynik 1 na kości, Szyper kradnie kolejną turę, ponieważ jego umiejętność aktywuje się po mojej. Kiedy gram z wieloma zawodnikami, jeśli dobrze przewidzę, zyskuję dodatkową turę, ale nie moi pozostali zawodnicy.",
+      "official": true
+    },
+    "gunk": {
+      "name": "Glutek",
+      "power": "ZAMAZIAĆ ICH",
+      "description": "Pozostali zawodnicy otrzymują -1 do swojego przesunięcia głównego.",
+      "notes": "Moja maź zmniejsza liczbę pól do przesunięcia się, ale nie zmienia liczby na kości. Więc nie zmienia wyniku 6 na 5, dzięki czemu Parobek nadal może robić swoje.",
+      "official": true
+    },
+    "hare": {
+      "name": "Zając",
+      "power": "DUMA I PYCHA",
+      "description": "Otrzymuję +2 do mojego przesunięcia głównego. Jeśli zaczynam turę samotnie na prowadzeniu, pomijam moje przesunięcie główne.",
+      "notes": "",
+      "official": true
+    },
+    "heckler": {
+      "name": "Krzykacz",
+      "power": "SCHADENFREUDE",
+      "description": "Kiedy zawodnik kończy swoją turę w zasięgu 1 pola od miejsca w którym zaczął, ja przesuwam się o 2 pola.",
+      "notes": "Moja umiejętność działa dla zawodników, którzy wstają z gleby.",
+      "official": true
+    },
+    "huge-baby": {
+      "name": "Duży Bachor",
+      "power": "SERIO DUŻY",
+      "description": "Nikt nigdy nie może znajdować się na moim polu, poza polem Start. Jeśli miałoby się to wydarzyć, zawodnik zostaje umieszczony na polu za mną.",
+      "notes": "Mój przypadek jest wyjątkowy: kiedy pozostali zawodnicy są umieszczani za mną w wyniku użycia mojej umiejętności, nie liczy się to jako przesunięcie: to tak, jak gdyby po prostu się zatrzymali na tym polu. Jeśli zatrzymam się na polu Banana i przesunę go w tył, liczy się to jako wyprzedzanie i wyglebiam się.",
+      "official": true
+    },
+    "hypnotist": {
+      "name": "Hipnotyzer",
+      "power": "HSSSSST",
+      "description": "Na początku mojej tury, mogę teleportować zawodnika na moje pole.",
+      "notes": "",
+      "official": true
+    },
+    "inchworm": {
+      "name": "Miernikowica",
+      "power": "WIERCIPIĘTA",
+      "description": "Kiedy inny zawodnik wyrzuci wynik 1 na kości na przesunięcie główne, pomija on to przesunięcie, a ja przesuwam się o 1 pole.",
+      "notes": "Jeśli inny zawodnik wyrzuci 1 na kości, a razem ze mną na torze znajduje się Szyper, wykręcam się dalej o 1 pole i następnie Szyper zaczyna swoją turę.",
+      "official": true
+    },
+    "lackey": {
+      "name": "Parobek",
+      "power": "BARDZO DOBRZE, PANIE",
+      "description": "Kiedy inny zawodnik wyrzuci 6 na kości na przesunięcie główne, przesuwam się o 2 pola, zanim on wykona swoje przesunięcie.",
+      "notes": "",
+      "official": true
+    },
+    "leaptoad": {
+      "name": "Żabo-skoczka",
+      "power": "HOP SIUP",
+      "description": "Podczas przesuwania się, pomijam pola z innymi zawodnikami.",
+      "notes": "Tak, nawet jeśli poruszam się do tyłu.",
+      "official": true
+    },
+    "legs": {
+      "name": "Nóżki",
+      "power": "TRUCHT",
+      "description": "Mogę pominąć rzut kością na przesunięcie główne i po prostu przesunąć się o 5 pól.",
+      "notes": "Moja umiejętność liczy się jako moje przesunięcie główne, więc mogę być zmaziowany przez Glutka albo dostać przyspieszenie od Trenera.",
+      "official": true
+    },
+    "loveable-loser": {
+      "name": "Kochana Przegrana",
+      "power": "BUUUU",
+      "description": "Na początku mojej tury, otrzymuję brązowy żeton z 1 punktem, jeśli jestem samotna na ostatnim miejscu.",
+      "notes": "",
+      "official": true
+    },
+    "magician": {
+      "name": "Magik",
+      "power": "PUFF",
+      "description": "Mogę przerzucić kość przesunięcia głównego do dwóch razy.",
+      "notes": "Muszę użyć swojego ostatniego rzutu kością.",
+      "official": true
+    },
+    "mastermind": {
+      "name": "Mózg",
+      "power": "MĄDRALA",
+      "description": "Na początku mojej pierwszej tury, mogę przewidzieć, który zawodnik wygra. Jeśli mam rację, wyścig natychmiast się kończy, a ja zajmuję 2. miejsce.",
+      "notes": "Jeśli przewidzę swoją wygraną, mogę zdobyć zarówno 1. jak i 2. miejsce.",
+      "official": true
+    },
+    "mouth": {
+      "name": "U.S.T.A.",
+      "power": "MNIAM",
+      "description": "Kiedy zatrzymuję się na polu z dokładnie jednym zawodnikiem, jest on wyeliminowany z wyścigu.",
+      "notes": "Jeśli pożrę tylu zawodników, że nikt nie będzie mógł przekroczyć mety jako drugi, nikt nie dostaje tych punktów i można odrzucić tę srebrną rozetę wyścigu. Jeśli kiedykolwiek zostanie tylko jeden zawodnik, wyścig kończy się natychmiastowo i ten zawodnik zajmuje odpowiednio albo pierwsze, albo drugie miejsce.",
+      "official": true
+    },
+    "party-animal": {
+      "name": "Imprezowiedź",
+      "power": "ZWIERZĘCY MAGNETYZM",
+      "description": "Przed moim przesunięciem głównym, wszyscy zawodnicy przesuwają się o 1 pole w moją stronę. Każdy zawodnik na moim polu daje mi +1 do mojego przesunięcia głównego.",
+      "notes": "Jeśli Duży Bachor zabawi na moim polu, każdy zostaje przesunięty o 1 pole do tyłu.",
+      "official": true
+    },
+    "rocket-scientist": {
+      "name": "Naukowiec",
+      "power": "KABUM",
+      "description": "Kiedy rzucam kością na przesunięcie główne, mogę podwoić wynik na kości. Jeśli to zrobię, wyglebiam się.",
+      "notes": "Rzucam kością i dopiero POTEM decyduje czy wybuchnąć.",
+      "official": true
+    },
+    "romantic": {
+      "name": "Romantyczka",
+      "power": "OCH, MIŁOŚĆ!",
+      "description": "Kiedy ktokolwiek zatrzyma się na polu z dokładnie jednym innym zawodnikiem, przesuwam się o 2 pola.",
+      "notes": "Jeśli dwóch zawodników przesuwa się razem, jak z Imprezowiedziem, moja umiejętność aktywuje się dwukrotnie, raz za każdego zawodnika.",
+      "official": true
+    },
+    "scoocher": {
+      "name": "Psiesuwacz",
+      "power": "SZUR, SZUR",
+      "description": "Kiedy inny zawodnik aktywuje swoją umiejętność, przesuwam się o 1 pole.",
+      "notes": "Kiedy Glutek znajduje się na planszy, przesuwam się o 1 pole za każdy -1, który dotyczy przesunięcia głównego zawodnika. Z Kolekcjonerem Kości, przesuwam się za każdy przerzut kości. Z Żabo-skoczką, przesuwam się za każde pominięte pole. Jeśli przeskoczy przez dwa zajęte pola z rzędu, przesuwam się o 1 pole dwukrotnie. Kiedy Magik aktywuje swoją umiejętność, przesuwam się o 1 pole dwukrotnie, nawet jeśli przerzuca tylko raz.",
+      "official": true
+    },
+    "sisyphus": {
+      "name": "Syzyf",
+      "power": "I TAK TO LECI",
+      "description": "Przed moim wyścigiem, biorę 4 żetony z 1 punktem. Kiedy wyrzucę 6 na kości na przesunięcie główne, zamiast przesunięcia teleportuję się na pole Start i tracę jeden żeton z punktami.",
+      "notes": "Jeśli wyrzucę więcej niż 4 szóstki na kości, nadal tracę punkty, zakładając, że jakieś mam. Nie mogę wykonać przesunięcia głównego po teleportacji.",
+      "official": true
+    },
+    "skipper": {
+      "name": "Szyper",
+      "power": "WILK MORSKI",
+      "description": "Kiedy ktokolwiek wyrzuci 1 podczas rzutu na przesunięcie główne, moja tura nastąpi po tym zawodniku.",
+      "notes": "Po mojej turze, osoba po mojej lewej stronie zaczyna swoją turę. (Chyba że wyrzucę 1 na kości i wykonam swoją turę jeszcze raz!)",
+      "official": true
+    },
+    "stickler": {
+      "name": "Służbista",
+      "power": "WŁAŚCIWIE...",
+      "description": "Pozostali zawodnicy mogą przekroczyć linię mety tylko przesuwając się o dokładnie taką odległość, jakiej potrzebują. Jeżeli ich rzut przekroczy tę liczbę, nie przesuwają się.",
+      "notes": "Dotyczy to dowolnego przesunięcia włącznie z przesunięciem głównym, umiejętnościami itp. Na przykład, jeśli Szermierz wygra pojedynek na ostatnim polu przed linią mety, nie przekracza jej.",
+      "official": true
+    },
+    "suckerfish": {
+      "name": "Rybossak",
+      "power": "CIENIAS!",
+      "description": "Kiedy zawodnik na moim polu przesunie się, mogę również przesunąć się na jego nowe pole.",
+      "notes": "Jeśli zacznę przesuwać się razem z zawodnikiem, nie mogę przestać, dopóki nie wykona w pełni swojego przesunięcia. Mogę przekroczyć linię mety używając swojej umiejętności.",
+      "official": true
+    },
+    "third-wheel": {
+      "name": "Trzecie koło",
+      "power": "WALCOWANIE",
+      "description": "Przed moim przesunięciem głównym, mogę teleportować się na pole z dokładnie 2 zawodnikami.",
+      "notes": "Po teleportacji wciąż mogę wykonać swoje przesunięcie główne.",
+      "official": true
+    },
+    "twin": {
+      "name": "Bliźniak",
+      "power": "DORABIANIE",
+      "description": "Przed moim wyścigiem, mogę wybrać zawodnika, który wygrał jeden z poprzednich wyścigów i ścigać się używając jego umiejętności.",
+      "notes": "Wciąż powinniście używać mojego żetonu zawodnika! Wciąż otrzymuję wszystkie umiejętności aktywowane „przed moim wyścigiem”.",
+      "official": true
+    },
+    "bite-mark": {
+      "description": "Kiedy wyrzucę 1 lub 2 na przesunięcie główne, zmieniam się w W.E.R.E.M.O.U.T.H., który eliminuje każdego wyprzedzonego zawodnika.",
+      "notes": "Mam specjalny żeton: podmieńcie mnie na niego po przemianie! Zostaję przemieniony do końca wyścigu. Zmieniam się przed przesunięciem, więc od razu mogę zacząć eliminować zawodników."
+    },
+    "blunderdog": {
+      "description": "Kiedy jestem na ostatnim miejscu, potrajam wynik rzutu na przesunięcie główne. Kiedy nie jestem, moje przesunięcie główne odbywa się do tyłu.",
+      "notes": "Nie potrajam przesunięcia do tyłu. Podwójne odwrócenie kierunku oznacza ruch do przodu!"
+    },
+    "cheatah": {
+      "description": "Zamiast rzucać kością na przesunięcie główne, w tajemnicy ustawiam na niej dowolną liczbę. Jeśli osoba po mojej prawej ją zgadnie, nie przesuwam się.",
+      "notes": "Nie liczy się to jako rzut dla celów aktywacji umiejętności."
+    },
+    "critic": {
+      "description": "Raz na turę mogę zmusić zawodników z przodu do przerzucenia kości na przesunięcie główne.",
+      "notes": ""
+    },
+    "diva": {
+      "description": "Jeśli na początku mojej tury jestem na ostatnim miejscu, zamieniam się polami z prowadzącym zawodnikiem. W przeciwnym razie zamieniam się z zawodnikiem na ostatnim miejscu.",
+      "notes": "To teleportacja. Zamieniamy się jednocześnie, więc nigdy nie stoję na tym samym polu co drugi zawodnik. Przy remisie na prowadzeniu lub na ostatnim miejscu wybieram ja."
+    },
+    "doppelgangster": {
+      "description": "Zawodnik, który ukończy wyścig jako 1., zostaje wyeliminowany, a ja przejmuję jego umiejętność.",
+      "notes": "Wyeliminowany zawodnik nie kończy wyścigu, więc nie dostaje punktów i nie aktywuje umiejętności takich jak ta Mózgu. Nie mogę używać umiejętności działających poza samym wyścigiem, np. Re-Runnera. Mogę użyć umiejętności Krakena, nawet jeśli została już wykorzystana. Jeśli to ja będę pierwszy, to tak, eliminuję sam siebie."
+    },
+    "gloth": {
+      "description": "Otrzymuję -1 do przesunięcia głównego. Jeśli na koniec wyścigu nie minąłem drugiego zakrętu, dostaję 3 punkty.",
+      "notes": "Stanie na drugim zakręcie jest w porządku. Dostaję punkty także wtedy, gdy Spoilsport przerwie wyścig."
+    },
+    "hog-knight": {
+      "description": "Zaczynam wyścig na wieprzu, który daje jeźdźcowi +2 do przesunięcia głównego. Kiedy zawodnik zatrzyma się na polu wieprza, zabiera go.",
+      "notes": "Tak, mam dwa żetony. Wieprz nie jest zawodnikiem dla celów aktywacji umiejętności, daje tylko +2 swojemu jeźdźcowi. Zawodnik na wieprzu może się wyglebić. Jeśli Understudy mnie skopiuje, znajdźcie coś, co posłuży za drugiego wieprza. I tak, ktoś może wtedy jechać na dwóch. Moja umiejętność aktywuje się „przed wyścigiem”, więc Doppelgängster nie dostaje wieprza."
+    },
+    "hopfrog": {
+      "description": "Kiedy kończę turę 1 pole za innym zawodnikiem, wykonuję dodatkową turę.",
+      "notes": "Pole z kilkoma zawodnikami też się liczy."
+    },
+    "hotel": {
+      "description": "Kiedy zawodnik zatrzyma się na moim polu, płaci mi 1 punkt. Jeśli nie może, wyglebia się.",
+      "notes": "Goście mogą rozmieniać żetony. Wręcz ich do tego zachęcamy."
+    },
+    "icarus": {
+      "description": "Otrzymuję +3 do przesunięcia głównego. Jeśli wyrzucę 6 na przesunięcie główne, zostaję wyeliminowany.",
+      "notes": ""
+    },
+    "kingtripper": {
+      "description": "Na początku mojej tury mogę wyglebić prowadzącego zawodnika.",
+      "notes": "Przy remisie wybieram ja."
+    },
+    "kraken": {
+      "description": "Raz na wyścig, na początku mojej tury, mogę teleportować wszystkich pozostałych zawodników na moje pole i ich wyglebić.",
+      "notes": "Zawodnicy teleportują się jednocześnie, więc umiejętności związane z zatrzymaniem się wspólnie na polu się nie aktywują."
+    },
+    "le-saboteur": {
+      "description": "Kiedy inny zawodnik wyrzuci 3 na przesunięcie główne, przesuwa się do tyłu.",
+      "notes": "Podwójne odwrócenie kierunku oznacza ruch do przodu! Jeśli coś zmienia liczbę pól przesunięcia, zawodnik cofa się o tę zmienioną liczbę, a nie tylko o 3. Show-Off cofa się o całą sumę, jeśli w dowolnym momencie wypadnie 3. Jeśli Mr. Dice Guy ma wśród wyników 3, cofa się, nawet jeśli jej nie używa. Jeśli przy 3 umiejętność zawodnika robi coś, co nie jest przesunięciem, moja się nie aktywuje."
+    },
+    "magical-athlete": {
+      "description": "Kiedy na przesunięcie główne wyrzucę:\n1: Przesuwam się o 7 pól.\n2: Zawodnik na ostatnim miejscu teleportuje się do mnie.\n3: Teleportuję się do innego zawodnika i go wyglebiam.\n4: Przesuwam się o 4 pola i wykonuję dodatkową turę.\n5: Prowadzący zawodnik przesuwa się o 5 pól do tyłu.\n6: Przesuwam się o 6 pól i wyglebiam każdego, kogo wyprzedzę.",
+      "notes": "2: Przy remisie teleportują się wszyscy jednocześnie.\n3: Jeśli na polu jest kilku zawodników, wyglebiają się wszyscy.\n5: Przy remisie cofają się wszyscy."
+    },
+    "mole": {
+      "description": "Jeśli w zasięgu 1 pola ode mnie nie ma żadnego zawodnika, mogę pominąć rzut na przesunięcie główne i przesunąć się o 6 pól.",
+      "notes": "Wciąż liczy się to jako moje przesunięcie główne."
+    },
+    "mr-dice-guy": {
+      "description": "Na przesunięcie główne rzucam wszystkimi sześcioma kośćmi i wybieram dowolną liczbę, która wypadła więcej niż raz.",
+      "notes": "Pożyczam kości od innych i zawsze je oddaję! Jeśli wypadnie po jednej z każdej liczby… nie przesuwam się. Wszystkie kości liczą się jako rzucone dla celów aktywacji umiejętności."
+    },
+    "mush": {
+      "description": "Kiedy wyrzucę 1 lub 2 na przesunięcie główne, dobieram kartę zawodnika i mam jego umiejętność do końca wyścigu.",
+      "notes": "Dostaję nową umiejętność przed przesunięciem. Za każde kolejne 1 lub 2 dokładam następne. Nie mogę używać umiejętności działających poza samym wyścigiem, np. Re-Runnera. Kto mnie skopiuje, nie dostaje umiejętności, które zebrałem. Jeśli moje umiejętności są nie do pogodzenia, np. Mr. Dice Guy i Cheatah, wybieram ja."
+    },
+    "nemesis": {
+      "description": "Kiedy inny zawodnik rzuca na przesunięcie główne, ja też mogę rzucić. Jeśli wyrzucę to samo, przesuwam się o tyle pól.",
+      "notes": "Najpierw przesuwa się on, potem ja."
+    },
+    "nepo-baby": {
+      "description": "Zaczynam wyścig na pierwszym zakręcie toru.",
+      "notes": ""
+    },
+    "null": {
+      "description": "Zawodnicy z przodu otrzymują -1 do przesunięcia głównego i nie mają umiejętności.",
+      "notes": "Kto wyprzedzi mnie w trakcie przesunięcia, nie dostaje za nie -1. Kto mnie wyprzedza, natychmiast traci umiejętność, więc W.E.R.E.M.O.U.T.H. mnie nie eliminuje. Umiejętności działające poza samym wyścigiem, np. Re-Runnera, wciąż się aktywują."
+    },
+    "overtaker": {
+      "description": "Otrzymuję +1 do przesunięcia głównego za każdego zawodnika z przodu.",
+      "notes": "Zawodnicy, którzy ukończyli wyścig, nie liczą się."
+    },
+    "party-pooper": {
+      "description": "Każdą wyrzuconą szóstkę trzeba przerzucić. Kiedy to się dzieje, przesuwam się o 1 pole.",
+      "notes": "Dotyczy to wszystkich rzutów, nie tylko na przesunięcie główne."
+    },
+    "penguin": {
+      "description": "Kiedy jakiś zawodnik mnie wyprzedzi, wyglebiam się. Kiedy leżę, zamiast tracić przesunięcie główne, podwajam wynik rzutu na nie.",
+      "notes": "Wstaję po swoim przesunięciu głównym."
+    },
+    "re-runner": {
+      "description": "Po moim pierwszym wyścigu biorę udział we wszystkich pozostałych jako dodatkowy zawodnik mojego gracza.",
+      "notes": "Od tej pory ścigasz się dwoma zawodnikami: mną i kimś, kogo wybierzesz. Kolejność moich zawodników ustalam przy ich ujawnieniu, a turę pierwszego kończę w całości, zanim zacznie drugi."
+    },
+    "show-off": {
+      "description": "Po rzucie na przesunięcie główne mogę rzucać dalej i dodawać każdy wynik do przesunięcia. Jeśli wyrzucę tyle samo lub mniej niż poprzednio, nie przesuwam się.",
+      "notes": "Wykonuję jedno przesunięcie główne, gdy skończę rzucać, a nie po każdym rzucie."
+    },
+    "soulmate": {
+      "description": "Przed moim wyścigiem wybieram dowolnego zawodnika przeciwników. Kiedy zaczynam turę w zasięgu 5 pól od niego, teleportuję się na jego pole.",
+      "notes": "Mogę teleportować się do przodu albo do tyłu."
+    },
+    "speed-demon": {
+      "description": "Otrzymuję +1 do przesunięcia głównego za każdy punkt mojego gracza. Jeśli na początku tury prowadzę o co najmniej 4 pola, zostaję wyeliminowany.",
+      "notes": ""
+    },
+    "spoilsport": {
+      "description": "Jeśli na początku mojej tury wszyscy pozostali zawodnicy są co najmniej 5 pól przede mną, wyścig zostaje przerwany, a ja dostaję 3 punkty.",
+      "notes": "Nikt nie dostaje punktów za 1. ani 2. miejsce, chyba że ukończył już wyścig. Niewykorzystane żetony za 1. i 2. miejsce odłóżcie do pudełka."
+    },
+    "stepdad": {
+      "description": "Zawodnik po mojej lewej otrzymuje +2 do przesunięcia głównego. Jeśli będzie 1., dostaję 3 punkty.",
+      "notes": "Jeśli mój pasierb zostanie wyeliminowany, dostaję nowego. W wariancie z kilkoma zawodnikami powinienem być (jeśli to możliwe) najbardziej po lewej, żeby pomagać zawodnikowi innego gracza. Kiedy ukończę wyścig lub zostanę wyeliminowany, moja umiejętność przestaje działać. Wybacz, mały."
+    },
+    "streaker": {
+      "description": "Kiedy podczas przesunięcia głównego wyprzedzę co najmniej jednego zawodnika, dostaję 1 punkt.",
+      "notes": "Dostaję 1 punkt bez względu na to, ilu zawodników wyprzedzę. Niezła próba."
+    },
+    "stunner": {
+      "description": "Pozostali zawodnicy w zasięgu 1 pola ode mnie w każdym rzucie mają wynik 1.",
+      "notes": ""
+    },
+    "switcharoo": {
+      "description": "Kiedy kończę turę w zasięgu 1 pola od innego zawodnika, mogę zamienić to, kto kim kieruje: jego gracz bierze moją kartę, a ja jego.",
+      "notes": "Gracze naprawdę wymieniają się kartami! Każdy ma teraz innego zawodnika. Żetony zostają oczywiście na swoich polach. Jeśli w zasięgu jest kilku zawodników, wybieram ja. Jeśli zamienię się z Mushem, dostaję też zebrane umiejętności."
+    },
+    "tail": {
+      "description": "Na początku mojej tury mogę teleportować się na pole tuż za najbliższym zawodnikiem z przodu.",
+      "notes": "Po teleportacji wciąż wykonuję przesunięcie główne."
+    },
+    "the-hose": {
+      "description": "Na koniec mojej tury rzucam kością i wyglebiam każdego zawodnika, który jest przede mną w zasięgu tylu pól.",
+      "notes": ""
+    },
+    "understudy": {
+      "description": "Przed moim wyścigiem kopiuję umiejętność zawodnika przeciwników.",
+      "notes": "Kopiuję tylko zawodników z tego wyścigu. Mogę też skopiować innego zawodnika mojego gracza. Nie mogę używać umiejętności działających po wyścigu, np. Re-Runnera, ale mogę używać tych sprzed wyścigu, np. Jaja. Jeśli skopiuję Hog Knighta, znajdźcie w pobliżu coś, co posłuży za wieprza."
+    },
+    "twist-alchemy-lab": {
+      "description": "Postawcie W.E.R.E.M.O.U.T.H. na polu Start. Po każdej turze rzućcie na jego przesunięcie. Każdy zawodnik, którego wyprzedzi, zostaje wyeliminowany.",
+      "notes": "Jeśli ktoś ściga się jako Bite Mark, nadal ściga się jako W.E.R.E.M.O.U.T.H., ale wraca na Start i będzie przesuwać się częściej. W.E.R.E.M.O.U.T.H. może przekroczyć metę, ale nie zajmuje miejsca i nie dostaje punktów (chyba że kieruje nim gracz z Bite Markiem)."
+    },
+    "twist-bonkbug": {
+      "description": "Kiedy zawodnik zatrzyma się na jednym z 2 ostatnich pól, przesuwa się o 5 pól do tyłu.",
+      "notes": ""
+    },
+    "twist-conveyor-belt": {
+      "description": "Teleportujcie wszystkich zawodników na pierwsze pole za Startem. Wszyscy otrzymują +3 do przesunięcia głównego.",
+      "notes": ""
+    },
+    "twist-curse-wands": {
+      "description": "Po swojej turze każdy gracz rzuca kością. Pomińcie tylu graczy w kolejności.",
+      "notes": "Gracze i zawodnicy, którzy ukończyli wyścig lub zostali wyeliminowani, nadal liczą się przy pomijaniu i nadal na nie rzucają. Jeśli gracze mają kilku zawodników, rzucajcie za każdego."
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Dobierzcie 2 karty Twist i wykonajcie obie po kolei.",
+      "notes": ""
+    },
+    "twist-mirror-world": {
+      "description": "Odwróćcie kierunek wyścigu.",
+      "notes": "Jeśli w tym momencie na Starcie stoi kilku zawodników, o miejscach na mecie decyduje kolejność tur, czyli wygrywa ten, kto byłby najbliżej w kolejce!"
+    },
+    "twist-scrying-pool": {
+      "description": "Każdy zawodnik, który w przesunięciu głównym miałby przesunąć się o 6 lub więcej pól, zostaje zamiast tego wyeliminowany.",
+      "notes": ""
+    },
+    "twist-pinata": {
+      "description": "Połóżcie żeton punktów na każdym pustym polu za pierwszym zakrętem. Kiedy zawodnik zatrzyma się na polu z żetonem, zabiera go.",
+      "notes": ""
+    },
+    "twist-randomness": {
+      "description": "Wszyscy gracze rzucają kością: do końca wyścigu właśnie ten wynik mają w każdym rzucie.",
+      "notes": "Twisty to formalnie umiejętność toru, więc działają przed umiejętnościami zawodników. Na przykład Stunner nadal zmieni taki wynik na 1."
+    },
+    "twist-roast-chicken": {
+      "description": "Zawodnik na ostatnim miejscu przesuwa się o 7 pól.",
+      "notes": "Jeśli na ostatnim miejscu jest kilku zawodników, przesuwają się wszyscy. Jednocześnie, jeśli ma to znaczenie."
+    },
+    "twist-season-finale": {
+      "description": "Zawodnicy, którzy zajęli 1. i 2. miejsce, ścigają się jeden na jednego o oba trofea. Startują z drugiego zakrętu, a zaczyna ten z 1. miejsca.",
+      "notes": "Liczy się to jako nowy wyścig, tylko krótszy, więc umiejętności takie jak ta Nepo Baby znów się aktywują. Punkty zdobyte przez innych zawodników, poza żetonami za 1. i 2. miejsce, zostają przy nich."
+    },
+    "twist-swap-meet": {
+      "description": "Każdy gracz dobiera nowego zawodnika i może wymienić na niego obecnego.",
+      "notes": "Decyzje zapadają jednocześnie. Po wymianie nowy zawodnik zaczyna na polu poprzedniego. Umiejętności z początku wyścigu się nie aktywują, ale te z końca wyścigu już mogą!"
+    },
+    "twist-time-imp": {
+      "description": "Zawodnik, który to wywołał, zostaje wyeliminowany, ale bierze udział w następnym wyścigu jako dodatkowy zawodnik swojego gracza.",
+      "notes": "Jeśli wywołał to Mush, zaczyna ze wszystkimi umiejętnościami, które miał w chwili eliminacji."
+    }
+  }
+}

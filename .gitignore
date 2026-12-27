@@ -6,6 +6,6 @@ node_modules/
 .aws/
 .DS_Store
 *.log
-manual.pdf
+*.pdf
 scripts/
 dist/

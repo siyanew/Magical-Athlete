@@ -2,14 +2,14 @@
   "language": "es",
   "direction": "ltr",
   "ui": {
-    "title": "Atleta mágico",
+    "title": "Magical Athlete",
     "heading": "Encuentra tu carta",
     "language": "Idioma",
-    "searchLabel": "Buscar nombres de cartas y habilidades",
-    "searchPlaceholder": "Escribe un nombre o una habilidad…",
-    "searchHint": "Nombre de carta o habilidad",
+    "searchLabel": "Buscar cartas y poderes",
+    "searchPlaceholder": "Escribe un nombre o un poder…",
+    "searchHint": "Nombre de carta o poder",
     "clearSearch": "Borrar búsqueda",
-    "cardsLabel": "Cartas de los corredores",
+    "cardsLabel": "Cartas de atleta",
     "count": "{count} cartas",
     "filteredCount": "{count} de {total} cartas",
     "viewCard": "Ver la carta de {name}",
@@ -22,7 +22,22 @@
     "loadError": "No se pudieron cargar las cartas. Inténtalo de nuevo.",
     "retry": "Reintentar",
     "footerContribute": "¿Quieres añadir un idioma, proponer un cambio o informar de un problema?",
-    "footerGitHub": "Visita el proyecto en GitHub"
+    "footerGitHub": "Visita el proyecto en GitHub",
+    "editionLabel": "Elige un juego",
+    "editionFirst": "Magical Athlete",
+    "editionSecond": "Second Wind",
+    "editionBoth": "Los dos juegos",
+    "typeLabel": "Tipo de carta",
+    "typeAll": "Todas las cartas",
+    "typeRacers": "Atletas",
+    "typeTwists": "Cartas Twist",
+    "twist": "Twist",
+    "searchBoth": "Buscar en los dos juegos",
+    "secondInfoTitle": "Novedades de los circuitos de Second Wind",
+    "secondInfoTwist": "Twist: cuando el primer atleta cruza el twist, robad una carta Twist y aplicadla. Solo se roba una por carrera, salvo que una carta diga lo contrario.",
+    "secondInfoWhirl": "Whirl: cuando un atleta se para en una casilla con un remolino, se teletransporta al otro extremo, hacia delante o hacia atrás.",
+    "official": "Texto oficial de la carta",
+    "unofficial": "Traducción no oficial"
   },
   "cards": {
     "alchemist": {
@@ -30,11 +45,12 @@
       "notes": ""
     },
     "baba-yaga": {
-      "description": "Hago tropezar a cualquier corredor que se detenga en mi casilla, o en cuya casilla me detenga yo.",
+      "name": "Baba Yagá",
+      "description": "Hago tropezar a cualquier atleta que se pare en mi casilla, o en cuya casilla me pare yo.",
       "notes": "Si comparto casilla con Duelist, podemos batirnos en duelo, pero Duelist tropieza igualmente. Hypnotist puede teletransportarme a su casilla, pero también tropieza."
     },
     "banana": {
-      "description": "Hago tropezar a cualquier corredor que me adelante.",
+      "description": "Hago tropezar a cualquier atleta que me adelante.",
       "notes": ""
     },
     "blimp": {
@@ -42,108 +58,118 @@
       "notes": ""
     },
     "centaur": {
-      "description": "Cuando adelanto a un corredor, este retrocede 2 casillas.",
-      "notes": "No se puede hacer retroceder a un corredor más allá de la casilla de Salida."
+      "description": "Cuando adelanto a un atleta, este retrocede 2 casillas.",
+      "notes": "No se puede hacer retroceder a un atleta más allá de la casilla de Salida."
     },
     "cheerleader": {
-      "description": "Al empezar mi turno, puedo hacer que todos los corredores en último lugar avancen 2 casillas. Si lo hago, yo avanzo 1 casilla.",
-      "notes": "Si varios corredores empatan en último lugar, todos se mueven, pero yo solo avanzo 1 casilla. Si me animo a mí mismo, son dos movimientos separados: primero 2 casillas y luego 1."
+      "description": "Al empezar mi turno, puedo hacer que todos los atletas en último lugar avancen 2 casillas. Si lo hago, yo avanzo 1 casilla.",
+      "notes": "Si varios atletas empatan en último lugar, todos se mueven, pero yo solo avanzo 1 casilla. Si me animo a mí mismo, son dos movimientos separados: primero 2 casillas y luego 1."
     },
     "coach": {
-      "description": "El movimiento principal de todos los corredores en mi casilla, incluido yo, recibe +1.",
-      "notes": "Yo también me beneficio de mi propia habilidad."
+      "name": "Entrenador",
+      "power": "¡BUENA JUGADA!",
+      "description": "Todos los atletas que estén en mi casilla añaden un +1 a su movimiento principal, incluido yo.",
+      "official": true,
+      "notes": "Yo también me beneficio de mi propio poder."
     },
     "copy-cat": {
-      "description": "Tengo la habilidad del corredor que va en cabeza en este momento. Si hay un empate, elijo uno.",
-      "notes": "Siempre tengo la habilidad del líder actual, incluso fuera de mi turno. Si hay una contradicción, la habilidad del corredor original tiene prioridad. Nunca copio las habilidades «antes de mi carrera». Si hay varios líderes, no puedo cambiar la habilidad elegida en medio de una acción."
+      "description": "Tengo el poder del atleta que va en cabeza en este momento. Si hay un empate, elijo uno.",
+      "notes": "Siempre tengo el poder del líder actual, incluso fuera de mi turno. Si hay una contradicción, el poder del atleta original tiene prioridad. Nunca copio los poderes «antes de mi carrera». Si hay varios líderes, no puedo cambiar el poder elegido en medio de una acción."
     },
     "dicemonger": {
-      "description": "Cualquiera puede repetir una vez por turno la tirada de su movimiento principal. Cuando otro corredor lo hace, avanzo 1 casilla.",
+      "description": "Cualquiera puede volver a tirar una vez por turno el dado de su movimiento principal. Cuando otro atleta lo hace, avanzo 1 casilla.",
       "notes": "Cuando otra persona repite su tirada, me muevo antes que ella."
     },
     "duelist": {
-      "description": "Cuando un corredor comparte mi casilla, puedo gritar «¡DUELO!». Ambos tiramos el dado; quien saque el resultado más alto avanza 2 casillas. Yo gano los empates.",
+      "description": "Cuando un atleta comparte mi casilla, puedo gritar «¡DUELO!». Ambos tiramos el dado; quien saque el resultado más alto avanza 2 casillas. Yo gano los empates.",
       "notes": "Puedo batirme en duelo varias veces por turno, incluso fuera de mi turno, siempre que compartamos casilla. No puedo interrumpir una acción en curso, por ejemplo entre una tirada y un movimiento."
     },
     "egg": {
-      "description": "Antes de mi carrera, robo 3 corredores nuevos del mazo y elijo uno. Tengo sus habilidades.",
-      "notes": "Sigo usando mi propia ficha de corredor. También obtengo las habilidades «antes de mi carrera» del corredor elegido."
+      "name": "Huevo",
+      "power": "BIEN REVUELTOS",
+      "description": "Antes de mi carrera, roba 3 nuevos atletas del mazo y elige uno. Ese será mi poder.",
+      "official": true,
+      "notes": "Sigo usando mi propia pieza. También obtengo los poderes «antes de mi carrera» del atleta elegido."
     },
     "flip-flop": {
-      "description": "Puedo no tirar el dado para mi movimiento principal e intercambiar mi posición con la de otro corredor.",
-      "notes": "El intercambio es una teletransportación, no un movimiento, y no tiro el dado. Intercambiamos posiciones simultáneamente, así que nunca comparto casilla con el corredor con quien hago el intercambio."
+      "description": "Puedo no tirar el dado para mi movimiento principal e intercambiar mi posición con la de otro atleta.",
+      "notes": "El intercambio es un teletransporte, no un movimiento, y no tiro el dado. Intercambiamos posiciones simultáneamente, así que nunca comparto casilla con el atleta con quien hago el intercambio."
     },
     "genius": {
       "description": "Puedo predecir qué número sacaré para mi movimiento principal. Si acierto, juego un turno adicional.",
-      "notes": "Si predigo correctamente un 1 mientras compito contra Skipper, Skipper juega el siguiente turno porque su habilidad se activa después de la mía. Si controlo varios corredores, el turno adicional solo corresponde a Genius."
+      "notes": "Si predigo correctamente un 1 mientras compito contra Skipper, Skipper juega el siguiente turno porque su poder se activa después del mío. Si controlo varios atletas, el turno adicional solo corresponde a Genius."
     },
     "gunk": {
-      "description": "El movimiento principal de los demás corredores recibe −1.",
-      "notes": "Esto reduce la distancia del movimiento, no el resultado del dado. Un 6 no se convierte en un 5, por lo que la habilidad de Lackey sigue activándose."
+      "description": "El movimiento principal de los demás atletas recibe −1.",
+      "notes": "Esto reduce la distancia del movimiento, no el resultado del dado. Un 6 no se convierte en un 5, por lo que el poder de Lackey sigue activándose."
     },
     "hare": {
       "description": "Mi movimiento principal recibe +2. Si empiezo mi turno en cabeza y sin empatar con nadie, no realizo mi movimiento principal.",
       "notes": ""
     },
     "heckler": {
-      "description": "Cuando un corredor termina su turno en la casilla donde lo empezó o a un máximo de 1 casilla de ella, avanzo 2 casillas.",
-      "notes": "Mi habilidad también funciona con los corredores que dedican su turno a recuperarse de un tropiezo."
+      "description": "Cuando un atleta termina su turno en la casilla donde lo empezó o a un máximo de 1 casilla de ella, avanzo 2 casillas.",
+      "notes": "Mi poder también funciona con los atletas que dedican su turno a recuperarse de un tropiezo."
     },
     "huge-baby": {
-      "description": "Nadie puede estar en mi casilla, salvo en la de Salida. Cuando eso fuera a ocurrir, coloca al corredor en la casilla inmediatamente detrás de mí.",
-      "notes": "Colocar a un corredor detrás de mí no cuenta como un movimiento: se considera que se ha detenido allí. Si me detengo en la casilla de Banana y lo coloco detrás de mí, eso cuenta como adelantar a Banana, así que tropiezo."
+      "description": "Nadie puede estar en mi casilla, salvo en la de Salida. Cuando eso fuera a ocurrir, coloca al atleta en la casilla inmediatamente detrás de mí.",
+      "notes": "Colocar a un atleta detrás de mí no cuenta como un movimiento: se considera que se ha parado allí. Si me paro en la casilla de Banana y lo coloco detrás de mí, eso cuenta como adelantar a Banana, así que tropiezo."
     },
     "hypnotist": {
-      "description": "Al empezar mi turno, puedo teletransportar a un corredor a mi casilla.",
+      "description": "Al empezar mi turno, puedo teletransportar a un atleta a mi casilla.",
       "notes": ""
     },
     "inchworm": {
-      "description": "Cuando otro corredor saca un 1 para su movimiento principal, no realiza ese movimiento y yo avanzo 1 casilla.",
-      "notes": "Si otro corredor saca un 1 y Skipper también está en la carrera, primero avanzo 1 casilla y después Skipper juega su turno."
+      "description": "Cuando otro atleta saca un 1 para su movimiento principal, no realiza ese movimiento y yo avanzo 1 casilla.",
+      "notes": "Si otro atleta saca un 1 y Skipper también está en la carrera, primero avanzo 1 casilla y después Skipper juega su turno."
     },
     "lackey": {
-      "description": "Cuando otro corredor saca un 6 para su movimiento principal, avanzo 2 casillas.",
-      "notes": "Si el orden importa, me muevo antes que el otro corredor."
+      "description": "Cuando otro atleta saca un 6 para su movimiento principal, avanzo 2 casillas.",
+      "notes": "Si el orden importa, me muevo antes que el otro atleta."
     },
     "leaptoad": {
-      "description": "Me salto las casillas ocupadas por otros corredores; no cuentan para la distancia de mi movimiento.",
+      "description": "Me salto las casillas ocupadas por otros atletas; no cuentan para la distancia de mi movimiento.",
       "notes": "Esto también se aplica cuando retrocedo."
     },
     "legs": {
       "description": "Puedo no tirar el dado para mi movimiento principal y moverme 5 casillas en su lugar.",
-      "notes": "Esto cuenta como mi movimiento principal, así que Gunk puede reducirlo y Coach puede aumentarlo."
+      "notes": "Esto cuenta como mi movimiento principal, así que Gunk puede reducirlo y el Entrenador puede aumentarlo."
     },
     "loveable-loser": {
       "description": "Al empezar mi turno, recibo 1 ficha de puntos si estoy en último lugar y sin empatar con nadie.",
       "notes": ""
     },
     "magician": {
-      "description": "Puedo repetir hasta dos veces la tirada de mi movimiento principal.",
+      "name": "Mago",
+      "power": "¡TACHÁAAN!",
+      "description": "Puedo volver a tirar el dado de mi movimiento principal hasta 2 veces por turno.",
+      "official": true,
       "notes": "Debo usar el resultado de mi última tirada."
     },
     "mastermind": {
-      "description": "Al empezar mi primer turno, predigo qué corredor ganará. Si acierto, la carrera termina inmediatamente y yo quedo en segundo lugar.",
+      "description": "Al empezar mi primer turno, predigo qué atleta ganará. Si acierto, la carrera termina inmediatamente y yo quedo en segundo lugar.",
       "notes": "Si me elijo a mí mismo, puedo obtener tanto el primer como el segundo puesto."
     },
     "mouth": {
-      "description": "Cuando me detengo en una casilla con exactamente otro corredor, ese corredor queda eliminado de la carrera.",
+      "description": "Cuando me paro en una casilla con exactamente otro atleta, ese atleta queda eliminado de la carrera.",
       "notes": ""
     },
     "party-animal": {
-      "description": "Al empezar mi turno, todos los corredores se mueven 1 casilla hacia mí. Cada otro corredor en mi casilla da +1 a mi movimiento principal.",
-      "notes": "Si Huge Baby llega a mi casilla gracias a esta habilidad, todos los que estén allí se colocan 1 casilla detrás de Huge Baby."
+      "description": "Al empezar mi turno, todos los atletas se mueven 1 casilla hacia mí. Cada otro atleta en mi casilla da +1 a mi movimiento principal.",
+      "notes": "Si Huge Baby llega a mi casilla gracias a este poder, todos los que estén allí se colocan 1 casilla detrás de Huge Baby."
     },
     "rocket-scientist": {
       "description": "Puedo duplicar el resultado de la tirada de mi movimiento principal. Si lo hago, tropiezo.",
-      "notes": "Primero tiro el dado y luego decido si uso mi habilidad."
+      "notes": "Primero tiro el dado y luego decido si uso mi poder."
     },
     "romantic": {
-      "description": "Cuando alguien se detiene en una casilla con exactamente otro corredor, avanzo 2 casillas.",
-      "notes": "Mi habilidad no se activa si dos corredores se mueven juntos y simultáneamente, como con Party Animal o Suckerfish."
+      "name": "Romántica",
+      "description": "Cuando alguien se para en una casilla con exactamente otro atleta, avanzo 2 casillas.",
+      "notes": "Mi poder no se activa si dos atletas se mueven juntos y simultáneamente, como con Party Animal o Suckerfish."
     },
     "scoocher": {
-      "description": "Cada vez que se aplica la habilidad de otro corredor, avanzo 1 casilla.",
-      "notes": "Con Gunk, avanzo 1 casilla por cada −1 que se aplica al movimiento principal de un corredor. Con Dicemonger, me muevo por cada tirada repetida. Con Leaptoad, avanzo por cada casilla saltada: dos casillas ocupadas consecutivas implican dos movimientos separados de 1 casilla. También me muevo por cada repetición de tirada de Magician, aunque ese resultado no se utilice."
+      "description": "Cada vez que se aplica el poder de otro atleta, avanzo 1 casilla.",
+      "notes": "Con Gunk, avanzo 1 casilla por cada −1 que se aplica al movimiento principal de un atleta. Con Dicemonger, me muevo por cada tirada repetida. Con Leaptoad, avanzo por cada casilla saltada: dos casillas ocupadas consecutivas implican dos movimientos separados de 1 casilla. También me muevo por cada repetición de tirada del Mago, aunque ese resultado no se utilice."
     },
     "sisyphus": {
       "description": "Antes de mi carrera, tomo 4 fichas de puntos. Cuando saco un 6 para mi movimiento principal, me teletransporto a la Salida en vez de moverme y pierdo 1 ficha de puntos.",
@@ -154,20 +180,216 @@
       "notes": "Después de mi turno, el orden continúa hacia mi izquierda, ¡salvo que yo saque un 1 y vuelva a jugar!"
     },
     "stickler": {
-      "description": "Los demás corredores solo pueden cruzar la meta moviéndose exactamente el número de casillas necesario. Si fueran a pasarse, no realizan ese movimiento.",
-      "notes": "Esto se aplica a todos los movimientos, incluidos los principales y los de habilidades. Por ejemplo, Duelist no cruza la meta al ganar un duelo desde la última casilla antes de ella."
+      "description": "Los demás atletas solo pueden cruzar la meta moviéndose exactamente el número de casillas necesario. Si fueran a pasarse, no realizan ese movimiento.",
+      "notes": "Esto se aplica a todos los movimientos, incluidos los principales y los de poderes. Por ejemplo, Duelist no cruza la meta al ganar un duelo desde la última casilla antes de ella."
     },
     "suckerfish": {
-      "description": "Cuando un corredor empieza un movimiento desde mi casilla, puedo moverme con él.",
-      "notes": "Una vez que empiezo a moverme con un corredor, debo acompañarlo durante todo su movimiento. Puedo cruzar la meta con esta habilidad. Llegamos simultáneamente, pero el corredor al que acompaño se resuelve primero para la clasificación y la activación de habilidades."
+      "description": "Cuando un atleta empieza un movimiento desde mi casilla, puedo moverme con él.",
+      "notes": "Una vez que empiezo a moverme con un atleta, debo acompañarlo durante todo su movimiento. Puedo cruzar la meta con este poder. Llegamos simultáneamente, pero el atleta al que acompaño se resuelve primero para la clasificación y la activación de poderes."
     },
     "third-wheel": {
-      "description": "Al empezar mi turno, puedo teletransportarme a cualquier casilla con exactamente 2 corredores.",
+      "description": "Al empezar mi turno, puedo teletransportarme a cualquier casilla con exactamente 2 atletas.",
       "notes": "Después de teletransportarme, sigo realizando mi movimiento principal."
     },
     "twin": {
-      "description": "Antes de mi carrera, puedo elegir a un corredor que haya ganado una carrera anterior y competir con sus habilidades.",
-      "notes": "Sigo usando mi propia ficha de corredor. También obtengo las habilidades «antes de mi carrera» del corredor elegido."
+      "description": "Antes de mi carrera, puedo elegir a un atleta que haya ganado una carrera anterior y competir con sus poderes.",
+      "notes": "Sigo usando mi propia pieza. También obtengo los poderes «antes de mi carrera» del atleta elegido."
+    },
+    "bite-mark": {
+      "description": "Si saco un 1 o un 2 en mi movimiento principal, me transformo en W.E.R.E.M.O.U.T.H. y elimino a cualquier atleta al que adelante.",
+      "notes": "Tengo una pieza especial: ¡cámbiame por ella al transformarme! Sigo transformado el resto de la carrera. Me transformo antes de moverme, así que puedo empezar a eliminar atletas de inmediato."
+    },
+    "blunderdog": {
+      "description": "Si voy en último lugar, triplico la tirada de mi movimiento principal. Si no, hago mi movimiento principal hacia atrás.",
+      "notes": "Cuando voy hacia atrás no triplico. Si un movimiento se invierte dos veces, ¡va hacia delante!"
+    },
+    "cheatah": {
+      "description": "En vez de tirar el dado para mi movimiento principal, lo coloco en secreto en el número que quiera. Si quien está a mi derecha adivina el número, no me muevo.",
+      "notes": "Esto no cuenta como una tirada a la hora de activar poderes."
+    },
+    "critic": {
+      "description": "Una vez por turno, puedo obligar a los atletas que van por delante de mí a volver a tirar el dado de su movimiento principal.",
+      "notes": ""
+    },
+    "diva": {
+      "description": "Si voy en último lugar al empezar mi turno, intercambio mi posición con el atleta que va en cabeza. Si no, la intercambio con el que va en último lugar.",
+      "notes": "Es un teletransporte. Nos intercambiamos a la vez, así que nunca comparto casilla con el otro atleta. Si hay empate en cabeza o en último lugar, elijo yo."
+    },
+    "doppelgangster": {
+      "description": "El atleta que llega 1.º queda eliminado y yo me quedo con su poder.",
+      "notes": "El atleta eliminado no llega a la meta: no consigue puntos ni activa poderes como el de Mastermind. No puedo usar poderes que se activan fuera de la carrera, como el de Re-Runner. Sí puedo usar el de Kraken aunque ya lo haya gastado. Si llego primero yo, pues sí: quedo eliminado."
+    },
+    "gloth": {
+      "description": "Tengo un -1 en mi movimiento principal. Si al terminar la carrera no he pasado de la segunda curva, gano 3 puntos.",
+      "notes": "Estar justo en la segunda curva vale. También gano los puntos si Spoilsport cancela la carrera."
+    },
+    "hog-knight": {
+      "description": "Empiezo la carrera montado en un cerdo que da +2 al movimiento principal de su jinete. Cuando un atleta se para en la casilla del cerdo, se lo queda.",
+      "notes": "Sí, tengo dos piezas. El cerdo no cuenta como atleta para activar poderes, solo da el +2. Se puede tropezar yendo a lomos del cerdo. Si Understudy me copia, buscad otra pieza que haga de cerdo; y sí, entonces alguien podría montar en dos a la vez. Mi poder es de los de «antes de la carrera», así que Doppelgängster se queda sin cerdo."
+    },
+    "hopfrog": {
+      "description": "Si termino mi turno 1 casilla por detrás de un atleta, juego otro turno.",
+      "notes": "También vale una casilla con varios atletas."
+    },
+    "hotel": {
+      "description": "Cuando un atleta se para en mi casilla, me paga 1 punto. Si no puede, tropieza.",
+      "notes": "Mis huéspedes pueden pedir cambio. Es más, se recomienda."
+    },
+    "icarus": {
+      "description": "Tengo un +3 en mi movimiento principal. Si saco un 6 en mi movimiento principal, quedo eliminado.",
+      "notes": ""
+    },
+    "kingtripper": {
+      "description": "Al empezar mi turno, puedo hacer tropezar al atleta que va en cabeza.",
+      "notes": "Si hay empate, elijo yo."
+    },
+    "kraken": {
+      "description": "Una vez por carrera, al empezar mi turno, puedo teletransportar a todos los demás atletas a mi casilla y hacerlos tropezar.",
+      "notes": "Se teletransportan todos a la vez, así que no se activan los poderes relacionados con pararse juntos en una casilla."
+    },
+    "le-saboteur": {
+      "description": "Cuando otro atleta saca un 3 en su movimiento principal, se mueve hacia atrás.",
+      "notes": "Si un movimiento se invierte dos veces, ¡va hacia delante! Si otro efecto cambia las casillas que se mueve un atleta, retrocede esa cantidad, no solo 3. Show-Off retrocede el total si saca un 3 en cualquier momento. Si Mr. Dice Guy tiene un 3 entre sus dados, retrocede aunque no lo use. Si el poder de un atleta hace con un 3 algo que no sea moverse, mi poder no se activa."
+    },
+    "magical-athlete": {
+      "description": "Según lo que saque en mi movimiento principal:\n1: Avanzo 7 casillas.\n2: El atleta en último lugar se teletransporta a mi casilla.\n3: Me teletransporto a la casilla de otro atleta y lo hago tropezar.\n4: Avanzo 4 casillas y juego otro turno.\n5: El atleta en cabeza retrocede 5 casillas.\n6: Avanzo 6 casillas y hago tropezar a los atletas que adelante.",
+      "notes": "2: Si hay empate, vienen todos a la vez.\n3: Si hay varios atletas en esa casilla, tropiezan todos.\n5: Si hay empate, retroceden todos."
+    },
+    "mole": {
+      "description": "Si no hay ningún atleta a 1 casilla o menos de mí, puedo no tirar el dado de mi movimiento principal y avanzar 6 casillas.",
+      "notes": "Sigue contando como mi movimiento principal."
+    },
+    "mr-dice-guy": {
+      "description": "Tiro los seis dados para mi movimiento principal y elijo un número que haya salido más de una vez.",
+      "notes": "Tomo prestados los dados de los demás ¡y siempre los devuelvo! Si sale un número de cada… no me muevo. Todos los dados cuentan como tirados para activar poderes."
+    },
+    "mush": {
+      "description": "Si saco un 1 o un 2 en mi movimiento principal, robo una carta de atleta y tengo su poder el resto de la carrera.",
+      "notes": "Consigo el poder antes de moverme. Si vuelvo a sacar 1 o 2, voy sumando poderes. No puedo usar poderes que se activan fuera de la carrera, como el de Re-Runner. Quien me copie no obtiene los poderes que he acumulado. Si dos de mis poderes son incompatibles, como Mr. Dice Guy y Cheatah, elijo yo."
+    },
+    "nemesis": {
+      "description": "Cuando otro atleta tira el dado para su movimiento principal, puedo tirar yo también. Si saco el mismo número, avanzo esas casillas.",
+      "notes": "Primero se mueve el otro atleta y luego yo."
+    },
+    "nepo-baby": {
+      "description": "Empiezo la carrera en la primera curva del circuito.",
+      "notes": ""
+    },
+    "null": {
+      "description": "Los atletas que van por delante de mí tienen un -1 en su movimiento principal y se quedan sin poderes.",
+      "notes": "Los atletas que me adelantan no sufren el -1 en ese mismo movimiento, pero pierden sus poderes al instante, así que W.E.R.E.M.O.U.T.H. no me elimina. Los poderes que se activan fuera de la carrera, como el de Re-Runner, siguen funcionando."
+    },
+    "overtaker": {
+      "description": "Tengo un +1 en mi movimiento principal por cada atleta que vaya por delante de mí.",
+      "notes": "Los que ya han llegado a la meta no cuentan."
+    },
+    "party-pooper": {
+      "description": "Hay que volver a tirar todos los 6. Cada vez que pasa, avanzo 1 casilla.",
+      "notes": "Vale para todas las tiradas, no solo las de movimiento principal."
+    },
+    "penguin": {
+      "description": "Cada vez que un atleta me adelanta, tropiezo. Si he tropezado, en vez de perder mi movimiento principal, duplico la tirada.",
+      "notes": "Me levanto después de mi movimiento principal."
+    },
+    "re-runner": {
+      "description": "Después de mi primera carrera, participo como atleta adicional en todas las carreras restantes.",
+      "notes": "A partir de entonces corres con dos atletas: conmigo y con el que elijas. Decides el orden al revelarlos y completas el turno del primero antes de pasar al segundo."
+    },
+    "show-off": {
+      "description": "Después de tirar el dado para mi movimiento principal, puedo seguir tirando y sumando los resultados. Si alguna vez saco un número igual o menor que el anterior, no me muevo.",
+      "notes": "Hago un solo movimiento principal cuando dejo de tirar, no uno por tirada."
+    },
+    "soulmate": {
+      "description": "Antes de mi carrera, elijo a un atleta rival. Si empiezo mi turno a 5 casillas o menos de él, me teletransporto a su casilla.",
+      "notes": "Puedo teletransportarme hacia delante o hacia atrás."
+    },
+    "speed-demon": {
+      "description": "Tengo un +1 en mi movimiento principal por cada punto que tengas. Si al empezar mi turno voy en cabeza con 4 o más casillas de ventaja, quedo eliminado.",
+      "notes": ""
+    },
+    "spoilsport": {
+      "description": "Si al empezar mi turno todos los demás atletas van 5 o más casillas por delante de mí, la carrera se cancela y gano 3 puntos.",
+      "notes": "Nadie recibe los puntos del 1.er y 2.º puesto, salvo quien ya haya llegado a la meta. Devolved a la caja las fichas de esos puestos que no se hayan entregado."
+    },
+    "stepdad": {
+      "description": "El atleta a mi izquierda tiene un +2 en su movimiento principal. Si llega 1.º, gano 3 puntos.",
+      "notes": "Si eliminan a mi hijastro, me asignan otro. Si jugáis con varios atletas por persona, debería ser el de más a la izquierda (si es posible) para ayudar al atleta de otra persona. Si llego a la meta o me eliminan, mi poder se acaba. Lo siento, peque."
+    },
+    "streaker": {
+      "description": "Si adelanto a uno o más atletas durante mi movimiento principal, gano 1 punto.",
+      "notes": "Es 1 punto, adelante a los que adelante. Buen intento."
+    },
+    "stunner": {
+      "description": "Los demás atletas a 1 casilla o menos de mí sacan un 1 en todas sus tiradas.",
+      "notes": ""
+    },
+    "switcharoo": {
+      "description": "Si termino mi turno a 1 casilla o menos de otro atleta, puedo intercambiar nuestras cartas: quien lo lleva se queda con la mía y yo con la suya.",
+      "notes": "¡Se intercambian las cartas de atleta por completo! Ahora cada uno lleva al atleta del otro. Las piezas se quedan donde están, claro. Si hay varios atletas posibles, elijo yo. Si me cambio con Mush, también me llevo sus poderes."
+    },
+    "tail": {
+      "description": "Al empezar mi turno, puedo teletransportarme a la casilla justo detrás del siguiente atleta que tenga por delante.",
+      "notes": "Después hago mi movimiento principal igualmente."
+    },
+    "the-hose": {
+      "description": "Al terminar mi turno, tiro el dado y hago tropezar a todos los atletas que estén a esa distancia o menos por delante de mí.",
+      "notes": ""
+    },
+    "understudy": {
+      "description": "Antes de mi carrera, copio el poder de un atleta rival.",
+      "notes": "Solo copio a atletas de esta carrera, incluido otro atleta tuyo. No puedo usar poderes que se activan después de la carrera, como el de Re-Runner, pero sí los de antes, como el de Huevo. Si copio a Hog Knight, busca algo que haga de cerdo."
+    },
+    "twist-alchemy-lab": {
+      "description": "Poned a W.E.R.E.M.O.U.T.H. en la Salida. Después de cada turno, tirad el dado para moverlo. Elimina a cualquier atleta al que adelante.",
+      "notes": "Si alguien corre con Bite Mark, sigue siendo W.E.R.E.M.O.U.T.H., pero vuelve a la Salida y se moverá más a menudo. W.E.R.E.M.O.U.T.H. puede cruzar la meta, pero no ocupa ningún puesto ni gana puntos (salvo que lo lleve quien juega con Bite Mark)."
+    },
+    "twist-bonkbug": {
+      "description": "Cuando un atleta se para en una de las 2 últimas casillas, retrocede 5 casillas.",
+      "notes": ""
+    },
+    "twist-conveyor-belt": {
+      "description": "Teletransportad a todos los atletas a la primera casilla después de la Salida. Todos tienen un +3 en su movimiento principal.",
+      "notes": ""
+    },
+    "twist-curse-wands": {
+      "description": "Al acabar su turno, cada jugador tira el dado y se salta a ese número de jugadores en el orden de turno.",
+      "notes": "Quienes ya han llegado o están eliminados también cuentan y siguen tirando. Si jugáis con varios atletas, tirad por cada uno, claro."
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Robad 2 cartas Twist y aplicad las dos en orden.",
+      "notes": ""
+    },
+    "twist-mirror-world": {
+      "description": "Se invierte el sentido de la carrera.",
+      "notes": "Si en ese momento hay varios atletas en la Salida, el orden de turno decide el orden de llegada: ¡gana quien vaya antes!"
+    },
+    "twist-scrying-pool": {
+      "description": "Cualquier atleta que vaya a moverse 6 o más casillas en su movimiento principal queda eliminado.",
+      "notes": ""
+    },
+    "twist-pinata": {
+      "description": "Poned una ficha de 1 punto en cada casilla vacía después de la primera curva. Cuando un atleta se para en una casilla con ficha, se la queda.",
+      "notes": ""
+    },
+    "twist-randomness": {
+      "description": "Todos tiran su dado: ese será su resultado en todas las tiradas el resto de la carrera.",
+      "notes": "Las cartas Twist se consideran un poder del circuito y se aplican antes que los poderes de los atletas. Stunner, por ejemplo, seguiría convirtiendo el resultado en un 1."
+    },
+    "twist-roast-chicken": {
+      "description": "El atleta en último lugar avanza 7 casillas.",
+      "notes": "Si hay varios en último lugar, avanzan todos, y a la vez."
+    },
+    "twist-season-finale": {
+      "description": "Los atletas que lleguen 1.º y 2.º corren un mano a mano por los dos premios. Salen de la segunda curva y empieza el 1.º.",
+      "notes": "Cuenta como una carrera nueva, solo que más corta, así que poderes como el de Nepo Baby vuelven a activarse. Los puntos que hayan ganado los demás atletas por otras vías se conservan."
+    },
+    "twist-swap-meet": {
+      "description": "Todos roban un atleta nuevo y pueden cambiarlo por el que llevan.",
+      "notes": "Se decide a la vez. El atleta nuevo empieza en la misma casilla que el anterior. Los poderes de inicio de carrera no se activan, ¡pero los de final de carrera sí!"
+    },
+    "twist-time-imp": {
+      "description": "El atleta que ha activado esta carta queda eliminado, pero participa en la próxima carrera como atleta adicional.",
+      "notes": "Si ha sido Mush, empieza con todos los poderes que tenía al ser eliminado."
     }
   }
 }

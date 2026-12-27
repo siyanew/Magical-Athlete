@@ -6,15 +6,35 @@
   <a href="https://magicalathlete.siyanew.com"><strong>🎲 Try the live demo</strong></a>
 </p>
 
+A searchable card reference for **both games**: the first **Magical Athlete** and **Magical Athlete: Second Wind**.
+
+- **Magical Athlete:** 36 racers
+- **Second Wind:** 36 new racers and 13 twist cards
+- Switch between the first game, Second Wind, or both together
+- Search by card name or ability, with rule clarifications on the cards that need them
+- 12 languages: English, فارسی, Deutsch, Français, Español, Italiano, Português, Nederlands, Polski, Čeština, Svenska and Suomi
+
 ## Screenshots
 
-**Find a card**
+**Find a card in the first game**
 
-![Magical Athlete card browser with search and language selection](docs/screenshots/card-browser.png)
+![Magical Athlete card browser with the game switch, search and language selection](docs/screenshots/card-browser.png)
+
+**Switch to Second Wind**
+
+![Second Wind racers with the card type filter](docs/screenshots/second-wind.png)
+
+**Browse the twist cards**
+
+![Second Wind twist cards](docs/screenshots/twist-cards.png)
 
 **Explore its abilities**
 
 ![Coach card popup with its ability and rule clarification](docs/screenshots/coach-popup.png)
+
+## Card data
+
+`cards.json` lists every card with its `edition` (`first` or `second-wind`) and `type` (`racer` or `twist`). Each `locales/<language>.json` holds the translated text. A locale card may also have `name` and `power` when a printed edition in that language has its own, and `"official": true` when the card text is copied from that edition. Without them the site shows the English name and labels the text as an unofficial translation.
 
 ## Development
 

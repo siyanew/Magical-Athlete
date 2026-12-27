@@ -24,6 +24,11 @@
         <option value="de" lang="de">Deutsch</option>
         <option value="fr" lang="fr">Français</option>
         <option value="es" lang="es">Español</option>
+        <option value="it" lang="it">Italiano</option>
+        <option value="pt" lang="pt">Português</option>
+        <option value="nl" lang="nl">Nederlands</option>
+        <option value="pl" lang="pl">Polski</option>
+        <option value="cs" lang="cs">Čeština</option>
         <option value="sv" lang="sv">Svenska</option>
         <option value="fi" lang="fi">Suomi</option>
       </select>
@@ -32,6 +37,12 @@
   <main>
     <section class="intro" aria-labelledby="page-title">
       <h1><span id="page-title">Find your card</span></h1>
+      <fieldset class="edition-picker">
+        <legend class="sr-only" id="edition-label">Choose a game</legend>
+        <label><input type="radio" name="edition" value="first" checked><span id="edition-first">Magical Athlete</span></label>
+        <label><input type="radio" name="edition" value="second-wind"><span id="edition-second">Second Wind</span></label>
+        <label><input type="radio" name="edition" value="both"><span id="edition-both">Both games</span></label>
+      </fieldset>
     </section>
     <div class="search-area">
       <form class="search-box" role="search" autocomplete="off">
@@ -40,11 +51,20 @@
         <input id="search" type="search" placeholder="Type a card name or ability…" spellcheck="false">
         <button id="clear-search" type="button" aria-label="Clear search" hidden>×</button>
       </form>
-      <div class="results-meta"><p id="result-count" role="status" aria-live="polite">36 cards</p><span id="search-hint">Card name or ability</span></div>
+      <div class="results-meta"><p id="result-count" role="status" aria-live="polite"></p><span id="search-hint">Card name or ability</span></div>
+      <div id="second-wind-tools" hidden>
+        <fieldset class="type-picker">
+          <legend class="sr-only" id="type-label">Card type</legend>
+          <label><input type="radio" name="type" value="all" checked><span id="type-all">All cards</span></label>
+          <label><input type="radio" name="type" value="racer"><span id="type-racers">Racers</span></label>
+          <label><input type="radio" name="type" value="twist"><span id="type-twists">Twist cards</span></label>
+        </fieldset>
+        <details class="track-info"><summary id="second-info-title">New on the Second Wind tracks</summary><p id="second-info-twist"></p><p id="second-info-whirl"></p></details>
+      </div>
     </div>
     <div id="load-error" role="alert" hidden><span id="load-error-text"></span> <button id="retry-load" type="button">Try again</button></div>
     <section id="cards" class="cards-grid" aria-label="Racer cards"></section>
-    <div id="empty" class="empty-state" hidden><span aria-hidden="true">?</span><h2 id="empty-title">This card is hiding!</h2><p id="empty-description">Try another name or keyword.</p><button id="reset-search" class="reset-button" type="button">Show all cards</button></div>
+    <div id="empty" class="empty-state" hidden><span aria-hidden="true">?</span><h2 id="empty-title">This card is hiding!</h2><p id="empty-description">Try another name or keyword.</p><button id="search-both" class="reset-button" type="button" hidden>Search both games</button> <button id="reset-search" class="reset-button" type="button">Show all cards</button></div>
     <noscript><p class="noscript">Enable JavaScript to view and search the cards.</p></noscript>
   </main>
   <footer class="site-footer"><p lang="en" dir="ltr">Made with <span role="img" aria-label="love">❤️</span> by <a href="https://github.com/siyanew/">Siyanew</a></p>
@@ -52,7 +72,7 @@
   </footer>
   <dialog id="card-dialog" aria-labelledby="dialog-title">
     <button class="dialog-close" id="close-dialog" type="button" aria-label="Close card">×</button>
-    <div class="dialog-content"><img id="dialog-image" alt="" width="339" height="472"><div class="dialog-text"><h2 id="dialog-title" lang="en" dir="ltr"></h2><span id="dialog-power" class="power-label" lang="en" dir="ltr"></span><p id="dialog-ability"></p><div id="dialog-notes-wrap"><h3 id="dialog-notes-title">Rules note</h3><p id="dialog-notes"></p></div></div></div>
+    <div class="dialog-content"><img id="dialog-image" alt="" width="339" height="472"><div class="dialog-text"><h2 id="dialog-title" lang="en" dir="ltr"></h2><p id="dialog-original" lang="en" dir="ltr" hidden></p><span id="dialog-power" class="power-label" lang="en" dir="ltr"></span><p id="dialog-ability"></p><p id="dialog-source" hidden></p><div id="dialog-notes-wrap"><h3 id="dialog-notes-title">Rules note</h3><p id="dialog-notes"></p></div></div></div>
   </dialog>
 </body>
 </html>

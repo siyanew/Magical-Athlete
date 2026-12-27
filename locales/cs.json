@@ -1,0 +1,487 @@
+{
+  "language": "cs",
+  "direction": "ltr",
+  "ui": {
+    "title": "Magičtí atleti",
+    "heading": "Najdi svou kartu",
+    "language": "Jazyk",
+    "searchLabel": "Hledat jména a schopnosti",
+    "searchPlaceholder": "Napiš jméno nebo schopnost…",
+    "searchHint": "Jméno karty nebo schopnost",
+    "clearSearch": "Vymazat hledání",
+    "cardsLabel": "Karty závodníků",
+    "count": "Karty: {count}",
+    "filteredCount": "Karty: {count} z {total}",
+    "viewCard": "Zobrazit kartu {name}",
+    "cardImage": "Karta {name}",
+    "notes": "Poznámka k pravidlům",
+    "emptyTitle": "Tahle karta se schovává!",
+    "emptyDescription": "Zkus jiné jméno nebo slovo.",
+    "resetSearch": "Zobrazit všechny karty",
+    "close": "Zavřít kartu",
+    "loadError": "Karty se nepodařilo načíst. Zkus to znovu.",
+    "retry": "Zkusit znovu",
+    "footerContribute": "Chceš přidat jazyk, navrhnout úpravu nebo nahlásit chybu?",
+    "footerGitHub": "Projekt na GitHubu",
+    "editionLabel": "Vyber hru",
+    "editionFirst": "Magičtí atleti",
+    "editionSecond": "Second Wind",
+    "editionBoth": "Obě hry",
+    "typeLabel": "Typ karty",
+    "typeAll": "Všechny karty",
+    "typeRacers": "Závodníci",
+    "typeTwists": "Karty Twist",
+    "twist": "Twist",
+    "searchBoth": "Hledat v obou hrách",
+    "secondInfoTitle": "Novinky na tratích Second Wind",
+    "secondInfoTwist": "Twist: když první závodník proběhne twistem, doberte si kartu Twist a proveďte, co říká. Za závod se dobírá jen jedna, pokud karta neříká jinak.",
+    "secondInfoWhirl": "Whirl: když závodník zastaví na políčku s vírem, warpne se na jeho druhý konec, dopředu nebo dozadu.",
+    "official": "Oficiální text karty",
+    "unofficial": "Neoficiální překlad"
+  },
+  "cards": {
+    "alchemist": {
+      "name": "Alchymista",
+      "power": "TRANSMUTUJ A ZDRHEJ",
+      "description": "Když na svůj hlavní pohyb hodím 1 nebo 2, můžu se místo toho pohnout o 4.",
+      "notes": "",
+      "official": true
+    },
+    "baba-yaga": {
+      "name": "Baba Jaga",
+      "description": "Podrazím každého závodníka, který zastaví na mém políčku, nebo když já zastavím na jeho.",
+      "notes": "Když sdílím políčko se Šermířem, můžeme se utkat v duelu, ale Šermíř bude stejně podražený. Hypnotizér mě může warpnout k sobě, ale také bude podražený."
+    },
+    "banana": {
+      "name": "Banán",
+      "power": "SKLUZ",
+      "description": "Podrazím každého hráče, který mě předběhne.",
+      "notes": "",
+      "official": true
+    },
+    "blimp": {
+      "name": "Vzducholoď",
+      "power": "ODPAL TO",
+      "description": "Když začnu svůj tah před druhou zatáčkou na trati, získám +3 k hlavnímu pohybu. V této zatáčce nebo za ní mám -1.",
+      "notes": "",
+      "official": true
+    },
+    "centaur": {
+      "name": "Kentaur",
+      "power": "NAKOPNUTÍ",
+      "description": "Když předběhnu jiného závodníka, pohne se o -2.",
+      "notes": "Závodníka nejde nakopnout dál než zpátky na start.",
+      "official": true
+    },
+    "cheerleader": {
+      "name": "Roztleskávač",
+      "power": "DO TOHO!",
+      "description": "Před svým hlavním pohybem mohu posledního závodníka/závodníky na posledním místě pohnout vpřed o 2. Když to udělám, pohnu se o 1.",
+      "notes": "Když je na posledním místě víc závodníků, pohnou se všichni, ale já jen o 1. Když povzbuzuji sám sebe, jsou to dva samostatné pohyby: nejdřív o 2, potom o 1.",
+      "official": true
+    },
+    "coach": {
+      "name": "Trenér",
+      "power": "DOBRÁ PRÁCE",
+      "description": "Všichni na mém políčku mají +1 ke svému hlavnímu pohybu, a to včetně mě.",
+      "notes": "Svou schopnost využívám i já sám.",
+      "official": true
+    },
+    "copy-cat": {
+      "name": "Kopírák",
+      "power": "DUPLIKÁT",
+      "description": "Mám schopnost aktuálně vedoucího závodníka. Když je jich víc, vyberu si.",
+      "notes": "Schopnost vedoucího závodníka mám pořád, nejen ve svém tahu. Když si naše schopnosti odporují, má přednost ten, koho kopíruji. Nikdy nekopíruji schopnosti „před svým závodem“. Když je vedoucích víc, nemohu volbu změnit uprostřed akce.",
+      "official": true
+    },
+    "dicemonger": {
+      "name": "Kostkoman",
+      "power": "NEJISTÝ OBCHOD",
+      "description": "Kdokoliv si může znovu hodit na svůj hlavní pohyb. Když to udělá jiný závodník, pohnu se o 1.",
+      "notes": "Každý může takto přehodit jednou za tah. Když přehazuje někdo jiný, pohnu se dřív než on.",
+      "official": true
+    },
+    "duelist": {
+      "name": "Šermíř",
+      "power": "DUEL!",
+      "description": "Kdykoliv na mém políčku stojí jiný závodník, mohu zakřičet DUEL! Hodíme si kostkami a kdo hodí víc, se pohne o 2. Remízy vyhrávám já.",
+      "notes": "Duelů mohu mít za tah víc, a to i mimo svůj tah. Stačí s někým sdílet políčko. Nemohu ale přerušit probíhající akci, třeba mezi hodem a pohybem.",
+      "official": true
+    },
+    "egg": {
+      "name": "Vejcoun",
+      "power": "MÍCHANICE",
+      "description": "Před svým závodem si doberu 3 nové závodníky z balíčku a jednoho z nich si vyberu. Získám tím jeho schopnost.",
+      "notes": "Dál používám svoji figurku. Získám i schopnosti „před svým závodem“.",
+      "official": true
+    },
+    "flip-flop": {
+      "name": "Pantoflík",
+      "power": "PŘEHAZOVAČKA",
+      "description": "Mohu přeskočit hod kostkou na svůj hlavní pohyb a místo toho si s jiným závodníkem prohodím políčka.",
+      "notes": "Je to warp, ne pohyb, a neházím při něm kostkou. Prohodíme se naráz, takže s druhým závodníkem nikdy nesdílím políčko.",
+      "official": true
+    },
+    "genius": {
+      "name": "Génius",
+      "power": "PŘEMÝŠLEJ",
+      "description": "Můžu si tipnout jaké číslo hodím na svůj hlavní pohyb. Když se trefím, pohnu se a hraju znova.",
+      "notes": "Když závodím s Kapitánem a správně si tipnu 1, je na tahu Kapitán, protože se jeho schopnost aktivuje až po mé. Když hraju s více závodníky, tah navíc mám jen já.",
+      "official": true
+    },
+    "gunk": {
+      "name": "Žvejk",
+      "power": "PŘILEP JE",
+      "description": "Ostatní závodníci mají -1 k hlavnímu pohybu.",
+      "notes": "Snižuji délku pohybu, ne číslo na kostce. Z 6 se tedy nestane 5 a Podruhova schopnost funguje dál.",
+      "official": true
+    },
+    "hare": {
+      "name": "Zajda",
+      "power": "PÝCHA",
+      "description": "Mám +2 k hlavnímu pohybu. Když začínám svůj tah sám ve vedení, přeskočím svůj hlavní pohyb.",
+      "notes": "",
+      "official": true
+    },
+    "heckler": {
+      "name": "Prudič",
+      "power": "ŠKODOLIBOST",
+      "description": "Když jiný závodník dokončí svůj tah do vzdálenosti 1 políčka od políčka, kde začínal, pohnu se o 2.",
+      "notes": "Platí to i pro závodníky, kteří se v tomto tahu jen zvedají po podražení.",
+      "official": true
+    },
+    "huge-baby": {
+      "name": "Obří děcko",
+      "power": "FAKT OBŘÍ",
+      "description": "Na mém políčku nemůže být nikdy nikdo jiný (vyjma políčka start). Kdykoliv by se to mělo stát, daný závodník místo toho skončí na políčku za mnou.",
+      "notes": "Přesun za mě není pohyb: bere se to, jako by tam závodník zastavil. Když zastavím na políčku Banánu a odsunu ho za sebe, počítá se to jako předběhnutí, takže budu podražený.",
+      "official": true
+    },
+    "hypnotist": {
+      "name": "Hypnotizér",
+      "power": "SSSSSS!",
+      "description": "Před mým hlavním pohybem mohu warpovat jiného závodníka na mé políčko.",
+      "notes": "",
+      "official": true
+    },
+    "inchworm": {
+      "name": "Píďalka",
+      "power": "ŠUP",
+      "description": "Když jiný závodník hodí 1 na svůj hlavní pohyb, vynechá svůj pohyb a já se pohnu o 1.",
+      "notes": "Když někdo jiný hodí 1 a na trati je i Kapitán, nejdřív se pohnu o 1 a potom hraje Kapitán.",
+      "official": true
+    },
+    "lackey": {
+      "name": "Podruh",
+      "power": "VELMI DOBŘE, PANE",
+      "description": "Když jiný závodník hodí 6 na svůj hlavní pohyb, pohnu se o 2 předtím, než se pohne on.",
+      "notes": "",
+      "official": true
+    },
+    "leaptoad": {
+      "name": "Skokan",
+      "description": "Když se pohybuji, vynechávám políčka s jinými závodníky.",
+      "notes": "Platí to, i když se pohybuji dozadu."
+    },
+    "legs": {
+      "name": "Dlouhán",
+      "power": "BĚH",
+      "description": "Mohu vynechat hod na svůj hlavní pohyb a pohnout se místo toho o 5.",
+      "notes": "Počítá se to jako můj hlavní pohyb, takže ho může Žvejk zkrátit a Trenér prodloužit.",
+      "official": true
+    },
+    "loveable-loser": {
+      "name": "Roztomilý chudák",
+      "power": "NO JO, NO...",
+      "description": "Pokud jsem sám na posledním místě, získám před mým hlavním pohybem žeton s 1 bodem.",
+      "notes": "",
+      "official": true
+    },
+    "magician": {
+      "name": "Kouzelník",
+      "power": "PUF!",
+      "description": "Na svůj hlavní pohyb si mohu kostku až dvakrát přehodit.",
+      "notes": "Musím použít výsledek posledního hodu.",
+      "official": true
+    },
+    "mastermind": {
+      "name": "Zloun",
+      "power": "VŠEZNÁLEK",
+      "description": "Na začátku svého prvního tahu předpovím, který závodník zvítězí. Když se trefím, závod okamžitě končí a já jsem na druhém místě.",
+      "notes": "Když správně předpovím sám sebe, mohu získat první i druhé místo.",
+      "official": true
+    },
+    "mouth": {
+      "name": "T.L.A.M.A.",
+      "power": "CHRAMST",
+      "description": "Když zastavím na políčku s přesně jedním jiným závodníkem, odstraním jej ze závodu.",
+      "notes": "Když sežeru tolik závodníků, že do cíle nikdo nedoběhne druhý, body za druhé místo nikdo nezíská. Jakmile zbývá jediný závodník, závod hned končí a on získá první nebo druhé místo, podle toho, které je ještě volné.",
+      "official": true
+    },
+    "party-animal": {
+      "name": "Párty méďa",
+      "power": "ZVÍŘECÍ PŘITAŽLIVOST",
+      "description": "Před mým hlavním pohybem se všichni závodníci pohnou o 1 políčko směrem ke mě. Každý závodník na mém políčku mi poskytne +1 k hlavnímu pohybu.",
+      "notes": "Když se takto na mé políčko dostane Obří děcko, všichni z něj se přesunou o 1 políčko zpět.",
+      "official": true
+    },
+    "rocket-scientist": {
+      "name": "Raketový vědec",
+      "power": "FIČÁK",
+      "description": "Když si hážu na svůj hlavní pohyb, mohu se pohnout o dvojnásobek políček. Když to udělám, budu podražený.",
+      "notes": "Nejdřív hodím a až POTOM se rozhodnu.",
+      "official": true
+    },
+    "romantic": {
+      "name": "Romantik",
+      "power": "ACH, MILÁČKU!",
+      "description": "Když kdokoliv zastaví na políčku s přesně jedním jiným závodníkem, pohnu se o 2.",
+      "notes": "",
+      "official": true
+    },
+    "scoocher": {
+      "name": "Šoupák",
+      "power": "ŠUP ŠUP",
+      "description": "Když je aktivována schopnost jiného závodníka, pohnu se o 1.",
+      "notes": "Se Žvejkem se pohnu o 1 za každé -1 k něčímu hlavnímu pohybu, s Kostkomanem za každý přehoz a se Skokanem za každé vynechané políčko. Dvě obsazená políčka za sebou jsou dva pohyby o 1. Pohnu se i za každý přehoz Kouzelníka, i když ho nakonec nepoužije.",
+      "official": true
+    },
+    "sisyphus": {
+      "name": "Sisyfos",
+      "power": "VALÍME!",
+      "description": "Před svým závodem si vezmu 4 žetony v hodnotě 1. Když hodím na svůj hlavní pohyb 6, místo pohybu se warpnu na start a ztrácím 1 jednobodový žeton.",
+      "notes": "Když hodím víc než čtyři šestky, ztrácím body dál, dokud nějaké mám. Po warpu na start už hlavní pohyb nemám.",
+      "official": true
+    },
+    "skipper": {
+      "name": "Kapitán",
+      "power": "STAREJ PES",
+      "description": "Když kdokoliv hodí 1 na svůj hlavní pohyb, hraju jako další na řadě.",
+      "notes": "Po mně pokračuje hráč po mé levici – ledaže hodím 1 a hraju znovu!",
+      "official": true
+    },
+    "stickler": {
+      "name": "Mudrlant",
+      "power": "VLASTNĚ...",
+      "description": "Ostatní závodníci mohou překročit cílovou čáru pouze přesným hodem na pohyb. Pokud přestřelí, zůstávají stát.",
+      "notes": "Platí to pro každý pohyb, tedy i díky schopnostem. Šermíř například nemůže projít cílem tak, že vyhraje duel na posledním políčku.",
+      "official": true
+    },
+    "suckerfish": {
+      "name": "Cucák",
+      "power": "PŘÍSAVKA!",
+      "description": "Když se jiný závodník na mém políčku pohne, mohu se pohnout zároveň s ním.",
+      "notes": "Když se s někým začnu pohybovat, musím s ním zůstat až do konce jeho pohybu. Díky této schopnosti mohu projít i cílem.",
+      "official": true
+    },
+    "third-wheel": {
+      "name": "Vtěrka",
+      "power": "PROJÍŽDÍM",
+      "description": "Před mým hlavním pohybem se mohu warpnout na kterékoliv políčko s přesně 2 závodníky.",
+      "notes": "Po warpu mám normálně svůj hlavní pohyb."
+    },
+    "twin": {
+      "name": "Dvojče",
+      "power": "DVOJÁK",
+      "description": "Před svým závodem si mohu zvolit závodníka, který vyhrál předchozí závod a závodit s jeho schopností.",
+      "notes": "Dál používám svoji figurku. Získám i schopnosti „před svým závodem“.",
+      "official": true
+    },
+    "bite-mark": {
+      "description": "Když na svůj hlavní pohyb hodím 1 nebo 2, proměním se ve W.E.R.E.M.O.U.T.H., který vyřadí každého závodníka, kterého předběhne.",
+      "notes": "Mám speciální figurku: po proměně mě za ni vyměňte! Proměněný zůstávám až do konce závodu. Měním se ještě před pohybem, takže můžu začít hned vyřazovat."
+    },
+    "blunderdog": {
+      "description": "Když jsem na posledním místě, hod na svůj hlavní pohyb si ztrojnásobím. Když nejsem, je můj hlavní pohyb dozadu.",
+      "notes": "Pohyb dozadu si netrojnásobím. Když se pohyb obrátí dvakrát, jde se dopředu!"
+    },
+    "cheatah": {
+      "description": "Místo hodu na svůj hlavní pohyb tajně nastavím kostku na libovolné číslo. Když ho hráč po mé pravici uhodne, nepohnu se.",
+      "notes": "Pro spouštění schopností se to nepočítá jako hod."
+    },
+    "critic": {
+      "description": "Jednou za tah můžu donutit závodníky přede mnou, aby si hod na hlavní pohyb zopakovali.",
+      "notes": ""
+    },
+    "diva": {
+      "description": "Když jsem na začátku svého tahu na posledním místě, vyměním si políčko s vedoucím závodníkem. Jinak si ho vyměním se závodníkem na posledním místě.",
+      "notes": "Počítá se to jako warp. Vyměníme se naráz, takže s druhým závodníkem nikdy nesdílím políčko. Když je jich na prvním nebo posledním místě víc, vyberu si."
+    },
+    "doppelgangster": {
+      "description": "Závodník, který doběhne 1., je místo toho vyřazen. Já získám jeho schopnost.",
+      "notes": "Vyřazený závodník nedoběhl do cíle, takže nemá body a nespouští schopnosti jako Zloun. Nemůžu používat schopnosti, které fungují mimo samotný závod, například Re-Runnerovu. Krakenovu schopnost použít můžu, i když už ji využil. Když doběhnu první já, tak ano, jsem vyřazen."
+    },
+    "gloth": {
+      "description": "Mám -1 k hlavnímu pohybu. Když závod skončí a já nejsem za druhou zatáčkou, získám 3 body.",
+      "notes": "Stát přímo v druhé zatáčce je v pořádku. Body dostanu, i když závod zruší Spoilsport."
+    },
+    "hog-knight": {
+      "description": "Závod začínám na praseti, které svému jezdci dává +2 k hlavnímu pohybu. Když závodník zastaví na políčku s prasetem, vezme si ho.",
+      "notes": "Ano, mám dvě figurky. Prase se pro spouštění schopností nepočítá jako závodník, jen dává jezdci +2. I jezdce na praseti jde podrazit. Když mě zkopíruje Understudy, najděte mu za prase nějakou náhradu. A ano, pak může někdo jet na dvou prasatech. Moje schopnost platí „před závodem“, takže Doppelgängster prase nedostane."
+    },
+    "hopfrog": {
+      "description": "Když svůj tah skončím 1 políčko za jiným závodníkem, hraju ještě jeden tah.",
+      "notes": "Platí i políčko s více závodníky."
+    },
+    "hotel": {
+      "description": "Když závodník zastaví na mém políčku, zaplatí mi 1 bod. Když nemůže, je podražený.",
+      "notes": "Hosté si smí nechat rozměnit. Dokonce je to vítáno."
+    },
+    "icarus": {
+      "description": "Mám +3 k hlavnímu pohybu. Když na svůj hlavní pohyb hodím 6, jsem vyřazen.",
+      "notes": ""
+    },
+    "kingtripper": {
+      "description": "Na začátku svého tahu můžu podrazit vedoucího závodníka.",
+      "notes": "Když je jich víc, vyberu si."
+    },
+    "kraken": {
+      "description": "Jednou za závod můžu na začátku svého tahu warpnout všechny ostatní závodníky na své políčko a podrazit je.",
+      "notes": "Warpnou se naráz, takže se nespustí schopnosti spojené se společným zastavením na políčku."
+    },
+    "le-saboteur": {
+      "description": "Když jiný závodník hodí na svůj hlavní pohyb 3, pohne se místo toho dozadu.",
+      "notes": "Když se pohyb obrátí dvakrát, jde se dopředu! Když délku pohybu ještě něco mění, jde závodník dozadu o výsledný počet políček, ne jen o 3. Show-Off jde dozadu o celý součet, pokud kdykoliv padne 3. Když má Mr. Dice Guy mezi výsledky 3, jde dozadu, i když ji nepoužije. Když schopnost závodníka při hodu 3 dělá něco jiného než pohyb, moje se nespustí."
+    },
+    "magical-athlete": {
+      "description": "Podle hodu na můj hlavní pohyb:\n1: Pohnu se o 7.\n2: Závodník na posledním místě se warpne ke mně.\n3: Warpnu se k jinému závodníkovi a podrazím ho.\n4: Pohnu se o 4 a hraju ještě jeden tah.\n5: Vedoucí závodník se pohne o 5 dozadu.\n6: Pohnu se o 6 a podrazím každého, koho předběhnu.",
+      "notes": "2: Když je jich víc, warpnou se všichni naráz.\n3: Když je na políčku víc závodníků, podrazím všechny.\n5: Když je jich víc, jdou dozadu všichni."
+    },
+    "mole": {
+      "description": "Když do vzdálenosti 1 políčka ode mě nikdo není, můžu vynechat hod na svůj hlavní pohyb a pohnout se místo toho o 6.",
+      "notes": "Pořád se to počítá jako můj hlavní pohyb."
+    },
+    "mr-dice-guy": {
+      "description": "Na svůj hlavní pohyb hodím všemi šesti kostkami a vyberu si číslo, které padlo víckrát než jednou.",
+      "notes": "Kostky si půjčuju od ostatních a vždycky je vrátím! Když padne od každého čísla jedno… nepohnu se. Pro spouštění schopností se počítají všechny hozené kostky."
+    },
+    "mush": {
+      "description": "Když na svůj hlavní pohyb hodím 1 nebo 2, doberu si kartu závodníka a do konce závodu mám jeho schopnost.",
+      "notes": "Novou schopnost získám ještě před pohybem. Při dalších hodech 1 nebo 2 schopnosti přibývají. Nemůžu používat schopnosti, které fungují mimo samotný závod, například Re-Runnerovu. Kdo mě zkopíruje, moje nasbírané schopnosti nedostane. Když se moje schopnosti vylučují, třeba Mr. Dice Guy a Cheatah, vyberu si."
+    },
+    "nemesis": {
+      "description": "Když jiný závodník hází na svůj hlavní pohyb, můžu si hodit taky. Když hodím stejné číslo, pohnu se o tolik políček.",
+      "notes": "Nejdřív se pohne on, potom já."
+    },
+    "nepo-baby": {
+      "description": "Závod začínám v první zatáčce trati.",
+      "notes": ""
+    },
+    "null": {
+      "description": "Závodníci přede mnou mají -1 k hlavnímu pohybu a nemají žádné schopnosti.",
+      "notes": "Kdo mě během pohybu předběhne, ten postih -1 v tom pohybu nemá. Schopnost ale ztrácí okamžitě, takže mě W.E.R.E.M.O.U.T.H. nevyřadí. Schopnosti fungující mimo samotný závod, například Re-Runnerova, platí dál."
+    },
+    "overtaker": {
+      "description": "Mám +1 k hlavnímu pohybu za každého závodníka přede mnou.",
+      "notes": "Závodníci, kteří už jsou v cíli, se nepočítají."
+    },
+    "party-pooper": {
+      "description": "Každá šestka se musí přehodit. Když se to stane, pohnu se o 1.",
+      "notes": "Platí to pro všechny hody, nejen na hlavní pohyb."
+    },
+    "penguin": {
+      "description": "Kdykoliv mě nějaký závodník předběhne, jsem podražený. Když jsem podražený, hlavní pohyb nevynechám, ale hod na něj si zdvojnásobím.",
+      "notes": "Zvednu se až po svém hlavním pohybu."
+    },
+    "re-runner": {
+      "description": "Po svém prvním závodě běžím ve všech zbývajících závodech jako závodník navíc.",
+      "notes": "Od té chvíle závodíš se dvěma závodníky: se mnou a s kýmkoliv dalším. Jejich pořadí určím při odhalení karet a tah prvního vždy celý dokončím, než začne druhý."
+    },
+    "show-off": {
+      "description": "Po hodu na svůj hlavní pohyb můžu házet dál a každý výsledek k pohybu přičíst. Když hodím stejně nebo míň než předtím, nepohnu se.",
+      "notes": "Hlavní pohyb udělám jen jeden, až přestanu házet, ne po každém hodu."
+    },
+    "soulmate": {
+      "description": "Před svým závodem si vyberu libovolného soupeřova závodníka. Když svůj tah začínám do 5 políček od něj, warpnu se na jeho políčko.",
+      "notes": "Warpnout se můžu dopředu i dozadu."
+    },
+    "speed-demon": {
+      "description": "Mám +1 k hlavnímu pohybu za každý bod svého hráče. Když na začátku svého tahu vedu o 4 nebo víc políček, jsem vyřazen.",
+      "notes": ""
+    },
+    "spoilsport": {
+      "description": "Když jsou na začátku mého tahu všichni ostatní závodníci 5 nebo víc políček přede mnou, závod se ruší a já získám 3 body.",
+      "notes": "Za 1. ani 2. místo nikdo body nedostane, ledaže už je v cíli. Nepoužité žetony za 1. a 2. místo vraťte do krabice."
+    },
+    "stepdad": {
+      "description": "Závodník po mé levici má +2 k hlavnímu pohybu. Když doběhne 1., získám 3 body.",
+      "notes": "Když mi nevlastního potomka vyřadí, dostanu nového. Ve variantě s více závodníky bych měl být pokud možno nejvíc vlevo, abych pomáhal závodníkovi jiného hráče. Když doběhnu do cíle nebo jsem vyřazen, moje schopnost končí. Promiň, prcku."
+    },
+    "streaker": {
+      "description": "Když během svého hlavního pohybu předběhnu aspoň jednoho závodníka, získám 1 bod.",
+      "notes": "Dostanu 1 bod bez ohledu na to, kolik jich předběhnu. Hezký pokus."
+    },
+    "stunner": {
+      "description": "Ostatní závodníci do vzdálenosti 1 políčka ode mě mají při každém hodu výsledek 1.",
+      "notes": ""
+    },
+    "switcharoo": {
+      "description": "Když svůj tah skončím do vzdálenosti 1 políčka od jiného závodníka, můžu prohodit, kdo koho ovládá: jeho hráč si vezme moji kartu a já jeho.",
+      "notes": "Hráči si karty opravdu vymění, každý teď má jiného závodníka. Figurky samozřejmě zůstávají na svých místech. Když je v dosahu víc závodníků, vyberu si. Když se prohodím s Mushem, dostanu i jeho nasbírané schopnosti."
+    },
+    "tail": {
+      "description": "Na začátku svého tahu se můžu warpnout na políčko hned za nejbližším závodníkem přede mnou.",
+      "notes": "Po warpu mám normálně svůj hlavní pohyb."
+    },
+    "the-hose": {
+      "description": "Na konci svého tahu hodím kostkou a podrazím každého závodníka, který je do tolika políček přede mnou.",
+      "notes": ""
+    },
+    "understudy": {
+      "description": "Před svým závodem zkopíruju schopnost soupeřova závodníka.",
+      "notes": "Kopíruju jen závodníky z tohoto závodu. Můžu zkopírovat i jiného závodníka svého hráče. Nemůžu používat schopnosti, které fungují po závodě, například Re-Runnerovu, ale můžu používat ty před závodem, například Vejcounovu. Když zkopíruju Hog Knighta, najděte poblíž něco, co poslouží jako prase."
+    },
+    "twist-alchemy-lab": {
+      "description": "Postavte W.E.R.E.M.O.U.T.H. na start. Po každém tahu hoďte na jeho pohyb. Každý závodník, kterého předběhne, je vyřazen.",
+      "notes": "Když někdo závodí za Bite Marka, závodí dál jako W.E.R.E.M.O.U.T.H., ale vrátí se na start a bude se pohybovat častěji. W.E.R.E.M.O.U.T.H. může proběhnout cílem, ale neumístí se a nezíská body (pokud ho neovládá hráč s Bite Markem)."
+    },
+    "twist-bonkbug": {
+      "description": "Když závodník zastaví na jednom z posledních 2 políček, pohne se o 5 dozadu.",
+      "notes": ""
+    },
+    "twist-conveyor-belt": {
+      "description": "Warpněte všechny závodníky na první políčko za startem. Všichni mají +3 k hlavnímu pohybu.",
+      "notes": ""
+    },
+    "twist-curse-wands": {
+      "description": "Každý hráč po svém tahu hodí kostkou. Přeskočte tolik hráčů v pořadí.",
+      "notes": "Hráči a závodníci, kteří jsou v cíli nebo vyřazení, se při přeskakování pořád počítají a pořád házejí. Když mají hráči víc závodníků, hází se samozřejmě za každého."
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Doberte si 2 karty Twist a obě postupně proveďte.",
+      "notes": ""
+    },
+    "twist-mirror-world": {
+      "description": "Obraťte směr závodu.",
+      "notes": "Když je v tu chvíli na startu víc závodníků, o pořadí v cíli rozhoduje pořadí tahů: vyhrává ten, kdo je na řadě nejdřív!"
+    },
+    "twist-scrying-pool": {
+      "description": "Každý závodník, který by se při hlavním pohybu pohnul o 6 nebo víc políček, je místo toho vyřazen.",
+      "notes": ""
+    },
+    "twist-pinata": {
+      "description": "Na každé prázdné políčko za první zatáčkou položte bodový žeton. Když závodník na takovém políčku zastaví, žeton si vezme.",
+      "notes": ""
+    },
+    "twist-randomness": {
+      "description": "Všichni hráči hodí kostkou: tohle číslo teď platí pro každý jejich hod až do konce závodu.",
+      "notes": "Twisty jsou technicky schopností trati, takže platí dřív než schopnosti závodníků. Například Stunner by výsledek pořád změnil na 1."
+    },
+    "twist-roast-chicken": {
+      "description": "Závodník na posledním místě se pohne o 7.",
+      "notes": "Když je na posledním místě víc závodníků, pohnou se všichni. A to naráz, pokud na tom záleží."
+    },
+    "twist-season-finale": {
+      "description": "Závodníci na 1. a 2. místě si to rozdají jeden na jednoho o obě trofeje. Startují z druhé zatáčky a začíná ten z 1. místa.",
+      "notes": "Počítá se to jako nový závod, jen kratší, takže schopnosti jako Nepo Baby se znovu spustí. Body, které ostatní závodníci získali jinak než za 1. a 2. místo, jim zůstávají."
+    },
+    "twist-swap-meet": {
+      "description": "Každý hráč si dobere nového závodníka a může ho vyměnit za toho současného.",
+      "notes": "Všichni se rozhodují naráz. Nový závodník začíná na políčku toho původního. Schopnosti ze začátku závodu se nespustí, ty z konce závodu ale můžou!"
+    },
+    "twist-time-imp": {
+      "description": "Závodník, který tohle spustil, je vyřazen, ale v příštím závodě běží jako závodník navíc svého hráče.",
+      "notes": "Pokud to spustil Mush, začíná se všemi schopnostmi, které měl v okamžiku vyřazení."
+    }
+  }
+}

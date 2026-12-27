@@ -2,7 +2,7 @@
   "language": "fi",
   "direction": "ltr",
   "ui": {
-    "title": "Maaginen urheilija",
+    "title": "Magical Athlete",
     "heading": "Löydä korttisi",
     "language": "Kieli",
     "searchLabel": "Hae korttien nimiä ja kykyjä",
@@ -14,7 +14,7 @@
     "filteredCount": "Kortteja: {count}/{total}",
     "viewCard": "Näytä kortti {name}",
     "cardImage": "Kortti {name}",
-    "notes": "Sääntöhuomio",
+    "notes": "Sääntötarkennus",
     "emptyTitle": "Tämä kortti piilottelee!",
     "emptyDescription": "Kokeile toista nimeä tai hakusanaa.",
     "resetSearch": "Näytä kaikki kortit",
@@ -22,7 +22,22 @@
     "loadError": "Kortteja ei voitu ladata. Yritä uudelleen.",
     "retry": "Yritä uudelleen",
     "footerContribute": "Haluatko lisätä kielen, ehdottaa muutosta tai ilmoittaa ongelmasta?",
-    "footerGitHub": "Tutustu projektiin GitHubissa"
+    "footerGitHub": "Tutustu projektiin GitHubissa",
+    "editionLabel": "Valitse peli",
+    "editionFirst": "Magical Athlete",
+    "editionSecond": "Second Wind",
+    "editionBoth": "Molemmat pelit",
+    "typeLabel": "Korttityyppi",
+    "typeAll": "Kaikki kortit",
+    "typeRacers": "Kilpailijat",
+    "typeTwists": "Twist-kortit",
+    "twist": "Twist",
+    "searchBoth": "Hae molemmista peleistä",
+    "secondInfoTitle": "Uutta Second Windin radoilla",
+    "secondInfoTwist": "Twist: kun ensimmäinen kilpailija ohittaa radan twistin, nostakaa twist-kortti ja toteuttakaa se. Kortteja nostetaan vain yksi kisaa kohti, ellei kortti toisin määrää.",
+    "secondInfoWhirl": "Whirl: kun kilpailija pysähtyy pyörteen ruutuun, hän teleporttaa sen toiseen päähän, eteen- tai taaksepäin.",
+    "official": "Virallinen kortin teksti",
+    "unofficial": "Epävirallinen käännös"
   },
   "cards": {
     "alchemist": {
@@ -30,11 +45,11 @@
       "notes": ""
     },
     "baba-yaga": {
-      "description": "Jokainen kilpailija, joka pysähtyy ruutuuni tai jonka ruutuun minä pysähdyn, kompastuu.",
-      "notes": "Jos olen samassa ruudussa Duelistin kanssa, voimme otella, mutta Duelist kompastuu silti. Hypnotist voi teleportata minut omaan ruutuunsa, mutta kompastuu itsekin."
+      "description": "Jokainen kilpailija, joka pysähtyy ruutuuni tai jonka ruutuun minä pysähdyn, kaatuu.",
+      "notes": "Jos olen samassa ruudussa Duelistin kanssa, voimme otella, mutta Duelist kaatuu silti. Hypnotist voi teleportata minut omaan ruutuunsa, mutta kaatuu itsekin."
     },
     "banana": {
-      "description": "Jokainen minut ohittava kilpailija kompastuu.",
+      "description": "Jokainen minut ohittava kilpailija kaatuu.",
       "notes": ""
     },
     "blimp": {
@@ -67,7 +82,7 @@
     },
     "egg": {
       "description": "Ennen kilpailuani nostan pakasta 3 uutta kilpailijakorttia ja valitsen yhden. Minulla on sen kyvyt.",
-      "notes": "Käytän edelleen omaa pelimerkkiäni. Saan myös valitun kilpailijan ”ennen kilpailuani” käytettävät kyvyt."
+      "notes": "Käytän edelleen omaa nappulaani. Saan myös valitun kilpailijan ”ennen kilpailuani” käytettävät kyvyt."
     },
     "flip-flop": {
       "description": "Voin jättää pääliikkeeni nopan heittämättä ja vaihtaa sen sijaan paikkaa toisen kilpailijan kanssa.",
@@ -87,11 +102,11 @@
     },
     "heckler": {
       "description": "Kun kilpailija päättää vuoronsa aloitusruutuunsa tai enintään 1 ruudun päähän siitä, liikun 2 ruutua.",
-      "notes": "Kykyni toimii myös kilpailijoihin, jotka käyttävät vuoronsa kompastumisesta toipumiseen."
+      "notes": "Kykyni toimii myös kilpailijoihin, jotka käyttävät vuoronsa kaatumisesta toipumiseen."
     },
     "huge-baby": {
       "description": "Kukaan ei saa olla ruudussani, paitsi lähtöruudussa. Aina kun niin tapahtuisi, kilpailija asetetaan sen sijaan ruutuun takanani.",
-      "notes": "Kilpailijan asettaminen taakseni ei ole liike; hänen katsotaan pysähtyneen siihen. Jos pysähdyn Bananan ruutuun ja asetan Bananan taakseni, se lasketaan Bananan ohittamiseksi, joten kompastun."
+      "notes": "Kilpailijan asettaminen taakseni ei ole liike; hänen katsotaan pysähtyneen siihen. Jos pysähdyn Bananan ruutuun ja asetan Bananan taakseni, se lasketaan Bananan ohittamiseksi, joten kaadun."
     },
     "hypnotist": {
       "description": "Vuoroni alussa voin teleportata kilpailijan omaan ruutuuni.",
@@ -134,7 +149,7 @@
       "notes": "Jos Huge Baby tulee ruutuuni tämän kyvyn avulla, kaikki ruudussa olevat asetetaan 1 ruudun päähän Huge Babyn taakse."
     },
     "rocket-scientist": {
-      "description": "Voin kaksinkertaistaa pääliikkeeni nopan tuloksen. Jos teen niin, kompastun.",
+      "description": "Voin kaksinkertaistaa pääliikkeeni nopan tuloksen. Jos teen niin, kaadun.",
       "notes": "Heitän ensin noppaa ja päätän vasta sitten, käytänkö kykyäni."
     },
     "romantic": {
@@ -167,7 +182,203 @@
     },
     "twin": {
       "description": "Ennen kilpailuani voin valita kilpailijan, joka voitti jonkin aiemman kilpailun, ja kilpailla hänen kyvyillään.",
-      "notes": "Käytän edelleen omaa pelimerkkiäni. Saan myös valitun kilpailijan ”ennen kilpailuani” käytettävät kyvyt."
+      "notes": "Käytän edelleen omaa nappulaani. Saan myös valitun kilpailijan ”ennen kilpailuani” käytettävät kyvyt."
+    },
+    "bite-mark": {
+      "description": "Kun heitän pääliikkeelleni 1:n tai 2:n, muutun W.E.R.E.M.O.U.T.H.:ksi, joka pudottaa kisasta jokaisen ohittamansa kilpailijan.",
+      "notes": "Minulla on tätä varten oma nappula, joten vaihda se tilalleni, kun muutun! Pysyn muuttuneena koko loppukisan. Muutun ennen liikettäni, joten voin alkaa pudottaa kilpailijoita heti."
+    },
+    "blunderdog": {
+      "description": "Kun olen viimeisenä, kolminkertaistan pääliikkeeni heiton. Muulloin teen pääliikkeeni taaksepäin.",
+      "notes": "En kolminkertaista taaksepäin kulkevaa liikettä. Jos liikkeen suunta kääntyy kahdesti, se kulkee taas eteenpäin!"
+    },
+    "cheatah": {
+      "description": "Sen sijaan että heittäisin noppaa pääliikkeelleni, asetan nopan salaa haluamaani lukuun. Jos oikealla puolellani istuva pelaaja arvaa luvun, en liiku.",
+      "notes": "Tätä ei lasketa heitoksi kykyjen aktivoitumisen kannalta."
+    },
+    "critic": {
+      "description": "Voin kerran vuorossa pakottaa edelläni olevat kilpailijat heittämään pääliikkeensä uudelleen.",
+      "notes": ""
+    },
+    "diva": {
+      "description": "Jos olen vuoroni alussa viimeisenä, vaihdan paikkaa johtavan kilpailijan kanssa. Muuten vaihdan paikkaa viimeisenä olevan kanssa.",
+      "notes": "Tämä on teleporttaus. Vaihdamme paikkaa yhtä aikaa, joten emme ole missään vaiheessa samassa ruudussa. Jos johto- tai viimeinen sija on jaettu, minä valitsen."
+    },
+    "doppelgangster": {
+      "description": "Ensimmäisenä maaliin tuleva kilpailija putoaakin kisasta, ja minä saan hänen kykynsä.",
+      "notes": "Pudotettu kilpailija ei pääse maaliin, joten hän ei saa pisteitä eikä aktivoi esimerkiksi Mastermindin kykyä. En voi käyttää kisan ulkopuolella toimivia kykyjä, kuten Re-Runnerin. Krakenin kykyä voin käyttää, vaikka hän olisi jo käyttänyt sen. Jos tulen itse ensimmäisenä maaliin, putoan tosiaan kisasta."
+    },
+    "gloth": {
+      "description": "Pääliikkeeni saa −1. Kun kisa päättyy, saan 3 pistettä, jos en ole ohittanut toista mutkaa.",
+      "notes": "Toisessa mutkassa oleminen käy. Saan pisteet myös, jos Spoilsport keskeyttää kisan."
+    },
+    "hog-knight": {
+      "description": "Aloitan kisan porsaan selässä. Porsas antaa ratsastajansa pääliikkeelle +2. Kun kilpailija pysähtyy porsaan ruutuun, hän saa porsaan.",
+      "notes": "Kyllä, minulla on kaksi nappulaa. Porsas ei ole kilpailija eikä aktivoi kykyjä, se vain antaa ratsastajalleen +2. Porsaan selässäkin voi kaatua. Jos Understudy kopioi minut, etsikää hänelle sopiva porsas, ja kyllä, silloin joku voi ratsastaa kahdella porsaalla. Kykyni toimii ”ennen kisaa”, joten Doppelgängster ei saa porsasta."
+    },
+    "hopfrog": {
+      "description": "Kun päätän vuoroni 1 ruudun päähän kilpailijan taakse, saan ylimääräisen vuoron.",
+      "notes": "Myös ruutu, jossa on useita kilpailijoita, kelpaa."
+    },
+    "hotel": {
+      "description": "Kun kilpailija pysähtyy ruutuuni, hän maksaa minulle 1 pisteen. Jos hän ei pysty, hän kaatuu.",
+      "notes": "Vieraani saavat mieluusti vaihtaa rahaa."
+    },
+    "icarus": {
+      "description": "Pääliikkeeni saa +3. Jos heitän pääliikkeelleni 6:n, putoan kisasta.",
+      "notes": ""
+    },
+    "kingtripper": {
+      "description": "Vuoroni alussa voin kaataa johtavan kilpailijan.",
+      "notes": "Jos johtopaikka on jaettu, minä valitsen."
+    },
+    "kraken": {
+      "description": "Kerran kisassa, vuoroni alussa, voin teleportata kaikki muut kilpailijat ruutuuni ja kaataa heidät.",
+      "notes": "Kaikki teleporttaavat yhtä aikaa, joten samaan ruutuun pysähtymiseen liittyvät kyvyt eivät aktivoidu."
+    },
+    "le-saboteur": {
+      "description": "Kun muu kilpailija heittää pääliikkeelleen 3:n, hän liikkuukin taaksepäin.",
+      "notes": "Jos liikkeen suunta kääntyy kahdesti, se kulkee taas eteenpäin! Jos jokin muu muuttaa liikkeen pituutta, kilpailija liikkuu taaksepäin sen verran, ei vain 3 ruutua. Show-Off liikkuu taaksepäin koko summansa, jos yksikin heitoista on 3. Jos Mr. Dice Guyn heitoissa on 3, hän liikkuu taaksepäin, vaikkei käyttäisi sitä. Jos kilpailijan kyky tekee 3:lla jotain muuta kuin liikkeen, kykyni ei aktivoidu."
+    },
+    "magical-athlete": {
+      "description": "Kun heitän pääliikkeelleni:\n1: Liikun 7 ruutua.\n2: Viimeisenä oleva kilpailija teleporttaa luokseni.\n3: Teleporttaan toisen kilpailijan luo ja kaadan hänet.\n4: Liikun 4 ruutua ja saan ylimääräisen vuoron.\n5: Johtava kilpailija liikkuu 5 ruutua taaksepäin.\n6: Liikun 6 ruutua ja kaadan ohittamani kilpailijat.",
+      "notes": "2: Jos viimeinen sija on jaettu, kaikki tulevat yhtä aikaa.\n3: Jos ruudussa on useita kilpailijoita, kaikki kaatuvat.\n5: Jos johtopaikka on jaettu, kaikki johtajat liikkuvat."
+    },
+    "mole": {
+      "description": "Jos kukaan muu ei ole 1 ruudun päässä minusta tai lähempänä, voin jättää pääliikkeeni nopan heittämättä ja liikkua sen sijaan 6 ruutua.",
+      "notes": "Tämä lasketaan silti pääliikkeekseni."
+    },
+    "mr-dice-guy": {
+      "description": "Heitän pääliikkeelleni kaikki kuusi noppaa ja valitsen luvun, joka tuli useammin kuin kerran.",
+      "notes": "Lainaan nopat muilta pelaajilta ja palautan ne aina! Jos saan yhden jokaista lukua… en liiku. Kaikki nopat lasketaan heitetyiksi kykyjen aktivoitumisen kannalta."
+    },
+    "mush": {
+      "description": "Kun heitän pääliikkeelleni 1:n tai 2:n, nostan kilpailijakortin ja saan sen kyvyn loppukisan ajaksi.",
+      "notes": "Saan uuden kyvyn ennen kuin liikun. Kykyjä kertyy lisää, jos heitän 1:n tai 2:n useita kertoja. En voi käyttää kisan ulkopuolella toimivia kykyjä, kuten Re-Runnerin. Minut kopioiva ei saa keräämiäni kykyjä. Jos kykyni ovat ristiriidassa, kuten Mr. Dice Guyn ja Cheatahin, minä valitsen."
+    },
+    "nemesis": {
+      "description": "Kun muu kilpailija heittää noppaa pääliikkeelleen, minäkin saan heittää. Jos saan saman luvun, liikun sen verran.",
+      "notes": "Hän liikkuu ensin, sitten minä."
+    },
+    "nepo-baby": {
+      "description": "Aloitan kisan radan ensimmäisestä mutkasta.",
+      "notes": ""
+    },
+    "null": {
+      "description": "Edelläni olevien kilpailijoiden pääliike saa −1, eikä heillä ole kykyjä.",
+      "notes": "Minut ohittava ei saa −1:tä vielä sillä liikkeellä, mutta menettää kykynsä heti. W.E.R.E.M.O.U.T.H. ei siis voi pudottaa minua. Kisan ulkopuolella toimivat kyvyt, kuten Re-Runnerin, toimivat yhä."
+    },
+    "overtaker": {
+      "description": "Pääliikkeeni saa +1 jokaisesta edelläni olevasta kilpailijasta.",
+      "notes": "Maaliin päässeitä ei lasketa."
+    },
+    "party-pooper": {
+      "description": "Kaikki kuutoset on heitettävä uudelleen. Aina kun niin käy, liikun 1 ruudun.",
+      "notes": "Koskee kaikkia heittoja, ei vain pääliikkeitä."
+    },
+    "penguin": {
+      "description": "Aina kun kilpailija ohittaa minut, kaadun. Kaatuneena en jätä pääliikettäni väliin, vaan tuplaan sen heiton.",
+      "notes": "Nousen pystyyn pääliikkeeni jälkeen."
+    },
+    "re-runner": {
+      "description": "Ensimmäisen kisani jälkeen juoksen ylimääräisenä kilpailijana kaikissa jäljellä olevissa kisoissa.",
+      "notes": "Sen jälkeen sinulla on kisoissa kaksi kilpailijaa: minä ja toinen valitsemasi. Päätä järjestys, kun paljastat kilpailijasi, ja pelaa aina toisen vuoro loppuun ennen toista."
+    },
+    "show-off": {
+      "description": "Kun olen heittänyt pääliikkeelleni, saan jatkaa heittämistä ja laskea luvut yhteen. Jos heitän saman luvun tai pienemmän kuin edellisellä kerralla, en liiku lainkaan.",
+      "notes": "Teen yhden pääliikkeen, kun lopetan heittämisen, en jokaisen heiton jälkeen."
+    },
+    "soulmate": {
+      "description": "Ennen kisaani valitsen yhden vastustajan kilpailijan. Kun aloitan vuoroni enintään 5 ruudun päässä hänestä, teleporttaan hänen ruutuunsa.",
+      "notes": "Voin teleportata eteen- tai taaksepäin."
+    },
+    "speed-demon": {
+      "description": "Pääliikkeeni saa +1 jokaisesta pisteestä, joka sinulla on. Jos johdan vuoroni alussa vähintään 4 ruudulla, putoan kisasta.",
+      "notes": ""
+    },
+    "spoilsport": {
+      "description": "Jos kaikki muut kilpailijat ovat vuoroni alussa vähintään 5 ruutua edelläni, kisa keskeytetään ja saan 3 pistettä.",
+      "notes": "Kukaan ei saa pisteitä ensimmäisestä tai toisesta sijasta, paitsi jo maaliin päässeet, jotka pitävät omansa. Palauttakaa jakamatta jääneet sijoitusmerkit laatikkoon."
+    },
+    "stepdad": {
+      "description": "Vasemmalla puolellani oleva kilpailija saa +2 pääliikkeeseensä. Jos hän tulee maaliin ensimmäisenä, saan 3 pistettä.",
+      "notes": "Jos lapsipuoleni putoaa kisasta, saan uuden. Jos pelaajilla on useita kilpailijoita, minun pitäisi olla vasemmanpuoleisin (jos mahdollista), jotta autan toisen pelaajan kilpailijaa. Kun pääsen maaliin tai putoan, kykyni lakkaa. Sori, muksu."
+    },
+    "streaker": {
+      "description": "Kun ohitan yhden tai useamman kilpailijan pääliikkeelläni, saan 1 pisteen.",
+      "notes": "Saan vain 1 pisteen, ohitin sitten kuinka monta tahansa. Hyvä yritys."
+    },
+    "stunner": {
+      "description": "Muut kilpailijat, jotka ovat enintään 1 ruudun päässä minusta, heittävät aina 1:n.",
+      "notes": ""
+    },
+    "switcharoo": {
+      "description": "Kun päätän vuoroni enintään 1 ruudun päähän toisesta kilpailijasta, voin vaihtaa kortteja: hänen pelaajansa saa minun korttini ja minä hänen.",
+      "notes": "Pelaajat vaihtavat kilpailijakortit kokonaan, joten teillä on nyt eri kilpailijat! Nappulat pysyvät tietenkin paikoillaan. Jos vaihtoehtoja on useita, minä valitsen. Jos vaihdan Mushin kanssa, saan myös hänen kykynsä."
+    },
+    "tail": {
+      "description": "Vuoroni alussa voin teleportata lähimmän edelläni olevan kilpailijan takana olevaan ruutuun.",
+      "notes": "Teen silti pääliikkeeni teleporttauksen jälkeen."
+    },
+    "the-hose": {
+      "description": "Vuoroni lopussa heitän noppaa ja kaadan kaikki kilpailijat, jotka ovat enintään niin monta ruutua edelläni.",
+      "notes": ""
+    },
+    "understudy": {
+      "description": "Ennen kisaani kopioin yhden vastustajan kilpailijan kyvyn.",
+      "notes": "Kopioin vain tämän kisan kilpailijoita, myös toista omaa kilpailijaasi. En voi käyttää kisan jälkeen toimivia kykyjä, kuten Re-Runnerin, mutta ennen kisaa toimivia, kuten Eggin, voin. Jos kopioin Hog Knightin, etsi läheltä jotain porsaaksi kelpaavaa."
+    },
+    "twist-alchemy-lab": {
+      "description": "Laittakaa W.E.R.E.M.O.U.T.H. lähtöruutuun. Heittäkää sen liike jokaisen vuoron jälkeen. Jokainen sen ohittama kilpailija putoaa kisasta.",
+      "notes": "Jos joku juoksee Bite Markilla, hän on yhä W.E.R.E.M.O.U.T.H., mutta palaa lähtöön ja liikkuu useammin. W.E.R.E.M.O.U.T.H. voi ylittää maaliviivan, mutta ei saa sijoitusta eikä pisteitä (paitsi jos se on Bite Markin pelaajan ohjaama)."
+    },
+    "twist-bonkbug": {
+      "description": "Kun kilpailija pysähtyy jompaankumpaan radan 2 viimeisestä ruudusta, hän liikkuu 5 ruutua taaksepäin.",
+      "notes": ""
+    },
+    "twist-conveyor-belt": {
+      "description": "Teleportatkaa kaikki kilpailijat ensimmäiseen ruutuun lähdön jälkeen. Kaikkien pääliike saa +3.",
+      "notes": ""
+    },
+    "twist-curse-wands": {
+      "description": "Jokainen pelaaja heittää vuoronsa jälkeen noppaa. Vuorojärjestyksessä hypätään niin monen pelaajan yli.",
+      "notes": "Maaliin päässeet ja pudonneet lasketaan yhä mukaan ja heittävät yhä. Jos pelaajilla on useita kilpailijoita, heittäkää tietenkin jokaisen puolesta."
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Nostakaa 2 twist-korttia ja toteuttakaa molemmat järjestyksessä.",
+      "notes": ""
+    },
+    "twist-mirror-world": {
+      "description": "Kisan suunta kääntyy.",
+      "notes": "Jos lähtöruudussa on silloin useita kilpailijoita, vuorojärjestys ratkaisee maaliintulojärjestyksen: lähinnä vuorossa oleva voittaa!"
+    },
+    "twist-scrying-pool": {
+      "description": "Kilpailija, joka liikkuisi pääliikkeellään vähintään 6 ruutua, putoaakin kisasta.",
+      "notes": ""
+    },
+    "twist-pinata": {
+      "description": "Laittakaa pistemerkki jokaiseen tyhjään ruutuun ensimmäisen mutkan jälkeen. Kun kilpailija pysähtyy ruutuun, jossa on merkki, hän saa sen.",
+      "notes": ""
+    },
+    "twist-randomness": {
+      "description": "Kaikki pelaajat heittävät noppaansa: se luku on kaikkien heittojenne tulos loppukisan ajan.",
+      "notes": "Twistit ovat periaatteessa radan kykyjä, joten ne toimivat ennen kilpailijoiden kykyjä. Esimerkiksi Stunner muuttaa siis luvun yhä 1:ksi."
+    },
+    "twist-roast-chicken": {
+      "description": "Viimeisenä oleva kilpailija liikkuu 7 ruutua eteenpäin.",
+      "notes": "Jos viimeinen sija on jaettu, kaikki viimeiset liikkuvat yhtä aikaa."
+    },
+    "twist-season-finale": {
+      "description": "Ensimmäiseksi ja toiseksi tulleet kilpailevat kaksin molemmista palkinnoista. He lähtevät toisesta mutkasta, ja ykköseksi tullut aloittaa.",
+      "notes": "Tämä on uusi kisa, vain lyhyempi, joten esimerkiksi Nepo Babyn kyky toimii taas. Muut kilpailijat pitävät pisteet, jotka he ovat saaneet muuten kuin ensimmäisestä tai toisesta sijasta."
+    },
+    "twist-swap-meet": {
+      "description": "Kaikki pelaajat nostavat uuden kilpailijan ja voivat vaihtaa nykyisen siihen.",
+      "notes": "Kaikki päättävät yhtä aikaa. Uusi kilpailija aloittaa samasta ruudusta, jossa vanha oli. Kisan alussa toimivat kyvyt eivät aktivoidu, mutta kisan lopussa toimivat voivat!"
+    },
+    "twist-time-imp": {
+      "description": "Kortin laukaissut kilpailija putoaa kisasta, mutta osallistuu seuraavaan kisaan pelaajansa ylimääräisenä kilpailijana.",
+      "notes": "Jos kilpailija oli Mush, hän aloittaa kaikilla kyvyillä, jotka hänellä oli pudotessaan."
     }
   }
 }

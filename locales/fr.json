@@ -2,7 +2,7 @@
   "language": "fr",
   "direction": "ltr",
   "ui": {
-    "title": "Athlète magique",
+    "title": "Athlètes de Compète",
     "heading": "Trouve ta carte",
     "language": "Langue",
     "searchLabel": "Rechercher un nom de carte ou une capacité",
@@ -22,152 +22,471 @@
     "loadError": "Impossible de charger les cartes. Réessaie.",
     "retry": "Réessayer",
     "footerContribute": "Tu veux ajouter une langue, proposer une modification ou signaler un problème ?",
-    "footerGitHub": "Retrouve le projet sur GitHub"
+    "footerGitHub": "Retrouve le projet sur GitHub",
+    "editionLabel": "Choisir un jeu",
+    "editionFirst": "Athlètes de Compète",
+    "editionSecond": "Second Wind",
+    "editionBoth": "Les deux jeux",
+    "typeLabel": "Type de carte",
+    "typeAll": "Toutes les cartes",
+    "typeRacers": "Athlètes",
+    "typeTwists": "Cartes Twist",
+    "twist": "Twist",
+    "searchBoth": "Chercher dans les deux jeux",
+    "secondInfoTitle": "Nouveautés des pistes de Second Wind",
+    "secondInfoTwist": "Twist : lorsque le premier athlète franchit le twist, piochez une carte Twist et appliquez-la. Une seule carte est piochée par course, sauf indication contraire.",
+    "secondInfoWhirl": "Whirl : un athlète qui s’arrête sur une case avec un tourbillon se téléporte à l’autre extrémité, vers l’avant ou vers l’arrière.",
+    "official": "Texte officiel de la carte",
+    "unofficial": "Traduction non officielle"
   },
   "cards": {
     "alchemist": {
-      "description": "Quand j’obtiens un 1 ou un 2 pour mon déplacement principal, je peux me déplacer de 4 cases à la place.",
-      "notes": ""
+      "name": "Alchimiste",
+      "power": "DÉ PHILOSOPHAL",
+      "description": "Lorsque j’obtiens un 1 ou un 2 pour mon déplacement principal, je peux me déplacer de 4 cases à la place.",
+      "notes": "Le résultat obtenu reste le chiffre inscrit sur le dé : si j’obtiens un 1, j’active les pouvoirs des autres athlètes qui se déclenchent sur un 1.",
+      "official": true
     },
     "baba-yaga": {
-      "description": "Tout participant qui s’arrête sur ma case, ou sur la case duquel je m’arrête, trébuche.",
-      "notes": "Si je partage une case avec Duelist, nous pouvons faire un duel, mais Duelist trébuche quand même. Hypnotist peut me téléporter sur sa case, mais trébuche également."
+      "name": "Baba Yaga",
+      "power": "CROCHE-PATTE",
+      "description": "Je fais trébucher tout athlète qui s’arrête sur ma case, ou déjà présent sur la case où je m’arrête.",
+      "notes": "Si je partage une case avec le Duelliste, nous pouvons nous affronter, mais le Duelliste trébuche quand même. L’Hypnotiseur peut me jeter un sort, mais il trébuche malgré tout.",
+      "official": true
     },
     "banana": {
-      "description": "Je fais trébucher tout participant qui me dépasse.",
-      "notes": ""
+      "name": "Banane",
+      "power": "GLISSADE",
+      "description": "Je fais trébucher tout athlète qui me dépasse.",
+      "notes": "On considère qu’un athlète me dépasse s’il commence son déplacement derrière moi et termine ce même déplacement devant moi. Les athlètes qui commencent leur déplacement sur ma case ne me dépassent donc pas.",
+      "official": true
     },
     "blimp": {
-      "description": "Si je commence mon tour avant le deuxième virage de la piste, mon déplacement principal gagne +3. Sur ce virage ou après, il reçoit −1.",
-      "notes": ""
+      "name": "Dirigeable",
+      "power": "GONFLÉ",
+      "description": "Lorsque je commence mon tour avant le deuxième virage de la piste, je gagne un effet « +3 » pour mon déplacement principal. Dans ce virage, ou après, je subis un effet « -1 ».",
+      "notes": "",
+      "official": true
     },
     "centaur": {
-      "description": "Quand je dépasse un participant, il recule de 2 cases.",
-      "notes": "Un participant ne peut pas être repoussé au-delà de la case Départ."
+      "name": "Centaure",
+      "power": "RUADE",
+      "description": "Lorsque je dépasse un athlète, il recule de 2 cases.",
+      "notes": "Un athlète ne peut pas être renvoyé plus loin que la case Départ.",
+      "official": true
     },
     "cheerleader": {
-      "description": "Au début de mon tour, je peux faire avancer de 2 cases tous les participants à la dernière place. Si je le fais, j’avance de 1 case.",
-      "notes": "Si plusieurs participants sont derniers à égalité, ils avancent tous, mais je n’avance que de 1 case. Si je m’encourage moi-même, ce sont deux déplacements distincts : 2 cases, puis 1 case."
+      "name": "Pompon",
+      "power": "ALLEZ, ALLEZ !",
+      "description": "Au début de mon tour, je peux faire avancer de 2 cases le ou les athlètes en dernière position. Si je le fais, j’avance de 1 case.",
+      "notes": "S’il y a plusieurs athlètes en dernière position, ils bénéficient tous de mon pouvoir (si je l’utilise). Je ne me déplace que de 1 case, quel que soit le nombre d’athlètes en dernière position. Si je bénéficie moi-même de mon pouvoir, il s’agit de 2 déplacements distincts : je me déplace de 2 cases, puis de 1 case.",
+      "official": true
     },
     "coach": {
-      "description": "Le déplacement principal de tous les participants sur ma case, moi compris, gagne +1.",
-      "notes": "Je profite aussi de ma propre capacité."
+      "name": "Coach",
+      "power": "PLUS VITE !",
+      "description": "Tous les athlètes sur ma case, moi compris, gagnent un effet « +1 » pour leur déplacement principal.",
+      "notes": "Je bénéficie aussi de mon propre pouvoir !",
+      "official": true
     },
     "copy-cat": {
-      "description": "J’ai la capacité du participant actuellement en tête. En cas d’égalité, j’en choisis un.",
-      "notes": "J’ai toujours la capacité du participant actuellement en tête, même en dehors de mon tour. En cas de contradiction, sa capacité d’origine est prioritaire. Je ne copie jamais les capacités « avant ma course ». Si plusieurs participants sont en tête, je ne peux pas changer de capacité au milieu d’une action."
+      "name": "Imichateur",
+      "power": "EN DOUBLETTE",
+      "description": "Je copie le pouvoir de l’athlète actuellement en tête. En cas d’égalité, je choisis.",
+      "notes": "Je conserve en permanence le pouvoir de l’athlète en tête, pas uniquement pendant mon tour. En cas de contradiction entre moi et l’athlète que j’imite, par exemple avec Gros Bébé, c’est son pouvoir qui prévaut. Je n’imite jamais les pouvoirs « avant la course ».",
+      "official": true
     },
     "dicemonger": {
-      "description": "Chacun peut relancer une fois par tour son dé de déplacement principal. Quand un autre participant le fait, j’avance de 1 case.",
-      "notes": "Quand quelqu’un d’autre relance son dé, je me déplace avant lui."
+      "name": "Marchand Déambulant",
+      "power": "DERNIÈRE DÉ-MARQUE",
+      "description": "Chaque athlète peut relancer le dé pour son déplacement principal une fois par tour. Lorsqu’un autre athlète le fait, j’avance de 1 case.",
+      "notes": "Si un autre joueur relance son dé, je me déplace avant lui.",
+      "official": true
     },
     "duelist": {
-      "description": "Dès qu’un participant partage ma case, je peux crier « DUEL ! ». Nous lançons chacun notre dé ; le résultat le plus élevé avance de 2 cases. Je gagne les égalités.",
-      "notes": "Je peux faire plusieurs duels par tour, même en dehors de mon tour, tant que nous partageons une case. Je ne peux pas interrompre une action en cours, par exemple entre un lancer de dé et un déplacement."
+      "name": "Duelliste",
+      "power": "EN GARDE !",
+      "description": "Chaque fois qu’un athlète partage ma case, je peux crier « DUEL ! ». Nous lançons alors nos dés et celui qui obtient le résultat le plus élevé avance de 2 cases. En cas d’égalité, c’est moi qui avance.",
+      "notes": "Je peux me battre en duel plusieurs fois par tour, même lorsque ce n’est pas mon tour. Il suffit que je partage une case avec un autre athlète pour immédiatement le provoquer en duel. Je ne peux pas interrompre les actions en cours : par exemple, aucun duel n’a lieu entre un lancer de dé et le déplacement qui y est lié.",
+      "official": true
     },
     "egg": {
-      "description": "Avant ma course, je pioche 3 nouveaux participants dans le paquet et j’en choisis un. J’ai ses capacités.",
-      "notes": "J’utilise toujours mon propre pion. Je bénéficie aussi des capacités « avant ma course » du participant choisi."
+      "name": "Œuf",
+      "power": "(EM)BROUILLÉ",
+      "description": "Avant la course, piochez 3 nouveaux athlètes dans le paquet et choisissez-en un. Je copie son pouvoir.",
+      "notes": "Je garde toujours mon propre pion, même si je prends le pouvoir d’un autre athlète ! Je bénéficie de tous les pouvoirs imités, y compris ceux « avant la course ».",
+      "official": true
     },
     "flip-flop": {
-      "description": "Je peux renoncer au lancer de dé de mon déplacement principal et échanger ma place avec celle d’un autre participant.",
-      "notes": "Cet échange est une téléportation, pas un déplacement, et je ne lance pas de dé. L’échange est simultané : je ne partage donc jamais une case avec le participant concerné."
+      "name": "Tong",
+      "power": "FLIP FLOP",
+      "description": "Je peux choisir de ne pas lancer le dé pour mon déplacement principal et, à la place, d’échanger de place avec l’athlète de mon choix.",
+      "notes": "Mon échange est une téléportation : je ne lance pas mon dé et ce mouvement ne compte pas comme un déplacement. Je n’occupe à aucun moment la même case que l’athlète avec lequel j’échange ma place. Nos téléportations sont simultanées.",
+      "official": true
     },
     "genius": {
-      "description": "Je peux prédire le résultat de mon dé de déplacement principal. Si j’ai raison, je joue un tour supplémentaire.",
-      "notes": "Si je prédis correctement un 1 face à Skipper, Skipper joue le tour suivant, car sa capacité se déclenche après la mienne. Si je contrôle plusieurs participants, seul Genius bénéficie du tour supplémentaire."
+      "name": "Génie",
+      "power": "CALCUL MENTAL",
+      "description": "Je peux essayer de prédire le résultat que je vais obtenir pour mon déplacement principal. Si j’y parviens, je rejoue à la fin de mon tour.",
+      "notes": "Si je cours contre Cap’taine Passe et que je prédis un 1, Cap’taine Passe joue après mon second tour, car son pouvoir se déclenche après le mien. Lorsque je fais partie d’une équipe avec deux athlètes, si je prédis juste, j’obtiens un tour supplémentaire, mais pas l’autre athlète de mon équipe.",
+      "official": true
     },
     "gunk": {
-      "description": "Le déplacement principal des autres participants reçoit −1.",
-      "notes": "Cela réduit la distance du déplacement, pas le résultat du dé. Un 6 ne devient donc pas un 5, et la capacité de Lackey se déclenche toujours."
+      "name": "Slime",
+      "power": "ENGLUÉS",
+      "description": "Durant toute la course, tous les autres athlètes subissent un effet « -1 » pour leurs déplacements principaux.",
+      "notes": "Ma substance visqueuse réduit la valeur des déplacements, pas le résultat du dé. Elle ne transforme donc pas un 6 en 5 et n’empêche pas Larbin de faire son travail. Lorsque le Docteur Fusée utilise son pouvoir, il double son résultat avant de subir un effet « -1 ».",
+      "official": true
     },
     "hare": {
-      "description": "Mon déplacement principal gagne +2. Si je commence mon tour seul en tête, je saute mon déplacement principal.",
-      "notes": ""
+      "name": "Lièvrapide",
+      "power": "PARTIR À POINT",
+      "description": "Je gagne un effet « +2 » pour mon déplacement principal. Cependant, lorsque je commence mon tour seul en tête, je n’effectue pas mon déplacement principal.",
+      "notes": "",
+      "official": true
     },
     "heckler": {
-      "description": "Quand un participant termine son tour sur sa case de départ du tour ou à 1 case au maximum de celle-ci, j’avance de 2 cases.",
-      "notes": "Ma capacité fonctionne aussi quand un participant passe son tour à se relever après avoir trébuché."
+      "name": "Hyènarquoise",
+      "power": "JOIE CRUELLE",
+      "description": "Lorsqu’un athlète finit son tour à 1 case ou moins de sa case de départ, j’avance de 2 cases.",
+      "notes": "Mon pouvoir se déclenche également lorsqu’un athlète se redresse après avoir trébuché (il termine son tour sur la case où il l’a commencé).",
+      "official": true
     },
     "huge-baby": {
-      "description": "Personne ne peut être sur ma case, sauf sur la case Départ. Dès que cela devrait arriver, placez le participant sur la case derrière moi à la place.",
-      "notes": "Placer quelqu’un derrière moi ne compte pas comme un déplacement : il est considéré comme s’étant arrêté là. Si je m’arrête sur la case de Banana et le place derrière moi, cela compte comme un dépassement de Banana, donc je trébuche."
+      "name": "Gros Bébé",
+      "power": "POUPONDÉRAL",
+      "description": "Personne ne peut jamais se trouver sur la même case que moi, sauf sur la case Départ. Si un autre athlète doit partager ma case, il recule sur la case juste derrière moi.",
+      "notes": "Je suis un cas unique : lorsque d’autres athlètes sont placés derrière moi grâce à mon pouvoir, cela ne compte pas comme un déplacement si ce n’était pas leur tour. C’est comme s’ils s’étaient simplement arrêtés sur cette case. Si je m’arrête sur la case de Banane et que je la repousse, cela compte comme si je la dépassais et je trébuche.",
+      "official": true
     },
     "hypnotist": {
-      "description": "Au début de mon tour, je peux téléporter un participant sur ma case.",
-      "notes": ""
+      "name": "Hypnotiseur",
+      "power": "SSSUIVEZ MA VOIX",
+      "description": "Au début de mon tour, je peux téléporter un athlète sur ma case.",
+      "notes": "",
+      "official": true
     },
     "inchworm": {
-      "description": "Quand un autre participant obtient un 1 pour son déplacement principal, il saute ce déplacement et j’avance de 1 case.",
-      "notes": "Si un autre participant obtient un 1 alors que Skipper participe aussi, j’avance d’abord de 1 case, puis Skipper joue son tour."
+      "name": "Chenille",
+      "power": "FRÉTILLANTE",
+      "description": "Lorsqu’un autre athlète obtient un 1 pour son déplacement principal, il n’effectue pas ce déplacement et c’est moi qui avance de 1 case.",
+      "notes": "Si un autre athlète obtient un 1 et que Cap’taine Passe est également sur la piste avec moi, je rampe de 1 case, puis c’est au tour de Cap’taine Passe. Si Alchimiste obtient un 1 dans une course avec Chenille, il ne se déplace pas et Chenille se déplace de 1.",
+      "official": true
     },
     "lackey": {
-      "description": "Quand un autre participant obtient un 6 pour son déplacement principal, j’avance de 2 cases.",
-      "notes": "Si l’ordre est important, je me déplace avant l’autre participant."
+      "name": "Larbin",
+      "power": "OUI, MAÎTRE",
+      "description": "Lorsqu’un autre athlète obtient un 6 pour son déplacement principal, j’avance de 2 cases avant qu’il se déplace.",
+      "notes": "Les modificateurs d’athlètes tels que Coach ou Slime ne sont appliqués qu’ensuite, sur la phase de déplacement.",
+      "official": true
     },
     "leaptoad": {
-      "description": "Je saute les cases occupées par d’autres participants ; elles ne comptent pas dans la distance de mon déplacement.",
-      "notes": "Cela s’applique même quand je recule."
+      "name": "Grouille-Grenouille",
+      "power": "HOP, HOP, HOP !",
+      "description": "Lorsque je me déplace, je saute les cases occupées par d’autres athlètes.",
+      "notes": "Je saute par-dessus les cases occupées par les autres athlètes, ce qui signifie que je n’avance que sur des cases inoccupées. Si je dois avancer de 3 cases, j’avance en fait de 3 cases inoccupées en ignorant celles où se trouvent d’autres athlètes. Mon pouvoir s’applique aussi quand je recule.",
+      "official": true
     },
     "legs": {
-      "description": "Je peux renoncer au lancer de dé de mon déplacement principal et avancer de 5 cases à la place.",
-      "notes": "Cela compte comme mon déplacement principal : Gunk peut donc le réduire et Coach peut l’augmenter."
+      "name": "Guy Bolles",
+      "power": "ENJAMBÉE",
+      "description": "Je peux choisir de ne pas lancer le dé pour mon déplacement principal et d’avancer de 5 cases à la place.",
+      "notes": "Mon pouvoir compte comme mon déplacement principal, je peux donc être englué par Slime ou obtenir le bonus de Coach.",
+      "official": true
     },
     "loveable-loser": {
-      "description": "Au début de mon tour, je reçois 1 jeton de points si je suis seul à la dernière place.",
-      "notes": ""
+      "name": "Endormimie",
+      "power": "TROP CHOU",
+      "description": "Au début de mon tour, je gagne un jeton Bronze « 1 point » si je suis seule en dernière position.",
+      "notes": "Si j’ai trébuché lors du tour précédent, je gagne quand même un point au début de mon nouveau tour (si je suis seule en dernière position). Ensuite, à l’étape qui serait celle de mon déplacement principal, je me relève.",
+      "official": true
     },
     "magician": {
-      "description": "Je peux relancer jusqu’à deux fois mon dé de déplacement principal.",
-      "notes": "Je dois utiliser le résultat de mon dernier lancer."
+      "name": "Magicien",
+      "power": "ET POUF !",
+      "description": "Je peux relancer le dé pour mon déplacement principal une ou deux fois.",
+      "notes": "Je dois utiliser mon dernier lancer, quel que soit son résultat. Seul ce dernier lancer est considéré comme mon déplacement principal (et peut donc déclencher le pouvoir de Cap’taine Passe).",
+      "official": true
     },
     "mastermind": {
-      "description": "Au début de mon premier tour, je prédis quel participant gagnera. Si j’ai raison, la course se termine immédiatement et je finis deuxième.",
-      "notes": "Si je me désigne moi-même, je peux obtenir à la fois la première et la deuxième place."
+      "name": "Tremplin-Devin",
+      "power": "JE-SAIS-TOUT",
+      "description": "Au début de mon premier tour, je prédis qui va gagner la course. Si ma prédiction se réalise, la course prend fin immédiatement et je termine 2e.",
+      "notes": "Si je pronostique ma propre victoire, je peux remporter la 1re et la 2e place.",
+      "official": true
     },
     "mouth": {
-      "description": "Quand je m’arrête sur une case avec exactement un autre participant, celui-ci est éliminé de la course.",
-      "notes": ""
+      "name": "B.O.U.C.H.E.",
+      "power": "MIAM !",
+      "description": "Lorsque je m’arrête sur une case occupée par un seul autre athlète, celui-ci est éliminé de la course.",
+      "notes": "Si je dévore tellement d’athlètes que personne ne franchit la ligne d’arrivée en deuxième position, alors personne ne gagne les points correspondants et la Médaille d’Argent de cette course est simplement défaussée. S’il ne reste plus qu’un seul athlète en jeu, la course prend fin immédiatement et cet athlète obtient la première ou la deuxième place, selon le cas.",
+      "official": true
     },
     "party-animal": {
-      "description": "Au début de mon tour, tous les participants se déplacent de 1 case vers moi. Chaque autre participant sur ma case donne +1 à mon déplacement principal.",
-      "notes": "Si Huge Baby arrive sur ma case grâce à cette capacité, toutes les personnes présentes sont placées 1 case derrière Huge Baby."
+      "name": "Gros Fêtard",
+      "power": "OURS BIEN LÉCHÉ",
+      "description": "Au début de mon tour, tous les athlètes se déplacent de 1 case vers moi. Chaque autre athlète présent sur ma case ajoute un effet « +1 » à mon déplacement principal.",
+      "notes": "Si Gros Bébé fait la fête sur ma case, tout le monde qui s’y trouve recule de 1 case.",
+      "official": true
     },
     "rocket-scientist": {
-      "description": "Je peux doubler le résultat du dé de mon déplacement principal. Si je le fais, je trébuche.",
-      "notes": "Je lance d’abord le dé, puis je décide si j’utilise ma capacité."
+      "name": "Docteur Fusée",
+      "power": "BADABOUM",
+      "description": "Lorsque je lance le dé pour mon déplacement principal, je peux avancer du double du résultat obtenu. Si je le fais, je trébuche.",
+      "notes": "Je lance mon dé, PUIS je décide si cela vaut le coup de trébucher.",
+      "official": true
     },
     "romantic": {
-      "description": "Quand quelqu’un s’arrête sur une case avec exactement un autre participant, j’avance de 2 cases.",
-      "notes": "Ma capacité ne se déclenche pas si deux participants se déplacent ensemble et simultanément, comme avec Party Animal ou Suckerfish."
+      "name": "Romantique",
+      "power": "AH, L’AMOUR !",
+      "description": "Lorsqu’un athlète s’arrête sur une case où se trouve un seul autre athlète, j’avance de 2 cases.",
+      "notes": "Si deux athlètes se déplacent ensemble, par exemple grâce à Gros Fêtard ou Poisson-Ventouse, mon pouvoir se déclenche deux fois, une pour chaque athlète.",
+      "official": true
     },
     "scoocher": {
-      "description": "Chaque fois que la capacité d’un autre participant est appliquée, j’avance de 1 case.",
-      "notes": "Avec Gunk, j’avance de 1 case pour chaque −1 appliqué au déplacement principal d’un participant. Avec Dicemonger, j’avance pour chaque relance. Avec Leaptoad, j’avance pour chaque case sautée : deux cases occupées consécutives donnent deux déplacements distincts de 1 case. J’avance aussi pour chaque relance de Magician, même si le résultat n’est pas utilisé."
+      "name": "Sac-à-Puces",
+      "power": "GRATTE-GRATTE",
+      "description": "Lorsque le pouvoir d’un autre athlète se déclenche, j’avance de 1 case.",
+      "notes": "Lorsque Slime est sur le plateau, je me déplace de 1 case pour chaque effet « -1 » qui affecte le déplacement principal d’un athlète. Avec Marchand Déambulant, je me déplace à chaque nouveau lancer. Avec Grouille-Grenouille, je me déplace à chaque case sautée. Si elle saute par-dessus 2 cases occupées consécutives, je me déplace de 1 case deux fois. Je me déplace de 1 case à chaque nouveau lancer du Magicien, même s’il n’est pas utilisé.",
+      "official": true
     },
     "sisyphus": {
-      "description": "Avant ma course, je prends 4 jetons de points. Si j’obtiens un 6 pour mon déplacement principal, je me téléporte au Départ au lieu de me déplacer et je perds 1 jeton de points.",
-      "notes": "Après plus de quatre résultats de 6, je continue à perdre des points tant qu’il m’en reste. Après ma téléportation au Départ, je n’effectue pas mon déplacement principal."
+      "name": "Sisyphe",
+      "power": "ÇA ROULE !",
+      "description": "Avant la course, je gagne 4 jetons Bronze « 1 point ». Lorsque j’obtiens un 6 pour mon déplacement principal, au lieu de me déplacer, je me téléporte immédiatement sur la case Départ et je perds 1 point.",
+      "notes": "Si j’obtiens plus de quatre 6 au cours de la course, je continue à perdre des points, si j’en ai. Je n’effectue pas mon déplacement principal après m’être téléporté.",
+      "official": true
     },
     "skipper": {
-      "description": "Dès que quelqu’un obtient un 1 pour son déplacement principal, je joue le tour suivant.",
-      "notes": "Après mon tour, l’ordre des tours reprend à ma gauche, sauf si j’obtiens un 1 et rejoue !"
+      "name": "Cap’taine Passe",
+      "power": "LOUP DE MER",
+      "description": "Lorsqu’un athlète obtient un 1 pour son déplacement principal, je suis le suivant à jouer.",
+      "notes": "Après mon tour, l’ordre de jeu reprend avec le joueur à ma gauche. (Sauf si j’obtiens un 1 et que je rejoue !) Lorsque je fais partie d’une équipe avec deux athlètes, si j’obtiens un 1, je suis le prochain à jouer dans l’ordre du tour, puis c’est à l’autre athlète de mon équipe.",
+      "official": true
     },
     "stickler": {
-      "description": "Les autres participants ne peuvent franchir la ligne d’arrivée qu’en parcourant exactement le nombre de cases nécessaire. S’ils la dépasseraient, ils ne se déplacent pas du tout.",
-      "notes": "Cela s’applique à tous les déplacements, y compris ceux des capacités. Par exemple, Duelist ne franchit pas l’arrivée en gagnant un duel depuis la dernière case avant la ligne."
+      "name": "Tatillon",
+      "power": "EN FAIT...",
+      "description": "Les autres athlètes ne peuvent franchir la ligne d’arrivée qu’en avançant exactement de la distance nécessaire. Sinon, ils n’avancent pas.",
+      "notes": "Ce pouvoir concerne tous les déplacements liés aux déplacements principaux, aux pouvoirs, etc. Par exemple, si le Duelliste remporte un duel sur la dernière case avant la ligne d’arrivée, il ne la franchit pas, car il avancerait ainsi de 2 cases alors qu’il n’en faut qu’une seule.",
+      "official": true
     },
     "suckerfish": {
-      "description": "Quand un participant commence un déplacement depuis ma case, je peux l’accompagner.",
-      "notes": "Une fois parti avec un participant, je dois l’accompagner jusqu’à la fin de son déplacement complet. Je peux franchir l’arrivée grâce à cette capacité. Nous arrivons simultanément, mais le participant accompagné est traité en premier pour le classement et le déclenchement des capacités."
+      "name": "Poisson-Ventouse",
+      "power": "COLLANT",
+      "description": "Lorsqu’un athlète sur ma case avance, je peux avancer avec lui jusqu’à sa nouvelle case.",
+      "notes": "Mon pouvoir ne fonctionne qu’avec un athlète qui commence son déplacement sur ma case. Si je commence à me déplacer avec un athlète, je ne peux pas m’arrêter avant qu’il ait terminé son déplacement. Je peux franchir la ligne d’arrivée en utilisant mon pouvoir. Dans ce cas, je suis toujours considéré comme arrivant après l’athlète avec lequel je me déplace.",
+      "official": true
     },
     "third-wheel": {
-      "description": "Au début de mon tour, je peux me téléporter sur n’importe quelle case contenant exactement 2 participants.",
-      "notes": "Après la téléportation, j’effectue quand même mon déplacement principal."
+      "name": "Cinquième Roue",
+      "power": "ATTENDEZ-MOI !",
+      "description": "Au début de mon tour, je peux me téléporter sur n’importe quelle case occupée par exactement 2 athlètes.",
+      "notes": "J’effectue mon déplacement principal après m’être téléportée.",
+      "official": true
     },
     "twin": {
-      "description": "Avant ma course, je peux choisir un participant qui a gagné une course précédente et courir avec ses capacités.",
-      "notes": "J’utilise toujours mon propre pion. Je bénéficie aussi des capacités « avant ma course » du participant choisi."
+      "name": "Jumeau",
+      "power": "DOUBLE JEU",
+      "description": "Avant la course, je peux choisir un athlète qui a remporté une course précédente et courir avec son pouvoir.",
+      "notes": "Je garde toujours mon propre pion, même si je prends le pouvoir d’un autre athlète ! Je bénéficie de tous les pouvoirs imités, y compris ceux « avant la course ».",
+      "official": true
+    },
+    "bite-mark": {
+      "description": "Lorsque j’obtiens un 1 ou un 2 pour mon déplacement principal, je me transforme en W.E.R.E.M.O.U.T.H. et j’élimine tout athlète que je dépasse.",
+      "notes": "J’ai un pion spécial : remplacez-moi par lui quand je me transforme ! Je reste transformé jusqu’à la fin de la course. La transformation a lieu avant mon déplacement, je peux donc éliminer des athlètes immédiatement."
+    },
+    "blunderdog": {
+      "description": "Lorsque je suis en dernière position, je triple le résultat du dé pour mon déplacement principal. Sinon, mon déplacement principal se fait en reculant.",
+      "notes": "Je ne triple pas mon déplacement quand je recule. Si un déplacement est inversé deux fois, il se fait vers l’avant !"
+    },
+    "cheatah": {
+      "description": "Au lieu de lancer le dé pour mon déplacement principal, je le place en secret sur le chiffre de mon choix. Si le joueur à ma droite devine ce chiffre, je ne me déplace pas.",
+      "notes": "Cela ne compte pas comme un lancer de dé pour déclencher des pouvoirs."
+    },
+    "critic": {
+      "description": "Une fois par tour, je peux obliger les athlètes devant moi à relancer le dé pour leur déplacement principal.",
+      "notes": ""
+    },
+    "diva": {
+      "description": "Si je suis en dernière position au début de mon tour, j’échange de place avec l’athlète en tête. Sinon, j’échange de place avec l’athlète en dernière position.",
+      "notes": "C’est une téléportation. Je n’occupe à aucun moment la même case que l’athlète avec lequel j’échange ma place : l’échange est simultané. En cas d’égalité en tête ou en dernière position, je choisis."
+    },
+    "doppelgangster": {
+      "description": "L’athlète qui termine 1er est éliminé à la place, et je récupère son pouvoir.",
+      "notes": "L’athlète éliminé ne termine pas la course : il ne gagne pas de points et ne déclenche pas de pouvoirs comme celui de Tremplin-Devin. Je ne peux pas utiliser les pouvoirs qui se déclenchent en dehors de la course, comme celui de Re-Runner. Je peux utiliser le pouvoir de Kraken même s’il l’a déjà utilisé. Si c’est moi qui termine premier, je suis bel et bien éliminé."
+    },
+    "gloth": {
+      "description": "Je subis un effet « -1 » pour mon déplacement principal. À la fin de la course, je gagne 3 points si je n’ai pas dépassé le deuxième virage.",
+      "notes": "Être dans le deuxième virage, ça passe. Je gagne aussi mes points si Spoilsport fait annuler la course."
+    },
+    "hog-knight": {
+      "description": "Je commence la course sur un cochon qui donne un effet « +2 » au déplacement principal de son cavalier. Lorsqu’un athlète s’arrête sur la case du cochon, il le récupère.",
+      "notes": "Oui, j’ai deux pions. Le cochon n’est pas un athlète et ne déclenche aucun pouvoir : il donne seulement « +2 » à son cavalier. On peut trébucher à dos de cochon. Si Understudy me copie, il lui faut un pion qui fasse office de cochon ; un athlète peut alors chevaucher deux cochons ! Mon pouvoir est un pouvoir « avant la course », Doppelgängster n’a donc pas de cochon."
+    },
+    "hopfrog": {
+      "description": "Lorsque je termine mon tour 1 case derrière un athlète, je rejoue.",
+      "notes": "Cela marche aussi avec une case occupée par plusieurs athlètes."
+    },
+    "hotel": {
+      "description": "Lorsqu’un athlète s’arrête sur ma case, il me paie 1 point. S’il ne peut pas, il trébuche.",
+      "notes": "Mes clients ont le droit de faire de la monnaie. C’est même conseillé."
+    },
+    "icarus": {
+      "description": "Je gagne un effet « +3 » pour mon déplacement principal. Si j’obtiens un 6 pour mon déplacement principal, je suis éliminé.",
+      "notes": ""
+    },
+    "kingtripper": {
+      "description": "Au début de mon tour, je peux faire trébucher l’athlète en tête.",
+      "notes": "En cas d’égalité, je choisis."
+    },
+    "kraken": {
+      "description": "Une fois par course, au début de mon tour, je peux téléporter tous les autres athlètes sur ma case et les faire trébucher.",
+      "notes": "Les téléportations sont simultanées : les pouvoirs liés au fait de s’arrêter ensemble sur une case ne se déclenchent pas."
+    },
+    "le-saboteur": {
+      "description": "Lorsqu’un autre athlète obtient un 3 pour son déplacement principal, il recule au lieu d’avancer.",
+      "notes": "Si un déplacement est inversé deux fois, il se fait vers l’avant ! Si un autre effet modifie le nombre de cases, l’athlète recule de ce nombre, pas seulement de 3. Show-Off recule de son total s’il a obtenu un 3 à n’importe quel moment. Si Mr. Dice Guy a un 3 parmi ses résultats, il recule même s’il ne l’utilise pas. Si le pouvoir d’un athlète provoque sur un 3 autre chose qu’un déplacement, mon pouvoir ne se déclenche pas."
+    },
+    "magical-athlete": {
+      "description": "Selon le résultat du dé pour mon déplacement principal :\n1 : j’avance de 7 cases.\n2 : l’athlète en dernière position se téléporte sur ma case.\n3 : je me téléporte sur la case d’un autre athlète et je le fais trébucher.\n4 : j’avance de 4 cases et je rejoue.\n5 : l’athlète en tête recule de 5 cases.\n6 : j’avance de 6 cases et je fais trébucher tout athlète que je dépasse.",
+      "notes": "2 : en cas d’égalité, ils viennent tous en même temps.\n3 : s’il y a plusieurs athlètes sur la case, ils trébuchent tous.\n5 : en cas d’égalité, ils reculent tous."
+    },
+    "mole": {
+      "description": "S’il n’y a aucun athlète à 1 case ou moins de moi, je peux choisir de ne pas lancer le dé pour mon déplacement principal et d’avancer de 6 cases à la place.",
+      "notes": "Cela compte quand même comme mon déplacement principal."
+    },
+    "mr-dice-guy": {
+      "description": "Je lance les six dés pour mon déplacement principal et je choisis un chiffre obtenu plus d’une fois.",
+      "notes": "J’emprunte les dés des autres joueurs et je les rends toujours ! Si j’obtiens six chiffres différents… je ne me déplace pas. Tous les dés comptent comme lancés pour déclencher des pouvoirs."
+    },
+    "mush": {
+      "description": "Lorsque j’obtiens un 1 ou un 2 pour mon déplacement principal, je pioche une carte Athlète et je gagne son pouvoir jusqu’à la fin de la course.",
+      "notes": "Je gagne le nouveau pouvoir avant de me déplacer. Les pouvoirs s’accumulent si j’obtiens plusieurs fois 1 ou 2. Je ne peux pas utiliser les pouvoirs qui se déclenchent en dehors de la course, comme celui de Re-Runner. Un athlète qui me copie n’obtient pas les pouvoirs que j’ai accumulés. Si deux de mes pouvoirs sont incompatibles, par exemple Mr. Dice Guy et Cheatah, je choisis."
+    },
+    "nemesis": {
+      "description": "Lorsqu’un autre athlète lance le dé pour son déplacement principal, je peux lancer le mien aussi. Si j’obtiens le même résultat, je me déplace d’autant de cases.",
+      "notes": "Il se déplace, puis je me déplace."
+    },
+    "nepo-baby": {
+      "description": "Je commence la course dans le premier virage de la piste.",
+      "notes": ""
+    },
+    "null": {
+      "description": "Les athlètes devant moi subissent un effet « -1 » pour leur déplacement principal et n’ont plus de pouvoir.",
+      "notes": "Un athlète qui me dépasse pendant son déplacement ne subit pas le « -1 », mais il perd immédiatement son pouvoir : W.E.R.E.M.O.U.T.H. ne m’élimine donc pas. Les pouvoirs qui se déclenchent en dehors de la course, comme celui de Re-Runner, fonctionnent toujours."
+    },
+    "overtaker": {
+      "description": "Je gagne un effet « +1 » pour mon déplacement principal pour chaque athlète devant moi.",
+      "notes": "Les athlètes qui ont franchi la ligne d’arrivée ne comptent pas."
+    },
+    "party-pooper": {
+      "description": "Tous les 6 doivent être relancés. À chaque fois, j’avance de 1 case.",
+      "notes": "Cela concerne tous les lancers, pas seulement les déplacements principaux."
+    },
+    "penguin": {
+      "description": "Chaque fois qu’un athlète me dépasse, je trébuche. Quand j’ai trébuché, je double le résultat du dé pour mon déplacement principal au lieu de ne pas l’effectuer.",
+      "notes": "Je me relève après mon déplacement principal."
+    },
+    "re-runner": {
+      "description": "Après ma première course, je participe à toutes les courses suivantes comme athlète supplémentaire de mon joueur.",
+      "notes": "Ensuite, vous courez avec deux athlètes : moi et celui de votre choix. Vous fixez leur ordre au moment de les révéler, puis vous terminez complètement le tour du premier avant de passer au second."
+    },
+    "show-off": {
+      "description": "Après avoir lancé le dé pour mon déplacement principal, je peux le relancer autant de fois que je veux et additionner les résultats. Si j’obtiens un résultat égal ou inférieur au précédent, je ne me déplace pas.",
+      "notes": "J’effectue un seul déplacement principal, après mon dernier lancer, et non un par lancer."
+    },
+    "soulmate": {
+      "description": "Avant la course, je choisis un athlète adverse. Lorsque je commence mon tour à 5 cases ou moins de lui, je me téléporte sur sa case.",
+      "notes": "Je peux me téléporter vers l’avant ou vers l’arrière."
+    },
+    "speed-demon": {
+      "description": "Je gagne un effet « +1 » pour mon déplacement principal pour chaque point que possède mon joueur. Je suis éliminé si j’ai 4 cases d’avance ou plus au début de mon tour.",
+      "notes": ""
+    },
+    "spoilsport": {
+      "description": "Si tous les autres athlètes sont au moins 5 cases devant moi au début de mon tour, la course est annulée et je gagne 3 points.",
+      "notes": "Personne ne gagne les points de la 1re et de la 2e place, sauf les athlètes déjà arrivés, qui gardent les leurs. Remettez dans la boîte les jetons de 1re et de 2e place non attribués."
+    },
+    "stepdad": {
+      "description": "L’athlète à ma gauche gagne un effet « +2 » pour son déplacement principal. S’il termine 1er, je gagne 3 points.",
+      "notes": "Si mon beau-fils est éliminé, j’en adopte un autre. Si chaque joueur a plusieurs athlètes, je dois si possible être le plus à gauche, pour aider l’athlète d’un autre joueur. Si je termine la course ou si je suis éliminé, mon pouvoir s’arrête. Désolé, petit."
+    },
+    "streaker": {
+      "description": "Lorsque je dépasse un ou plusieurs athlètes pendant mon déplacement principal, je gagne 1 point.",
+      "notes": "Je gagne 1 seul point, quel que soit le nombre d’athlètes dépassés pendant ce déplacement. Bien tenté."
+    },
+    "stunner": {
+      "description": "Les autres athlètes à 1 case ou moins de moi obtiennent un 1 à tous leurs lancers.",
+      "notes": ""
+    },
+    "switcharoo": {
+      "description": "Lorsque je termine mon tour à 1 case ou moins d’un autre athlète, je peux échanger nos cartes : son joueur prend la mienne et mon joueur prend la sienne.",
+      "notes": "Les joueurs échangent complètement leurs cartes Athlète, et donc leurs athlètes ! Les pions restent bien sûr sur leurs cases. Si plusieurs athlètes sont possibles, je choisis. Si j’échange avec Mush, je récupère aussi ses pouvoirs accumulés."
+    },
+    "tail": {
+      "description": "Au début de mon tour, je peux me téléporter sur la case juste derrière le prochain athlète devant moi.",
+      "notes": "J’effectue mon déplacement principal après m’être téléporté."
+    },
+    "the-hose": {
+      "description": "À la fin de mon tour, je lance le dé et je fais trébucher tous les athlètes situés devant moi, jusqu’à ce nombre de cases.",
+      "notes": ""
+    },
+    "understudy": {
+      "description": "Avant la course, je copie le pouvoir d’un athlète adverse.",
+      "notes": "Je ne copie que des athlètes de cette course. Je peux aussi copier un autre athlète de mon joueur. Je ne peux pas utiliser les pouvoirs qui se déclenchent après la course, comme celui de Re-Runner, mais bien ceux qui se déclenchent avant, comme celui d’Œuf. Si je copie Hog Knight, trouvez un objet qui fera office de cochon."
+    },
+    "twist-alchemy-lab": {
+      "description": "Placez W.E.R.E.M.O.U.T.H. sur la case Départ. Après chaque tour, lancez le dé pour son déplacement. Tout athlète qu’il dépasse est éliminé.",
+      "notes": "Si un joueur court avec Bite Mark, il joue toujours W.E.R.E.M.O.U.T.H., mais retourne sur la case Départ et se déplace plus souvent. W.E.R.E.M.O.U.T.H. peut franchir la ligne d’arrivée, mais n’est pas classé et ne gagne pas de points (sauf s’il est joué par le joueur de Bite Mark)."
+    },
+    "twist-bonkbug": {
+      "description": "Lorsqu’un athlète s’arrête sur l’une des 2 dernières cases, il recule de 5 cases.",
+      "notes": ""
+    },
+    "twist-conveyor-belt": {
+      "description": "Téléportez tous les athlètes sur la case qui suit la case Départ. Tout le monde gagne un effet « +3 » pour son déplacement principal.",
+      "notes": ""
+    },
+    "twist-curse-wands": {
+      "description": "Après son tour, chaque joueur lance le dé. Passez le tour d’autant de joueurs, dans l’ordre du jeu.",
+      "notes": "Les joueurs et athlètes arrivés ou éliminés sont toujours comptés, et lancent toujours le dé. Si les joueurs ont plusieurs athlètes, lancez le dé pour chacun d’eux, évidemment."
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Piochez 2 cartes Twist et appliquez-les dans l’ordre.",
+      "notes": ""
+    },
+    "twist-mirror-world": {
+      "description": "Inversez le sens de la course.",
+      "notes": "Si plusieurs athlètes sont sur la case Départ à ce moment-là, l’ordre du tour détermine l’ordre d’arrivée : le joueur le plus proche dans l’ordre du tour gagne !"
+    },
+    "twist-scrying-pool": {
+      "description": "Tout athlète qui devrait se déplacer de 6 cases ou plus pour son déplacement principal est éliminé à la place.",
+      "notes": ""
+    },
+    "twist-pinata": {
+      "description": "Placez un jeton Bronze « 1 point » sur chaque case vide après le premier virage. Lorsqu’un athlète s’arrête sur une case avec un jeton, il le prend.",
+      "notes": ""
+    },
+    "twist-randomness": {
+      "description": "Tous les joueurs lancent leur dé : ce sera leur résultat pour tous leurs lancers jusqu’à la fin de la course.",
+      "notes": "Les cartes Twist sont considérées comme des pouvoirs de la piste. Elles s’appliquent avant les pouvoirs des athlètes : Stunner, par exemple, peut toujours transformer ces résultats en 1."
+    },
+    "twist-roast-chicken": {
+      "description": "L’athlète en dernière position avance de 7 cases.",
+      "notes": "S’ils sont plusieurs en dernière position, ils en profitent tous. Ils avancent en même temps."
+    },
+    "twist-season-finale": {
+      "description": "Les athlètes qui terminent 1er et 2e s’affrontent en duel pour remporter les deux récompenses. Ils partent du deuxième virage et le 1er commence.",
+      "notes": "C’est une nouvelle course, juste plus courte : les pouvoirs comme celui de Nepo Baby se déclenchent donc. Les points gagnés par les autres athlètes, hors 1re et 2e place, sont conservés."
+    },
+    "twist-swap-meet": {
+      "description": "Chaque joueur pioche un nouvel athlète et peut l’échanger contre son athlète actuel.",
+      "notes": "Tout le monde décide en même temps. Votre nouvel athlète part de la même case que l’ancien. Les pouvoirs de début de course ne se déclenchent pas, mais ceux de fin de course, si !"
+    },
+    "twist-time-imp": {
+      "description": "L’athlète qui a déclenché cette carte est éliminé, mais participe à la prochaine course comme athlète supplémentaire de son joueur.",
+      "notes": "Si c’est Mush, il commence avec tous les pouvoirs qu’il avait au moment de son élimination."
     }
   }
 }

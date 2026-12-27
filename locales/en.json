@@ -22,152 +22,448 @@
     "loadError": "Could not load the cards. Please try again.",
     "retry": "Try again",
     "footerContribute": "Want to add a language, suggest a change, or report an issue?",
-    "footerGitHub": "Visit the project on GitHub"
+    "footerGitHub": "Visit the project on GitHub",
+    "editionLabel": "Choose a game",
+    "editionFirst": "Magical Athlete",
+    "editionSecond": "Second Wind",
+    "editionBoth": "Both games",
+    "typeLabel": "Card type",
+    "typeAll": "All cards",
+    "typeRacers": "Racers",
+    "typeTwists": "Twist cards",
+    "twist": "Twist",
+    "searchBoth": "Search both games",
+    "secondInfoTitle": "New on the Second Wind tracks",
+    "secondInfoTwist": "Twist: when the first racer passes through the twist, draw a twist card and do what it says. Only one is drawn per race, unless a card tells you otherwise.",
+    "secondInfoWhirl": "Whirl: when a racer stops on a space with a whirl, they warp to the other end of it, forward or backward.",
+    "official": "Official card text",
+    "unofficial": "Unofficial wording"
   },
   "cards": {
     "alchemist": {
       "description": "When I roll a 1 or 2 for my main move, I can move 4 instead.",
-      "notes": ""
+      "notes": "",
+      "official": true
     },
     "baba-yaga": {
       "description": "Trip any racer that stops on my space, or when I stop on theirs.",
-      "notes": "If I share a space with Duelist, we can duel, but Duelist still trips. Hypnotist can warp me to their space, but they still trip."
+      "notes": "If I share a space with Duelist, we can duel, but Duelist still trips. Hypnotist can warp me to their space, but they still trip.",
+      "official": true
     },
     "banana": {
       "description": "I trip any racer that passes me.",
-      "notes": ""
+      "notes": "",
+      "official": true
     },
     "blimp": {
       "description": "When I start my turn before the second corner of the track, I get +3 to my main move. On or after that corner, I get -1.",
-      "notes": ""
+      "notes": "",
+      "official": true
     },
     "centaur": {
       "description": "When I pass a racer, they move backwards 2.",
-      "notes": "A racer cannot be pushed back farther than the Start space."
+      "notes": "A racer cannot be pushed back farther than the Start space.",
+      "official": true
     },
     "cheerleader": {
       "description": "At the start of my turn, I can make the racers in last place move 2. If I do, I move 1.",
-      "notes": "If several racers are tied for last, they all move, but I only move 1. If I cheer for myself, these are separate moves: move 2, then move 1."
+      "notes": "If several racers are tied for last, they all move, but I only move 1. If I cheer for myself, these are separate moves: move 2, then move 1.",
+      "official": true
     },
     "coach": {
       "description": "Everyone on my space gets +1 to their main move, including me.",
-      "notes": "I benefit from my own power too."
+      "notes": "I benefit from my own power too.",
+      "official": true
     },
     "copy-cat": {
       "description": "I have the power of the racer currently in the lead. If there’s a tie, I pick.",
-      "notes": "I always have the current leader’s power, even outside my turn. In a conflict, the original racer’s power takes priority. I never copy “before my race” powers. If the lead is tied, I cannot change my chosen power in the middle of an action."
+      "notes": "I always have the current leader’s power, even outside my turn. In a conflict, the original racer’s power takes priority. I never copy “before my race” powers. If the lead is tied, I cannot change my chosen power in the middle of an action.",
+      "official": true
     },
     "dicemonger": {
       "description": "Anyone can reroll their main move once per turn. When another racer does it, I move 1.",
-      "notes": "When someone else rerolls, I move before they move."
+      "notes": "When someone else rerolls, I move before they move.",
+      "official": true
     },
     "duelist": {
       "description": "Whenever a racer shares my space, I can shout DUEL! We roll our dice and whoever rolls highest moves 2. I win ties.",
-      "notes": "I can duel multiple times per turn, even outside my turn, whenever I share a space. I cannot interrupt an action in progress, such as between a roll and a move."
+      "notes": "I can duel multiple times per turn, even outside my turn, whenever I share a space. I cannot interrupt an action in progress, such as between a roll and a move.",
+      "official": true
     },
     "egg": {
       "description": "Before my race, draw 3 new racers from the deck and pick one. I have its powers.",
-      "notes": "Keep using my racer token. I also get the chosen racer’s “before my race” powers."
+      "notes": "Keep using my racer token. I also get the chosen racer’s “before my race” powers.",
+      "official": true
     },
     "flip-flop": {
       "description": "I can skip rolling for my main move and swap spaces with another racer instead.",
-      "notes": "Swapping is a warp, not a move, and I do not roll. We swap simultaneously, so I never share a space with the racer I swap with."
+      "notes": "Swapping is a warp, not a move, and I do not roll. We swap simultaneously, so I never share a space with the racer I swap with.",
+      "official": true
     },
     "genius": {
       "description": "I can predict what number I’ll roll for my main move. If I’m right, I take an extra turn.",
-      "notes": "If I correctly predict a 1 while racing against Skipper, Skipper takes the next turn because their power triggers after mine. If I control multiple racers, the extra turn is only for Genius."
+      "notes": "If I correctly predict a 1 while racing against Skipper, Skipper takes the next turn because their power triggers after mine. If I control multiple racers, the extra turn is only for Genius.",
+      "official": true
     },
     "gunk": {
       "description": "Other racers get -1 to their main move.",
-      "notes": "This reduces the move amount, not the die result. A 6 does not become a 5, so Lackey’s power still triggers."
+      "notes": "This reduces the move amount, not the die result. A 6 does not become a 5, so Lackey’s power still triggers.",
+      "official": true
     },
     "hare": {
       "description": "I get +2 to my main move. When I start my turn alone in the lead, I skip my main move.",
-      "notes": ""
+      "notes": "",
+      "official": true
     },
     "heckler": {
       "description": "When a racer ends their turn within 1 space of where they started, I move 2.",
-      "notes": "My power also works for racers spending their turn recovering from tripping."
+      "notes": "My power also works for racers spending their turn recovering from tripping.",
+      "official": true
     },
     "huge-baby": {
       "description": "No one can ever be on my space, besides the Start. Whenever that would happen, put the racer on the space behind me instead.",
-      "notes": "Placing a racer behind me is not a move; they are treated as having stopped there. If I stop on Banana’s space and put them behind me, that counts as passing Banana, so I trip."
+      "notes": "Placing a racer behind me is not a move; they are treated as having stopped there. If I stop on Banana’s space and put them behind me, that counts as passing Banana, so I trip.",
+      "official": true
     },
     "hypnotist": {
       "description": "At the start of my turn, I can warp a racer to my space.",
-      "notes": ""
+      "notes": "",
+      "official": true
     },
     "inchworm": {
       "description": "When another racer rolls a 1 for their main move, they skip that move and I move 1.",
-      "notes": "If another racer rolls a 1 with Skipper on the track, I move 1 first, then Skipper takes their turn."
+      "notes": "If another racer rolls a 1 with Skipper on the track, I move 1 first, then Skipper takes their turn.",
+      "official": true
     },
     "lackey": {
       "description": "When another racer rolls a 6 for their main move, I move 2.",
-      "notes": "If the order matters, I move before the other racer."
+      "notes": "If the order matters, I move before the other racer.",
+      "official": true
     },
     "leaptoad": {
       "description": "I skip spaces with other  racers on them.",
-      "notes": "I skip occupied spaces even when moving backwards."
+      "notes": "I skip occupied spaces even when moving backwards.",
+      "official": true
     },
     "legs": {
       "description": "I can skip rolling for my main move and move 5 instead.",
-      "notes": "This counts as my main move, so Gunk can reduce it and Coach can increase it."
+      "notes": "This counts as my main move, so Gunk can reduce it and Coach can increase it.",
+      "official": true
     },
     "loveable-loser": {
       "description": "At the start of my turn, I get 1 point chip if I'm alone in last place.",
-      "notes": ""
+      "notes": "",
+      "official": true
     },
     "magician": {
       "description": "I can reroll my main move up to two times.",
-      "notes": "I must use my last roll."
+      "notes": "I must use my last roll.",
+      "official": true
     },
     "mastermind": {
       "description": "At the start of my first turn, I predict which racer will win. If I’m right, the race ends immediately and I finish 2nd.",
-      "notes": "If I predict myself, I can take both 1st and 2nd place."
+      "notes": "If I predict myself, I can take both 1st and 2nd place.",
+      "official": true
     },
     "mouth": {
       "description": "When I stop on a space with exactly one other racer, they’re eliminated from the race.",
-      "notes": ""
+      "notes": "",
+      "official": true
     },
     "party-animal": {
       "description": "At the start of my turn, all racers move 1 space towards me. Each other racer on my space gives me +1 to my main move.",
-      "notes": "If Huge Baby moves onto my space through this power, everyone there is placed 1 space behind them."
+      "notes": "If Huge Baby moves onto my space through this power, everyone there is placed 1 space behind them.",
+      "official": true
     },
     "rocket-scientist": {
       "description": "I can double my main move roll. When I do, I trip.",
-      "notes": "I roll first, then decide whether to use my power."
+      "notes": "I roll first, then decide whether to use my power.",
+      "official": true
     },
     "romantic": {
       "description": "When anyone stops on a space with exactly one other racer, I move 2.",
-      "notes": "My power does not trigger if two racers move together simultaneously, as with Party Animal or Suckerfish."
+      "notes": "My power does not trigger if two racers move together simultaneously, as with Party Animal or Suckerfish.",
+      "official": true
     },
     "scoocher": {
       "description": "When another racer’s power happens, I move 1.",
-      "notes": "With Gunk, I move 1 for every −1 applied to a racer’s main move. With Dicemonger, I move for each reroll. With Leaptoad, I move 1 for each skipped space: two consecutive occupied spaces mean two separate moves of 1. I also move for each Magician reroll, even if its result is not used."
+      "notes": "With Gunk, I move 1 for every −1 applied to a racer’s main move. With Dicemonger, I move for each reroll. With Leaptoad, I move 1 for each skipped space: two consecutive occupied spaces mean two separate moves of 1. I also move for each Magician reroll, even if its result is not used.",
+      "official": true
     },
     "sisyphus": {
       "description": "Before my race, I take 4 point chips. When I roll a 6 for my main move, instead of moving, I warp to the Start and lose 1 point chip.",
-      "notes": "After more than four rolls of 6, I keep losing points as long as I have any. I do not take my main move after warping to Start."
+      "notes": "After more than four rolls of 6, I keep losing points as long as I have any. I do not take my main move after warping to Start.",
+      "official": true
     },
     "skipper": {
       "description": "When anyone rolls a 1 for their main move, I go next in turn order.",
-      "notes": "After my turn, turn order continues to my left, unless I roll a 1 and go again!"
+      "notes": "After my turn, turn order continues to my left, unless I roll a 1 and go again!",
+      "official": true
     },
     "stickler": {
       "description": "Other racers can only cross the finish line by moving the exact amount they need. If they overshoot, they don’t move.",
-      "notes": "This applies to all movement, including main moves and powers. For example, Duelist cannot cross the finish line by winning a duel from the last space before the line."
+      "notes": "This applies to all movement, including main moves and powers. For example, Duelist cannot cross the finish line by winning a duel from the last space before the line.",
+      "official": true
     },
     "suckerfish": {
       "description": "When a racer starts a move on my space, I can move with them.",
-      "notes": "Once I start moving with a racer, I must stay with them for their entire move. I can cross the finish line with this power. We arrive simultaneously, but the racer I follow resolves first for finishing and triggering powers."
+      "notes": "Once I start moving with a racer, I must stay with them for their entire move. I can cross the finish line with this power. We arrive simultaneously, but the racer I follow resolves first for finishing and triggering powers.",
+      "official": true
     },
     "third-wheel": {
       "description": "At the start of my turn, I can warp to any space with exactly 2 racers on it.",
-      "notes": "I still take my main move after warping."
+      "notes": "I still take my main move after warping.",
+      "official": true
     },
     "twin": {
       "description": "Before my race, I can pick a racer who won a previous race and race with their powers.",
-      "notes": "Keep using my racer token. I also get the chosen racer’s “before my race” powers."
+      "notes": "Keep using my racer token. I also get the chosen racer’s “before my race” powers.",
+      "official": true
+    },
+    "bite-mark": {
+      "description": "When I roll a 1 or 2 for my main move, I transform into a W.E.R.E.M.O.U.T.H. who eliminates any racers I pass.",
+      "notes": "I have a special piece. When I transform, replace me with it! I’m transformed for the entire rest of the race. I transform before my move, so I can immediately start eliminating racers.",
+      "official": true
+    },
+    "blunderdog": {
+      "description": "When I’m in last place, triple my main move roll. When I’m not, I move backwards for my main move instead.",
+      "notes": "I don’t triple my backwards move. If there’s ever a double reverse move situation, it’s a forward move!",
+      "official": true
+    },
+    "cheatah": {
+      "description": "Instead of rolling for my main move, I secretly set my die to any number. If the player to my right guesses the number, I don’t move.",
+      "notes": "This doesn’t count as a “roll” for the purposes of triggering powers.",
+      "official": true
+    },
+    "critic": {
+      "description": "I can make racers ahead of me reroll their main move once per turn.",
+      "notes": "",
+      "official": true
+    },
+    "diva": {
+      "description": "If I’m in last place at the start of my turn, I swap spaces with the lead racer. Otherwise, I swap with the last place racer.",
+      "notes": "This counts as a warp. I never occupy the same space as a racer I switch places with: we switch simultaneously. I pick if there are ties for lead and last place.",
+      "official": true
+    },
+    "doppelgangster": {
+      "description": "The racer who finishes 1st is eliminated instead. I get their power.",
+      "notes": "The eliminated racer doesn’t finish, so they don’t get points or trigger powers like Mastermind. I can’t use powers that trigger outside of the race itself, like Re-Runner’s. I can use Kraken’s power even if they already used it. If I finish first, I am indeed eliminated.",
+      "official": true
+    },
+    "gloth": {
+      "description": "I get -1 to my main move. When the race ends, I get 3 points if I’m not past the second corner.",
+      "notes": "Being on the 2nd corner is fine. I still get points if the Spoilsport cries foul.",
+      "official": true
+    },
+    "hog-knight": {
+      "description": "I start my race on a hog that gives +2 to its rider’s main move. When a racer stops on the hog’s space, they take it.",
+      "notes": "Yes, I get two pieces. The hog isn’t a racer for power triggering purposes, it just gives the +2 to its rider. A racer on a hog can be tripped. If the Understudy copies me, they should find a suitable hog piece to ride on. And yes, someone can ride two hogs if the Understudy copies me. My power is a “before the race” power, so Doppelgängster doesn’t get a hog.",
+      "official": true
+    },
+    "hopfrog": {
+      "description": "When I end my turn 1 space behind a racer, I take an extra turn.",
+      "notes": "A space with multiple racers counts.",
+      "official": true
+    },
+    "hotel": {
+      "description": "When a racer stops on my space, they pay me 1 point. If they can’t, they trip.",
+      "notes": "My guests are allowed and encouraged to make change.",
+      "official": true
+    },
+    "icarus": {
+      "description": "I get +3 to my main move. If I roll a 6 for my main move, I’m eliminated.",
+      "notes": "",
+      "official": true
+    },
+    "kingtripper": {
+      "description": "At the start of my turn, I can trip the lead racer.",
+      "notes": "If there’s a tie, I pick.",
+      "official": true
+    },
+    "kraken": {
+      "description": "Once per race, at the start of my turn, I can warp all other racers to my space and trip them.",
+      "notes": "The racers warp simultaneously, so powers related to stopping on a space together don’t trigger.",
+      "official": true
+    },
+    "le-saboteur": {
+      "description": "When other racers roll a 3 for their main move, they move backwards instead.",
+      "notes": "If there’s ever a double reverse move, it’s a forward move! If something else modifies how many spaces a racer moves, they move backwards that amount, not just 3. Show-Off goes backwards their entire amount if there’s a 3 rolled at any point. If Mr. Dice Guy has a 3 in his results, he moves backwards even if not using the 3. If a racer’s power makes them do something special on a 3 that isn’t a move, my power doesn’t trigger.",
+      "official": true
+    },
+    "magical-athlete": {
+      "description": "When I roll this for my main move:\n1: I move 7.\n2: The last place racer warps to me.\n3: I warp to another racer and trip them.\n4: I move 4 and take an extra turn.\n5: The lead racer moves backwards 5.\n6: I move 6 and trip any racers I pass.",
+      "notes": "2: If there’s a tie, they all come simultaneously.\n3: If more than one racer is on the space I warp to, they all trip.\n5: If there’s a tie, all of them do.",
+      "official": true
+    },
+    "mole": {
+      "description": "If there aren’t any racers within 1 space of me, I can skip rolling for my main move and move 6 instead.",
+      "notes": "My power still counts as my main move.",
+      "official": true
+    },
+    "mr-dice-guy": {
+      "description": "I roll all six dice for my main move and pick any number that was rolled more than once.",
+      "notes": "I borrow the dice from other players and always give them back when finished! If I roll one of each number… I don’t move. All the dice count as “rolled” for the purposes of triggering powers.",
+      "official": true
+    },
+    "mush": {
+      "description": "When I roll a 1 or 2 for my main move, I draw a racer card and get its power for the rest of the race.",
+      "notes": "I get the new racer powers before moving. I keep adding powers if I roll 1–2 multiple times. I can’t use powers that trigger outside of the race itself, like Re-Runner’s. If someone copies me, they don’t get the powers I’ve added. If there’s ever an irreconcilable conflict between powers I have, e.g. Mr. Dice Guy and Cheatah, I pick.",
+      "official": true
+    },
+    "nemesis": {
+      "description": "When other racers roll for their main move, I can roll too. If I roll the same, I move that amount.",
+      "notes": "They move, then I move.",
+      "official": true
+    },
+    "nepo-baby": {
+      "description": "I start the race on the first corner of the track.",
+      "notes": "",
+      "official": true
+    },
+    "null": {
+      "description": "Racers ahead of me get -1 to their main move and have no powers.",
+      "notes": "Racers that pass me during their move don’t get the -1. Racers passing me lose their powers immediately, so W.E.R.E.M.O.U.T.H. doesn’t eliminate me. Powers that trigger outside of the race itself, like Re-Runner’s, still happen.",
+      "official": true
+    },
+    "overtaker": {
+      "description": "I get +1 to my main move for each racer ahead of me.",
+      "notes": "Finished racers don’t count.",
+      "official": true
+    },
+    "party-pooper": {
+      "description": "All sixes must be rerolled. When they are, I move 1.",
+      "notes": "For all rolls, not just main moves.",
+      "official": true
+    },
+    "penguin": {
+      "description": "Whenever a racer passes me, I trip. While I’m tripped, double my roll for my main move instead of skipping it.",
+      "notes": "I recover from tripping after my main move.",
+      "official": true
+    },
+    "re-runner": {
+      "description": "After my first race, I race as an extra racer for my player in all remaining races.",
+      "notes": "You race with two racers after this: me and whoever else you choose. I set the order of my racers when I reveal them for the race, then fully complete each turn before moving onto my second racer.",
+      "official": true
+    },
+    "show-off": {
+      "description": "After I roll for my main move, I can keep rolling and adding each amount to my move. If I ever roll the same or lower, I don’t move.",
+      "notes": "I do a single main move after I stop rolling, not after each roll.",
+      "official": true
+    },
+    "soulmate": {
+      "description": "Before my race, I pick any opposing racer. When I start my turn within 5 spaces of them, I warp to their space.",
+      "notes": "I can warp forward or backward.",
+      "official": true
+    },
+    "speed-demon": {
+      "description": "I get +1 to my main move for each point my player has. I am eliminated if I’m 4+ spaces in the lead at the start of my turn.",
+      "notes": "",
+      "official": true
+    },
+    "spoilsport": {
+      "description": "If all other racers are 5+ spaces ahead of me at the start of my turn, the race is cancelled and I get 3 points.",
+      "notes": "No one gets any points for 1st or 2nd, unless they’ve finished when this happens. If so, they get their points. Put any unused 1st and 2nd chips back in the box.",
+      "official": true
+    },
+    "stepdad": {
+      "description": "The racer to my left gets +2 to their main move. If they finish 1st, I get 3 points.",
+      "notes": "If my stepkid is eliminated, I get a new stepkid. If you’re playing a multi-racer variant, I should be the leftmost racer (if possible) so I benefit another player’s racer. If I finish or am eliminated, my power stops. Sorry kid.",
+      "official": true
+    },
+    "streaker": {
+      "description": "When I pass any number of racers during my main move, I get 1 point.",
+      "notes": "I get 1 point regardless of how many racers I pass during the move. Nice try.",
+      "official": true
+    },
+    "stunner": {
+      "description": "Other racers within 1 space of me roll a 1 for all rolls.",
+      "notes": "",
+      "official": true
+    },
+    "switcharoo": {
+      "description": "When I end my turn within 1 space of another racer, I can swap who controls which racer: their player takes my card and I take theirs.",
+      "notes": "Players fully trade racer cards! You each have different racers now. Racer tokens stay on the same spaces, of course. If there are multiple racers within a space, I pick. If I swap with Mush, I get the powers too.",
+      "official": true
+    },
+    "tail": {
+      "description": "At the start of my turn, I can warp to the space behind the next racer ahead of me.",
+      "notes": "I still take my main move after I warp.",
+      "official": true
+    },
+    "the-hose": {
+      "description": "At the end of my turn, roll a die and trip every racer within that many spaces ahead of me.",
+      "notes": "",
+      "official": true
+    },
+    "understudy": {
+      "description": "Before my race, I copy an opposing racer’s power.",
+      "notes": "I only copy racers in this race. I can copy another racer my player is using. I can’t use powers that trigger after the race, like Re-Runner’s. I can use powers that trigger before the race, like Egg’s. If I copy Hog Knight, find a piece somewhere nearby to be the hog.",
+      "official": true
+    },
+    "twist-alchemy-lab": {
+      "description": "Put the W.E.R.E.M.O.U.T.H. on the Start. Roll for its move after every turn. Any racer it passes is eliminated.",
+      "notes": "If someone is racing as Bite Mark, they still race as the W.E.R.E.M.O.U.T.H., but go back to the Start and will move more often. The W.E.R.E.M.O.U.T.H. can cross the finish line, but doesn’t place or get points (unless controlled by a Bite Mark player).",
+      "official": true
+    },
+    "twist-bonkbug": {
+      "description": "When a racer stops on one of the last 2 spaces, they move backwards 5.",
+      "notes": "",
+      "official": true
+    },
+    "twist-conveyor-belt": {
+      "description": "Warp all racers to one space after Start. Everybody gets +3 to their main move.",
+      "notes": "",
+      "official": true
+    },
+    "twist-curse-wands": {
+      "description": "After each player’s turn, they roll a die. Skip that many players in turn order.",
+      "notes": "Players and racers that are finished or eliminated are still included in counting and still roll for skipping. If players have multiple racers, roll for each of course.",
+      "official": true
+    },
+    "twist-fans-demand-chaos": {
+      "description": "Draw 2 twist cards and do both in order.",
+      "notes": "",
+      "official": true
+    },
+    "twist-mirror-world": {
+      "description": "Reverse the direction of the race.",
+      "notes": "If multiple racers are on the Start when this happens, turn order determines the finish order, e.g. the player closest in turn order would win!",
+      "official": true
+    },
+    "twist-scrying-pool": {
+      "description": "Any racer that moves 6+ spaces for their main move is eliminated instead.",
+      "notes": "",
+      "official": true
+    },
+    "twist-pinata": {
+      "description": "Put a point chip on every empty space after the first corner. When a racer stops on a space with one, they take it.",
+      "notes": "",
+      "official": true
+    },
+    "twist-randomness": {
+      "description": "All players roll their die: that’s what they roll for anything for the rest of the race.",
+      "notes": "Twists are technically a track power, so these happen before racer powers, so racers like Stunner would still change these to a 1, for example.",
+      "official": true
+    },
+    "twist-roast-chicken": {
+      "description": "Move the last place racer 7.",
+      "notes": "If multiple racers are in last place, they all get the bonus. They move simultaneously, if it matters.",
+      "official": true
+    },
+    "twist-season-finale": {
+      "description": "The racers who finish 1st and 2nd race one-on-one to win both trophies. They start on the second corner and 1st place goes first.",
+      "notes": "This counts as a new race, just quicker. So powers like Nepo Baby still trigger. Any points gotten by other racers that weren’t 1st or 2nd chips stay with those racers.",
+      "official": true
+    },
+    "twist-swap-meet": {
+      "description": "All players draw a new racer and can swap it with their current one.",
+      "notes": "The decision is simultaneous. If you swap, your new racer starts at the same space as the old racer. Start of race powers do not happen, though end of race powers could!",
+      "official": true
+    },
+    "twist-time-imp": {
+      "description": "The racer that triggered this is eliminated, but participates in the next race as an extra racer for their player.",
+      "notes": "If Mush triggered this, they start with all the powers they had when they were eliminated.",
+      "official": true
     }
   }
 }
